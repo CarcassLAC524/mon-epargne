@@ -1,0 +1,48 @@
+{
+ "fichiers": {
+  "C 20261219": 1,
+  "E 20261219": 2,
+  "C 20261226": 1,
+  "E 20261226": 2
+ },
+ "isin": {
+  "act": 1378,
+  "etf": 3697,
+  "fds": 3360
+ },
+ "demandes": 7738,
+ "trouves": 7233,
+ "s_recherche": 228,
+ "retenus": {
+  "act": 1847,
+  "etf": 3240,
+  "fds": 3008,
+  "cry": 39
+ },
+ "devises": {
+  "AUD": 5,
+  "MXN": 1,
+  "NOK": 1,
+  "SGD": 14,
+  "HKD": 3,
+  "CNH": 1,
+  "USD": 1631,
+  "PLN": 2,
+  "GBP": 226,
+  "EUR": 5962,
+  "ZAc": 1,
+  "CZK": 9,
+  "SEK": 21,
+  "CAD": 6,
+  "JPY": 46,
+  "CHF": 60,
+  "CNY": 1,
+  "GBp": 144
+ },
+ "avec_isin": 7148,
+ "codes": {
+  "200": 8154
+ },
+ "refus": 0,
+ "secondes": 252
+}
