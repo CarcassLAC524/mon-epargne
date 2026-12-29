@@ -1,3 +1,134 @@
+// Animation d'ouverture : une flèche monte, dessine un graphique, devient une pièce qui tombe dans la tirelire du logo.
+// Ne touche ni aux données ni à l'accueil : une couche posée au-dessus, retirée à la fin. Au moindre souci, elle s'efface.
+const Ouverture=(()=>{
+// La tirelire du logo, redessinée en tracés (repère : 1600 x 1350, celui du logo agrandi 5 fois).
+const Cochon=n=>{const k=document.createElement('canvas');k.width=k.height=n;const x=k.getContext('2d');x.scale(n/1600,n/1600);x.lineCap='round';x.lineJoin='round';
+const P=s=>new Path2D(s),lin=(a,b,c,d,s)=>{const g=x.createLinearGradient(a,b,c,d);s.forEach(([o,v])=>g.addColorStop(o,v));return g},rad=(a,b,r,s)=>{const g=x.createRadialGradient(a,b,0,a,b,r);s.forEach(([o,v])=>g.addColorStop(o,v));return g};
+const dans=(p,f)=>{x.save();x.clip(p);f();x.restore()},W='rgba(255,255,255,';
+// pattes du fond
+const pf=P('M394 1030 L432 1212 Q440 1257 486 1257 L560 1257 Q598 1257 604 1215 L640 1030Z'),pr=P('M1010 1050 L1030 1212 Q1038 1257 1080 1257 L1140 1257 Q1178 1257 1186 1215 L1230 1000Z');
+x.fillStyle=lin(410,1120,640,1230,[[0,'#cfe2fd'],[.3,'#7fb4f9'],[1,'#1f63e0']]);x.fill(pf);
+x.fillStyle=lin(1010,1100,1200,1220,[[0,'#6ea8f7'],[.4,'#3478ea'],[1,'#1450cc']]);x.fill(pr);
+// corps
+const C=P('M255 860 C262 700 240 560 282 432 C335 325 430 235 560 160 C680 108 830 84 1000 88 C1300 96 1560 330 1562 560 C1562 800 1440 960 1290 1060 C1180 1132 1060 1166 930 1166 C800 1172 640 1160 575 1130 C420 1070 310 970 255 860Z');
+const L1=P('M560 1010 C578 1110 596 1200 612 1246 Q626 1291 672 1291 L752 1291 Q796 1291 812 1248 C828 1200 846 1172 884 1152 L960 1100 L960 1010Z'),L2=P('M1130 1000 C1168 1130 1186 1205 1198 1246 Q1212 1291 1256 1291 L1326 1291 Q1368 1291 1382 1248 C1398 1190 1406 1060 1452 905 L1250 900Z');
+for(const m of[C,L1,L2]){x.save();x.clip(m);x.translate(500,250);x.scale(1,1.15);
+x.fillStyle=rad(0,0,1220,[[0,'#ffffff'],[.27,'#fdfeff'],[.42,'#eaf2fe'],[.53,'#cfe2fd'],[.64,'#a9cdfc'],[.75,'#74aef9'],[.87,'#3f87f3'],[1,'#1f63e2']]);x.fillRect(-500,-300,1700,1400);x.restore()}
+// modelé des pattes, fondu vers le corps
+const patte=(p,l,r,t,y0)=>{const q=document.createElement('canvas');q.width=q.height=n;const z=q.getContext('2d');z.scale(n/1600,n/1600);let g=z.createLinearGradient(l,1130,r,1190);t.forEach(([o,v])=>g.addColorStop(o,v));z.fillStyle=g;z.fill(p);z.save();z.clip(p);z.lineWidth=12;z.strokeStyle=W+'.5)';z.stroke(p);z.restore();
+ g=z.createLinearGradient(0,y0,0,y0+140);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'#000');z.globalCompositeOperation='destination-in';z.fillStyle=g;z.fillRect(0,0,1600,1600);x.drawImage(q,0,0,1600,1600)};
+patte(L1,585,850,[[0,'#d3e5fe'],[.3,'#a3cafc'],[.7,'#6ba6f7'],[1,'#3d80ee']],1095);patte(L2,1170,1420,[[0,'#8fbdfa'],[.35,'#5093f4'],[1,'#1c5bdb']],1070);
+dans(C,()=>{for(const[w,o]of[[46,.05],[32,.08],[20,.16],[10,.42]]){x.strokeStyle=lin(950,90,1560,520,[[0,W+'0)'],[.35,W+o+')'],[.8,W+o+')'],[1,W+'0)']]);x.lineWidth=w;x.stroke(P('M950 88 C1300 86 1560 330 1562 560'))}
+ for(const[w,o]of[[22,.14],[9,.45]]){x.strokeStyle=lin(255,860,640,1160,[[0,W+'0)'],[.3,W+o+')'],[1,W+o*.6+')']]);x.lineWidth=w;x.stroke(P('M255 860 C310 970 420 1070 575 1130'))}
+ // ombre du groin
+ x.save();x.translate(330,745);x.scale(1,1.0);x.fillStyle=rad(0,0,240,[[0,'rgba(70,135,240,.62)'],[.55,'rgba(110,165,246,.30)'],[1,'rgba(150,195,250,0)']]);x.fillRect(-260,-260,520,520);x.restore()});
+// oreille
+const O=P('M340 345 C300 262 288 190 298 138 C306 88 345 70 400 70 C490 70 560 104 622 140 L520 212 C450 238 390 285 340 345Z');
+x.fillStyle=lin(300,80,470,300,[[0,'#ffffff'],[1,'#f4f8ff']]);x.fill(O);
+x.fillStyle=lin(320,140,480,280,[[0,'#a4cbfb'],[.5,'#6daaf7'],[1,'#4f95f3']]);x.fill(P('M342 326 C318 262 310 205 316 158 C322 118 352 110 392 120 C446 134 492 172 516 212 C446 236 390 276 342 326Z'));
+// groin
+const G=P('M175 437 L300 437 C400 455 442 560 442 650 C442 760 385 850 285 864 L185 858Z');
+x.fillStyle=lin(300,440,350,865,[[0,'#ffffff'],[.25,'#f3f8ff'],[.55,'#d3e5fe'],[.8,'#93c0fb'],[1,'#5d9ff6']]);x.fill(G);
+dans(G,()=>{x.fillStyle=lin(270,0,445,0,[[0,'rgba(120,172,248,.13)'],[.6,'rgba(200,222,253,.02)'],[1,'rgba(240,246,255,.7)']]);x.fillRect(200,430,260,440)});
+x.beginPath();x.ellipse(174,648,106,211,0,0,7);x.fillStyle=lin(100,440,220,860,[[0,'#ffffff'],[.7,'#fbfdff'],[1,'#eef5ff']]);x.fill();
+for(const u of[126,210]){x.beginPath();x.ellipse(u,653,20,81,0,0,7);x.fillStyle=lin(u-20,580,u+20,730,[[0,'#5a9bf3'],[1,'#7db2f8']]);x.fill()}
+// oeil
+x.strokeStyle='#041a5c';x.lineWidth=40;x.stroke(P('M467 491 C478 444 510 415 550 415 C592 415 624 446 634 498'));
+// fente
+x.strokeStyle='rgba(60,130,240,.45)';x.lineWidth=46;x.stroke(P('M722 182 Q955 126 1188 174'));x.strokeStyle='#02134f';x.lineWidth=44;x.stroke(P('M718 192 Q955 136 1190 184'));return k};
+// Une flèche monte, dessine un graphique, s'incruste dans une pièce, qui tombe dans la tirelire. Tout est calculé, sans image.
+const FSH=`precision highp float;uniform vec2 R,Q0,Q1,Q2,Q3,Q4,HP,HD;uniform vec4 G,PG,B;uniform vec3 RO;uniform float D,Z,X,E,M,SQ,FL,CP,SD,CL,SP;uniform sampler2D T;
+vec3 dsp(vec3 v){v=pow(v,vec3(2.2));return v/(1.-.28*v);}
+// repère du dessin de la tirelire (1600 x 1350)
+vec2 toP(vec2 p){vec2 u=vec2(800.,690.)+(p-PG.xy)*vec2(1.,-1.)*1600./PG.z;return vec2(800.+(u.x-800.)/(1.+SQ*.55),1291.-(1291.-u.y)/(1.-SQ));}
+#define S01 smoothstep
+float h1(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+float smin(float a,float b,float k){float h=max(k-abs(a-b),0.)/k;return min(a,b)-h*h*k*.25;}
+const vec3 LIL=vec3(.66,.58,1.),PEA=vec3(1.,.62,.45);
+float box2(vec2 p,vec2 b,float r){vec2 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,q.y),0.)-r;}
+float seg(vec2 p,vec2 a,vec2 b){vec2 u=p-a,v=b-a;return length(u-v*clamp(dot(u,v)/max(dot(v,v),1e-6),0.,1.));}
+float tri(vec2 p){vec2 a=vec2(.085,0.),b=vec2(-.030,.066),c=vec2(-.030,-.066);float d=min(min(seg(p,a,b),seg(p,b,c)),seg(p,c,a));p.y=abs(p.y);vec2 n=normalize(vec2(.066,.115));return max(dot(p-a,n),-(p.x+.030))<0.?-d:d;}
+float bars(vec2 p){float d=9.;vec4 x=vec4(-.21,-.07,.07,.21);for(int i=0;i<4;i++){float X0=i==0?x.x:i==1?x.y:i==2?x.z:x.w,h=i==0?B.x:i==1?B.y:i==2?B.z:B.w;if(h>.004)d=min(d,box2(p-vec2(X0,-.27+h*.5),vec2(.043,h*.5),min(.018,h*.5)));}return d;}
+float fle(vec2 p){float d=min(min(seg(p,Q0,Q1),seg(p,Q1,Q2)),min(seg(p,Q2,Q3),seg(p,Q3,Q4)))-.021;vec2 q=p-HP;q=vec2(dot(q,HD),dot(q,vec2(-HD.y,HD.x)));return min(d,tri(q)-.012);}
+float ext(float d,float z,float h){vec2 w=vec2(d,abs(z)-h)+.008;return min(max(w.x,w.y),0.)+length(max(w,0.))-.008;}
+vec3 toC(vec3 p){p=(p-vec3(G.xyz))/G.w;p.yz=rot(RO.x)*p.yz;p.xz=rot(RO.y)*p.xz;return p;}
+vec2 coinS(vec3 q){float r=length(q.xy);float a=9.;if(D>.002){float rd=.515*D;a=min(length(max(vec2(r-rd+.02,abs(q.z)-.024),0.))-.006,length(max(vec2(abs(r-rd+.030)-.022,abs(q.z)-.040),0.))-.009);}
+ float zc=q.z-Z,gl=9.;if(length(q.xy-vec2(0.,-.3))<1.6){gl=min(ext(bars(q.xy),zc,.046),ext(fle(q.xy),zc-.004,.030));}
+ // le revers porte le même relief
+ if(D>.98){vec2 m=vec2(q.z<0.?-q.x:q.x,q.y);float z=abs(q.z)-Z;gl=min(ext(bars(m),z,.046),ext(fle(m),z-.004,.030));}
+ return a<gl?vec2(a,1.):vec2(gl,2.);}
+vec2 map(vec3 p){vec2 r=vec2(9.,0.);if(G.w>.01){float b=length(p-G.xyz)-1.9*G.w;if(D>.98)b=length(p-G.xyz)-.545*G.w;if(b<.06){vec2 c=coinS(toC(p));r=vec2(c.x*G.w,c.y);}else r=vec2(b+.02,D>.98?1.:0.);}return r;}
+void main(){vec2 f=gl_FragCoord.xy,p=(2.*f-R)/min(R.x,R.y*.6);vec3 bg=vec3(.0079,.0061,.0128);float g=length(p-vec2(0.,.10));vec3 col=bg+vec3(.004,.020,.105)*exp(-g*g*1.15)*CP;
+ vec2 pu=vec2(0.);if(PG.z>.01){pu=toP(p);vec2 u=(p-vec2(PG.x,PG.y-.36*PG.z))/vec2(.62,.115)/PG.z;col+=vec3(.004,.026,.13)*exp(-dot(u,u)*.8)*SD;u=(p-vec2(PG.x,PG.y-.378*PG.z))/vec2(.40,.028)/PG.z;col*=1.-.85*exp(-dot(u,u)*1.3)*SD;
+  vec2 uv=pu/1600.;if(uv.x>0.&&uv.x<1.&&uv.y>0.&&uv.y<1.){vec4 k=texture2D(T,uv);float a=k.a;vec3 v=k.rgb/max(a,.001);
+   vec2 w=(pu-vec2(955.,165.))/vec2(430.,300.);v=mix(v,vec3(1.,.80,.36),FL*.50*exp(-dot(w,w)*1.6)*S01(.1,.8,v.g));col=mix(col,dsp(min(v,1.)),a);}}
+ vec3 ro=vec3(0.,0.,6.),rd=normalize(vec3(p,-6.));float t=4.6,mn=9.,mg=9.;vec2 h=vec2(9.,0.);bool hit=false;
+ vec2 lo=(p-G.xy)/max(G.w,.01);bool loin=G.w<.01||(D>.98?length(lo)>.66&&(E<.001||length(p-G.xy)>.545*G.w+.95):min(fle(lo),bars(lo))*G.w>1.05);
+ if(!loin)for(int i=0;i<78;i++){h=map(ro+rd*t);mn=min(mn,h.x);if(h.y<2.5&&h.y>.5)mg=min(mg,h.x);if(h.x<.0008){hit=true;break;}t+=h.x*.93;if(t>7.6)break;}
+ // lumière qui s'échappe des objets
+ float gw=max(mg,0.);vec3 glc=mix(vec3(.22,.48,1.),vec3(1.,.66,.26),M);col+=glc*E*S01(.85,.25,gw)*(.10*exp(-gw*16.)+.045*exp(-gw*4.5));
+ if(hit||mn<.004){vec3 q=ro+rd*t;vec2 e=vec2(.0011,0.);vec3 n=normalize(vec3(map(q+e.xyy).x-map(q-e.xyy).x,map(q+e.yxy).x-map(q-e.yxy).x,map(q+e.yyx).x-map(q-e.yyx).x));vec3 c;
+  vec3 l=toC(q);float r=length(l.xy),isG=step(1.5,h.y);vec2 o=(q.xy-G.xy)/G.w;mat2 A=rot(RO.x),C=rot(RO.y);vec3 nl=n;nl.yz=A*nl.yz;nl.xz=C*nl.xz;float fc=S01(.55,.95,abs(nl.z));
+  float df=dot(n,normalize(vec3(-.45,.70,.62)));vec2 m=vec2(l.z<-.02?-l.x:l.x,l.y);
+  // pièce du logo : jaune vers orangé, tranche orange foncé, bord clair
+  float k=clamp(.5-dot(o,vec2(-.62,.78))*.95,0.,1.);vec3 f1=mix(vec3(1.,.875,.33),vec3(.965,.63,.085),k),rim=mix(vec3(1.,.93,.52),vec3(.98,.70,.16),k),cot=mix(vec3(.90,.52,.05),vec3(.60,.27,.01),S01(.35,-.6,df));
+  float isR=S01(.448,.456,r);vec3 v=mix(f1,rim,isR);v=mix(v,vec3(.80,.44,.03),.55*S01(.022,.0,abs(r-.447))*S01(.8,.2,k+.25*(1.-abs(o.x))));
+  float an=dot(o,normalize(vec2(1.,-.45)))-X;v=mix(v,vec3(1.,.985,.86),(1.-isR*.3)*(.55*S01(.10,.085,abs(an))+.40*S01(.030,.018,abs(an-.17))));
+  v=mix(cot,v*mix(vec3(.97,.93,.88),vec3(1.03),S01(.1,.75,df)),fc);
+  if(D>.9)v*=1.-.30*S01(.030,.0,min(bars(m-vec2(.008,-.010)),fle(m-vec2(.008,-.010))))*(1.-isR)*fc;
+  // flèche blanche et barres bleues du logo, puis relief brun orangé dans la pièce
+  if(isG>.5){float ib=step(bars(m),.006);float hy=clamp((m.y+.27)/.36,0.,1.);vec3 bl=mix(vec3(.02,.45,1.),vec3(.45,.86,1.),hy),wh=mix(vec3(.74,.86,1.),vec3(1.),S01(-.1,.55,df));
+   bl=mix(bl*vec3(.35,.62,.86),bl,fc);wh=mix(vec3(.45,.68,.98),wh,fc);bl+=.30*(1.-fc)*S01(.5,.9,n.y);vec3 br=mix(vec3(.50,.20,.0),vec3(.68,.31,.01),S01(.2,-.35,m.y));br=mix(vec3(1.,.80,.30),br,fc);v=mix(mix(wh,bl,ib),br,M);}
+  c=dsp(clamp(v,0.,1.));c+=glc*E*.12*isG;
+  float cov=hit?1.:1.-S01(.0,.004,mn);if(CL>.5){float e=(pu.x-955.)/245.;cov*=S01(3.,-3.,pu.y-(142.+36.*e*e));}col=mix(col,c,cov);}
+ // éclats du logo quand la pièce entre
+ if(FL>.001||SP>0.){vec2 u=p-vec2(PG.x+.097*PG.z,PG.y+.33*PG.z);col+=vec3(1.,.62,.20)*FL*.22*exp(-length(u)*5.)*(1.-texture2D(T,clamp(pu/1600.,0.,1.)).a);
+  if(SP>0.&&SP<1.){float e=1.-pow(1.-SP,3.),w=.0165*S01(1.,.55,SP)*S01(.0,.12,SP);for(int i=0;i<4;i++){float a=i==0?-1.08:i==1?-.44:i==2?.44:1.08;vec2 d=vec2(sin(a),cos(a));float r0=.13+.20*e,r1=r0+.105*(1.-SP*.55);float q=seg(u,d*r0,d*r1)-w;col=mix(col,dsp(mix(vec3(1.,.72,.12),vec3(1.,.86,.36),S01(.1,.4,length(u)))),S01(.003,-.003,q));}}}
+ col=col/(1.+col*.28);col=pow(max(col,0.),vec3(.4545));gl_FragColor=vec4(col+(h1(f+X)-.5)/170.,1.);}`;
+// --- mouvement
+const c=(t,a,b)=>Math.min(1,Math.max(0,(t-a)/(b-a))),eo=(x,n=3)=>1-Math.pow(1-x,n),io=(x,n=3)=>x<.5?Math.pow(2*x,n)/2:1-Math.pow(2-2*x,n)/2,lp=(a,b,x)=>a+(b-a)*x,ss=x=>x*x*(3-2*x);
+const PT=[[-.66,-1.55],[-.285,-.085],[-.105,.07],[.025,.005],[.205,.205]],LN=PT.slice(1).map((p,i)=>Math.hypot(p[0]-PT[i][0],p[1]-PT[i][1])),TOT=LN.reduce((a,b)=>a+b);
+const at=s=>{let i=0;while(i<LN.length-1&&s>LN[i])s-=LN[i++];const f=Math.min(1,s/LN[i]),a=PT[i],b=PT[i+1];return[[lp(a[0],b[0],f),lp(a[1],b[1],f)],i,[(b[0]-a[0])/LN[i],(b[1]-a[1])/LN[i]]]};
+const trait=(s0,s1)=>{const[a,i]=at(s0),[b,j,d]=at(s1),q=PT.map((p,k)=>k<=i?a:k>j?b:p);
+ // la pointe tourne en douceur dans les angles
+ let u=[0,0];for(let k=-3;k<=3;k++){const e=at(Math.min(TOT,Math.max(0,s1+k*.012)))[2];u[0]+=e[0];u[1]+=e[1]}const n=Math.hypot(...u)||1;return{Q0:q[0],Q1:q[1],Q2:q[2],Q3:q[3],Q4:q[4],HP:b,HD:[u[0]/n,u[1]/n]}};
+const HB=[.115,.185,.215,.345];
+const pose=t=>{const s1=TOT*lp(.02,1,io(c(t,.0,.86),1.9)),s0=Math.min(s1,LN[0]*ss(c(t,.42,1.0)))*1,D=eo(c(t,.92,1.28),3),Z=lp(.19,.004,io(c(t,.94,1.24),3)),
+ B=HB.map((h,i)=>{const x=c(t,.47+i*.085,.84+i*.085);return h*(1+2.0*Math.pow(x-1,3)+1.0*Math.pow(x-1,2))*(x>0)}),
+ up=io(c(t,1.36,1.80),2.2),fall=c(t,1.80,2.16),y0=lp(.10,.98,up),yS=lp(1.0,.385,up),fy=lp(y0,-.42,fall*fall),
+ tour=io(c(t,1.30,1.84),2.0)*Math.PI*2,pin=eo(c(t,1.38,1.86),3.2),bo=c(t,2.09,2.70),SQ=bo>0&&bo<1?Math.sin(bo*Math.PI*3.2+.0)*Math.exp(-bo*3.6)*.17:0,
+ FL=t>2.05?Math.exp(-Math.max(0,t-2.13)*6)*c(t,2.05,2.13):0,imp=Math.exp(-Math.pow((t-1.22)/.07,2));
+ return{...trait(s0,s1),B,G:[lp(0,.071,up),fy,0,t>2.2?0:lp(1.42,1,io(c(t,.88,1.28),2))*yS],RO:[lp(-.16,.30,ss(c(t,1.3,1.8))),lp(lp(-.62,-.12,io(c(t,.3,1.25),2)),-.42,up)+tour,0],D,Z,X:lp(-1.1,1.1,c(t,1.16,1.62))+(t>1.7?lp(-2.2,0,c(t,1.7,2.15)):0),E:lp(1,.0,ss(c(t,.95,1.45)))*c(t,0,.12)+imp*.75,M:ss(c(t,.98,1.24)),PG:[-.06,lp(-2.75,-.52,pin),t<1.36?0:1.35,0],CL:t>1.8?1:0,SP:c(t,2.08,2.56),SQ,FL,CP:c(t,0,.3),SD:pin}};
+const DUR=2.72,OUT=.26;let G=null,joue=false,fini=false;
+// Prépare la carte graphique. Le calcul se fait à côté, sans bloquer l'appli, quand l'iPhone le permet.
+function prepare(){if(G||fini)return G;const cv=document.createElement('canvas'),gl=cv.getContext('webgl',{alpha:false,antialias:false,powerPreference:'high-performance'});if(!gl)return null;
+ const par=gl.getExtension('KHR_parallel_shader_compile'),P=gl.createProgram();for(const[t,c]of[[gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'],[gl.FRAGMENT_SHADER,FSH]]){const o=gl.createShader(t);gl.shaderSource(o,c);gl.compileShader(o);gl.attachShader(P,o)}gl.linkProgram(P);
+ const U={};return G={cv,gl,pret:()=>!par||gl.getProgramParameter(P,par.COMPLETION_STATUS_KHR),init(){if(!gl.getProgramParameter(P,gl.LINK_STATUS))return false;gl.useProgram(P);
+  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const l=gl.getAttribLocation(P,'a');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
+  gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,true);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,Cochon(1024));gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);return true},
+  peindre(t){gl.viewport(0,0,cv.width,cv.height);const o={R:[cv.width,cv.height],...pose(t)};for(const k in o){const l=U[k]??=gl.getUniformLocation(P,k),x=[].concat(o[k]);gl['uniform'+x.length+'f'](l,...x)}gl.drawArrays(gl.TRIANGLES,0,3)}}}
+const calme=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+// L'accueil est déjà dessiné dessous : ses éléments arrivent l'un après l'autre.
+const accueil=ap=>{const q=s=>[...ap.querySelectorAll(s)];[...q('main>.r'),...q('main>.big'),...q('main>.m'),...q('.tm svg g'),...q('.mi>*'),...q('.ft'),...q('nav')].forEach((e,i)=>{if(e.closest('svg')){e.style.transformBox='fill-box';e.style.transformOrigin='50% 60%'}e.animate([{opacity:0,transform:'translateY(34px) scale(.94)'},{opacity:1,transform:'none'}],{duration:440,delay:180+i*24,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'})})};
+function lance(ap){if(joue||fini)return;if(calme()||document.hidden||!prepare()){fini=true;return}joue=true;
+ const o=document.createElement('div');o.id='ouv';o.setAttribute('aria-hidden','true');const cv=G.cv,titre=document.createElement('p');titre.innerHTML=[...'Mon épargne'].map(x=>`<span>${x===' '?'&nbsp;':x}</span>`).join('');o.append(cv,titre);document.body.append(o);
+ const L=[...titre.children];let ech=Math.min(2,devicePixelRatio||1),h=0;
+ const taille=()=>{const W=o.clientWidth,H=o.clientHeight;cv.width=Math.round(W*ech);cv.height=Math.round(H*ech);const u=Math.min(W,H*.6)/2;titre.style.top=Math.min(H/2+1.215*u,H-60)+'px';titre.style.fontSize=u*.168+'px'};taille();
+ const fin=()=>{if(fini)return;fini=true;joue=false;cancelAnimationFrame(h);removeEventListener('resize',taille);document.removeEventListener('visibilitychange',cache);o.remove();G.gl.getExtension('WEBGL_lose_context')?.loseContext();G=null};
+ const cache=()=>{if(document.hidden)fin()};document.addEventListener('visibilitychange',cache);addEventListener('resize',taille);cv.addEventListener('webglcontextlost',fin);
+ const t0=performance.now();let deb=0,av=0,sortie=0,n=0,som=0,essai=0;const D0=ech;
+ o.addEventListener('pointerdown',()=>{if(!deb)fin();else if(!sortie)sortie=(performance.now()-deb)/1e3});
+ const pas=now=>{try{
+  if(!deb){if(!G.pret()){if(now-t0>1500)return fin();h=requestAnimationFrame(pas);return}if(!G.init())return fin();G.peindre(0);deb=performance.now();av=0;h=requestAnimationFrame(pas);return}
+  const t=Math.max(0,(now-deb)/1e3);
+  // Téléphone lent : image un peu moins fine, puis abandon. Jamais d'attente.
+  if(av){som+=now-av;if(++n===8){const m=som/n;n=som=0;if(m>90)return fin();if(essai===0&&m>24){essai=1;ech=D0*.68;taille()}else if(essai===1){if(m>40){essai=2;ech=Math.max(.8,D0*.45);taille()}else{if(m>24){ech=D0;taille()}essai=3}}else if(essai===2&&m>55)return fin()}}av=now;
+  if(!sortie&&t>=DUR)sortie=t;const f=sortie?Math.min(1,(t-sortie)/OUT):0,x=ss(f);if(sortie&&!o.dataset.s){o.dataset.s=1;accueil(ap)}if(f>=1)return fin();
+  G.peindre(Math.min(t,DUR+OUT));cv.style.transform=x?`scale(${1+.1*x*x})`:'';o.style.opacity=1-x;
+  L.forEach((e,i)=>{const y=eo(c(t,2.04+i*.026,2.42+i*.026));e.style.opacity=y;e.style.transform=y<1?`translateY(${(1-y)*16}px)`:'';e.style.filter=y<1?`blur(${((1-y)*7).toFixed(2)}px)`:''});
+  h=requestAnimationFrame(pas)}catch{fin()}};h=requestAnimationFrame(pas)}
+return{prepare:()=>{if(!calme())try{prepare()}catch{}},lance:ap=>{try{lance(ap)}catch{document.getElementById('ouv')?.remove();fini=true}}}})();
 'use strict';
 (()=>{
 const ap=document.getElementById('ap'),q=s=>ap.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -151,9 +282,9 @@ const parCode=async(c,raw)=>{const s=hz(16),n=6e5;return{s:b6(s),n,...await chif
 let ctl=null,dem=null;const secret=async k=>{if(ctl){ctl.abort();await dem?.catch(()=>{})}const me=ctl=new AbortController,d=dem=navigator.credentials.get({signal:me.signal,publicKey:{challenge:hz(32),rpId:location.hostname,allowCredentials:[{type:'public-key',id:u6(k.id),transports:['internal']}],userVerification:'required',timeout:6e4,extensions:{prf:{eval:{first:u6(k.s)}}}}});let r;try{r=await d}finally{if(ctl===me)ctl=dem=null}const x=r?.getClientExtensionResults().prf?.results?.first;if(!x)throw Error('prf');return x};
 const dire=m=>{const e=q('.er');if(e)e.textContent=m};
 // raw : la clé des données. Ouvre l'appli si elle déchiffre bien un des deux enregistrements.
-async function ouvrir(raw){const d=await aes(raw,true);if(CD.length){let r=null;for(const e of CD)try{const s=new TextDecoder().decode(await dech(d,e));r={r:check(JSON.parse(s)),s,e};break}catch{}
+async function ouvrir(raw){const d=await aes(raw,true),neuf=!!CD.length;if(CD.length){let r=null;for(const e of CD)try{const s=new TextDecoder().decode(await dech(d,e));r={r:check(JSON.parse(s)),s,e};break}catch{}
   if(!r){broken=true;clos=false;LK=null;CD=[];panne();return}put(r.r);last=r.s;LK=r.e.k;CD=[]}
- DK=d;clos=false;v=garde?.v||{p:'types'};back=garde?.b||[];garde=null;draw();cours()}
+ DK=d;clos=false;v=garde?.v||{p:'types'};back=garde?.b||[];garde=null;draw();if(neuf)Ouverture.lance(ap);cours()}
 async function visage(auto){if(!clos)return;try{const x=await dech(await cleF(await secret(LK.f)),LK.f);if(clos)await ouvrir(x)}catch(e){if(auto||e.name==='AbortError'||!clos)return;dire(e.name==='NotAllowedError'?'Face ID n’a pas abouti. Réessayez ou utilisez votre code.':'Face ID n’a pas pu ouvrir vos données. Utilisez votre code de secours.')}}
 function fermer(){garde={v,b:back};clos=true;v={p:'lock'};back=[];draw();visage(1)}
 async function activer(){const f=v.f;if(f.c1.length<8)return dire('Choisissez au moins 8 caractères.');if(f.c1!==f.c2)return dire('Les deux codes sont différents.');if(occ)return;occ=true;
@@ -217,7 +348,7 @@ if(!installee)guide();else{
  // Le clavier de l'iPhone recouvre la page : on ajuste la hauteur pour garder le bouton visible.
  const vv=window.visualViewport,fit=()=>{const k=vv&&innerHeight-vv.height>120;ap.style.height=k?vv.height+'px':'';ap.classList.toggle('kb',!!k);if(k)scrollTo(0,0)};vv?.addEventListener('resize',fit);
  navigator.storage?.persist?.().catch(()=>{});
- load().then(()=>{if(broken)panne();else draw();ro.observe(ap);if(clos)visage(1);else cours()});
+ load().then(()=>{if(broken)panne();else draw();if(clos)Ouverture.prepare();else if(!broken)Ouverture.lance(ap);ro.observe(ap);if(clos)visage(1);else cours()});
  let jour=dn(Date.now()),parti=0;document.addEventListener('visibilitychange',()=>{if(broken)return;if(document.hidden){parti=Date.now();if(LK)ap.classList.add('vl');return}ap.classList.remove('vl');if(LK&&!clos&&Date.now()-parti>6e4){fermer();return}if(clos)return;cours();if(dn(Date.now())!==jour){jour=dn(Date.now());if(!v.f)draw()}});
 }
 

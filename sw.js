@@ -1,5 +1,5 @@
 // Garde l'appli dans le téléphone. Aucune donnée personnelle ne passe ici.
-const C='mon-epargne-e1f40274b1',F=['./','app.css','app.js','catalogue.txt','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
+const C='mon-epargne-28b20ea076',F=['./','app.css','app.js','catalogue.txt','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 // Dès que tout est téléchargé, la nouvelle version prend la place de l'ancienne : l'iPhone n'attend pas la fermeture.
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('mon-epargne-')&&x!==C).map(x=>caches.delete(x)))).then(()=>clients.claim())));
