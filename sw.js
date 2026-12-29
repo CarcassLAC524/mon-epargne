@@ -1,6 +1,7 @@
 // Garde l'appli dans le téléphone. Aucune donnée personnelle ne passe ici.
-const C='mon-epargne-629780373f',F=['./','app.css','app.js','catalogue.txt','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(f=>new Request(f,{cache:'reload'}))))));
+const C='mon-epargne-ff7cfa0d8f',F=['./','app.css','app.js','catalogue.txt','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
+// Dès que tout est téléchargé, la nouvelle version prend la place de l'ancienne : l'iPhone n'attend pas la fermeture.
+self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('mon-epargne-')&&x!==C).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;
  // Les cours : toujours les plus récents, sinon les derniers reçus.
