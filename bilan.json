@@ -6,43 +6,47 @@
   "E 20261226": 2
  },
  "isin": {
-  "act": 1378,
-  "etf": 3697,
-  "fds": 3360
+  "act": 3924,
+  "etf": 0,
+  "fds": 0
  },
- "demandes": 7738,
- "trouves": 7233,
- "s_recherche": 228,
+ "demandes": 2598,
+ "trouves": 10440,
+ "s_recherche": 59,
  "retenus": {
-  "act": 1847,
+  "act": 4120,
   "etf": 3240,
   "fds": 3008,
   "cry": 39
  },
  "devises": {
-  "AUD": 5,
-  "MXN": 1,
-  "NOK": 1,
-  "SGD": 14,
-  "HKD": 3,
   "CNH": 1,
-  "USD": 1631,
-  "PLN": 2,
-  "GBP": 226,
-  "EUR": 5962,
+  "SGD": 14,
+  "DKK": 113,
   "ZAc": 1,
-  "CZK": 9,
-  "SEK": 21,
-  "CAD": 6,
-  "JPY": 46,
-  "CHF": 60,
+  "USD": 1639,
+  "SEK": 718,
+  "GBP": 226,
+  "AUD": 6,
+  "HKD": 3,
+  "PLN": 372,
+  "HUF": 21,
+  "ISK": 24,
+  "MXN": 1,
+  "CAD": 16,
+  "EUR": 6647,
+  "GBp": 154,
+  "CHF": 62,
   "CNY": 1,
-  "GBp": 144
+  "CZK": 23,
+  "JPY": 46,
+  "NOK": 236,
+  "RON": 83
  },
- "avec_isin": 7148,
+ "avec_isin": 9424,
  "codes": {
-  "200": 8154
+  "200": 3124
  },
  "refus": 0,
- "secondes": 252
+ "secondes": 78
 }
