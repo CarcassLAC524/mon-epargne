@@ -27,8 +27,8 @@ p=tous(S);old={}
 if os.path.exists('cours.json'):old=json.load(open('cours.json'))['c']
 DIV={'GBp':('GBP',100),'GBX':('GBP',100),'ZAc':('ZAR',100),'ILA':('ILS',100)}
 dev={DIV.get(x[1],(x[1],1))[0] for x in p.values()}-{'EUR'}
-fx=tous([d+'EUR=X' for d in sorted(dev|{'USD'})]+['GC=F','SI=F'])
-tx={'EUR':1.0};tx.update({k[:3]:v[0] for k,v in fx.items() if k.endswith('EUR=X')})
+fx=tous(['EUR'+d+'=X' for d in sorted(dev|{'USD'})]+['GC=F','SI=F'])
+tx={'EUR':1.0};tx.update({k[3:6]:1/v[0] for k,v in fx.items() if k.startswith('EUR') and v[0]>0})
 c=dict((k,v) for k,v in old.items() if k in set(S)|{'XAU','XAG'});neuf=0
 for s,(x,d,t) in p.items():
     b,q=DIV.get(d,(d,1))

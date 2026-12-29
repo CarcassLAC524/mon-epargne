@@ -1884,249 +1884,38 @@ USDC-EUR||cry|USD Coin
 VET-EUR||cry|VeChain
 XRP-EUR||cry|XRP
 ZEC-EUR||cry|Zcash
-AW43.F|LU0179866438|div|AXA World Funds - Optimal Income Fund
-AW47.F|LU0179866354|div|AXA World Funds - Optimal Income Fund
 0P0000ZFKW.F|LU0931222755|div|AXAIMFIIS Europe Short Dur HY F Dis EUR
-0P00012BB1|LU0931226079|div|AXAIMFIIS US Short Dur HY A Dis MlyflUSD
-0P00015VZ9.F|LU1164219682|div|AXAWF Euro Credit Total Ret A Cap EUR
-0P0001BJX9.F|LU1164219922|div|AXAWF Euro Credit Total Ret A Dis EUR
-0P0000YEFJ.F|LU0465917044|div|AXAWF Global Optimal Income A Cap EUR
-0P00012DYW.F|LU0465917127|div|AXAWF Global Optimal Income A Dis gr EUR
 0P00006CAL.F|LU0266012235|div|AXAWF Global Rl Est A Cap EUR
-0P00007Y2K.F|LU0266013126|div|AXAWF People & Planet Eq A Cap EUR
 0P0001IM19.F|LU1997244873|div|Allianz China A Shares A EUR
 0P00017PQ3.F|LU1089088311|div|Allianz Dyn MltAst Stgy SRI75 A EUR
-0P0001QK4X.F|LU2575877977|div|Allianz Euro Cash AT EUR
 C870.MU|LU0239367716|div|Allianz FinanzPlan 2030
 KZ20.MU|LU0239368102|div|Allianz FinanzPlan 2035
 94T0.MU|LU0239368953|div|Allianz FinanzPlan 2040
 Q9U0.MU|LU0239369506|div|Allianz FinanzPlan 2045
 JI70.MU|LU0239384059|div|Allianz FinanzPlan 2050
-CBC.F|LU0052221412|div|Allianz Global Investors - CB Geldmarkt Deutschland I
-ZZRB.DU|LU0585535577|div|Allianz Global Investors - CB Geldmarkt Deutschland I
 DJEQ.SG|LU0293294277|div|Allianz Global Investors Fund - Allianz Enhanced Short Term Euro
-AZHA.F|LU0908554255|div|Allianz Global Investors Fund - Allianz Europe Equity Growth Select
-UQ2C.F|LU0342677829|div|Allianz Global Investors Fund - Allianz Global Equity Unconstrained
 AH8A.F|LU0589944643|div|Allianz Global Investors Fund - Allianz Global Metals and Mining Fund
 AH8I.F|LU0604766674|div|Allianz Global Investors Fund - Allianz Global Metals and Mining Fund
 UQ2D.F|LU0158827195|div|Allianz Global Investors Fund - Allianz Global Sustainability
-AH8T.MU|LU0964807845|div|Allianz Global Investors Fund - Allianz Income and Growth
-AH8X.F|LU0766462104|div|Allianz Global Investors Fund - Allianz Income and Growth
-ZZRD.MU|LU0820561909|div|Allianz Global Investors Fund - Allianz Income and Growth
-LU0820561818.SG|LU0820561818|div|Allianz Income and Growth
-0P00017IA5.F|LU1291192091|div|Allianz Income and Growth RT H2 EUR
 RM50.MU|LU0057107152|div|Allianz PIMCO Money Market US $
 0P0001LG74.F|LU2048585439|div|Allianz Smart Energy A EUR
-LU2297532827.LU|LU2297532827|div|Amun Ind ACEGB I15
-LU2430581046.LU|LU2430581046|div|Amun Ind ACGGB I12
-LU0557865424.LU|LU0557865424|div|Amun Ind ACME OE C
-LU0996182217.LU|LU0996182217|div|Amun Ind AIMW OE D
-LU0996182050-USD.LU|LU0996182050|div|Amun Ind AIMW OU C
-LU0557865341.LU|LU0557865341|div|Amun Ind AMEES OE
-LU2219646168.LU|LU2219646168|div|Amun Ind AMESCPA I
-LU1861137054.LU|LU1861137054|div|Amun Ind AMESCPA O
-LU0996180609.LU|LU0996180609|div|Amun Ind AMJEBT OE
-LU0996180781.LU|LU0996180781|div|Amun Ind AMJEBT OE
-LU0557865770.LU|LU0557865770|div|Amun Ind AMNAEBT O
-LU0557865853.LU|LU0557865853|div|Amun Ind AMPEJSCPA
-0P0001P4Y8.F|LU2430581129|div|Amundi Core Euro Govt Bd I12E Acc
-0P0001INI6.F|LU2037748931|div|Amundi EUR Corporate Bd 0-3Y ESG A13E
-0P0001J3V9.L|LU2089234632|div|Amundi EUR Corporate Bond ESG IG-C
 0P00019M0S.F|LU1431872925|div|Amundi FS Diversif Inc Best Sel A€AD D
 0P00015DFN.F|LU1121646779|div|Amundi FS Multi-Asset Bal A € C
 0P00015DFO.F|LU1121646852|div|Amundi FS Multi-Asset Bal C € C
-0P00015DFR.F|LU1121647157|div|Amundi FS Multi-Asset Growth A C
-LU0568621022-USD.LU|LU0568621022|div|Amundi Fds Cash USD I2 USD C
-LU0616241476.LU|LU0616241476|div|Amundi Fds Euro Aggt Bd A EUR C
-LU0616240585.LU|LU0616240585|div|Amundi Fds Euro Aggt Bd I EUR C
 0P0001HAYA.F|LU1941681956|div|Amundi Fds MA Consrv Rspnb A EUR C
 0P00018EMH.F|LU1433245245|div|Amundi Fds Protect 90 A2 EUR C
-ACU1.MU|LU1883318823|div|Amundi Funds - Global Equity Responsible Fund
-AME7.MU|LU1883320480|div|Amundi Funds - Global Equity Responsible Fund
 ACUB.MU|LU1883330281|div|Amundi Funds - Global Multi-Asset Conservative Fund
-AK85.MU|LU1883866367|div|Amundi Funds - Real Assets Target Income
 AMEB.MU|LU1883874114|div|Amundi Funds - US Pioneer Fund
-0P0001Q8QG.F|LU2470620928|div|Amundi Glb Aggt Bd 1-5Y ESG I13 HE C
-0P0001N36S.SW|LU2343868753|div|Amundi Glbl InflLnkd Bd Sel I13HCEXFCHFC
-0P0001N4XR.F|LU2360786805|div|Amundi Glbl InflLnkd Bd Sel I13HE EUR C
-0P0001N36R.F|LU2343878984|div|Amundi Glbl InflLnkd Bd Sel I13HEEXFEURC
-0P0001N36T.L|LU2343866039|div|Amundi Glbl InflLnkd Bd Sel I13HGEXFGBPD
-0P0001N36Q|LU2343996083|div|Amundi Glbl InflLnkd Bd Sel I13HUEXFUSDC
-0P0001VATU.IR|LU2439113114|div|Amundi IS - Amundi Cr GlbAggBd -I13HN(C)
-0P0001LK91.F|LU1818749456|div|Amundi IS Core Global Gvt Bd A4E-C
-0P0001I86Y.F|LU1854486492|div|Amundi IS Core Global Gvt Bd A4HE-C
-LU0389812933.LU|LU0389812933|div|Amundi IS Core Global Gvt Bd AHE-C
-LU0389813071.LU|LU0389813071|div|Amundi IS Core Global Gvt Bd AHE-D
-0P0001XRW5.F|LU2244410531|div|Amundi IS Core Global Gvt Bd I13HE-C
-0P0001LK58.F|LU2269164070|div|Amundi IS Core Global Gvt Bd I16HE-C
-LU0389812693.LU|LU0389812693|div|Amundi IS Core Global Gvt Bd IHE-C
-LU0389812776.LU|LU0389812776|div|Amundi IS Core Global Gvt Bd IHE-D
-LU0389812859.LU|LU0389812859|div|Amundi IS Core Global Gvt Bd MHE-C
-0P0001OO2F.SI|LU2420246139|div|Amundi IS Core MSCI Emerg Mkts A12S Acc
-0P0001OO2G|LU2420245750|div|Amundi IS Core MSCI Emerg Mkts A12U Acc
-0P00015QOW.F|LU1162503061|div|Amundi IS Core MSCI Emerg Mkts A3E-C
-0P00015QOX.F|LU1162503145|div|Amundi IS Core MSCI Emerg Mkts A3E-D
-0P00015QOY|LU1162503491|div|Amundi IS Core MSCI Emerg Mkts A3U-D
-0P00012TNM.F|LU0996177134|div|Amundi IS Core MSCI Emerg Mkts AE-C
-0P00012TNN.F|LU0996177217|div|Amundi IS Core MSCI Emerg Mkts AE-D
-0P00011MU1|LU0996176912|div|Amundi IS Core MSCI Emerg Mkts AU-C
-0P00012O3Q|LU0996177050|div|Amundi IS Core MSCI Emerg Mkts AU-D
-LU1854486658-GBP.LU|LU1854486658|div|Amundi IS Core MSCI Emerg Mkts I14G-C
-0P00011MU2.F|LU0996175948|div|Amundi IS Core MSCI Emerg Mkts IE-C
-0P00012O3R.F|LU0996176086|div|Amundi IS Core MSCI Emerg Mkts IE-D
-0P00012O3S.L|LU0996176243|div|Amundi IS Core MSCI Emerg Mkts IG-C
-LU0996176326-GBP.LU|LU0996176326|div|Amundi IS Core MSCI Emerg Mkts IG-D
-LU0996175781-USD.LU|LU0996175781|div|Amundi IS Core MSCI Emerg Mkts IU-C
-0P00012O3U|LU0996175864|div|Amundi IS Core MSCI Emerg Mkts IU-D
-0P00012O3V.F|LU0996176599|div|Amundi IS Core MSCI Emerg Mkts ME-C
-0P00012TNO.F|LU0996176755|div|Amundi IS Core MSCI Emerg Mkts OE-C
-0P00012TNP.F|LU0996176839|div|Amundi IS Core MSCI Emerg Mkts OE-D
-LU0996176672-USD.LU|LU0996176672|div|Amundi IS Core MSCI Emerg Mkts OU-C
-0P00012O3W.F|LU0996177308|div|Amundi IS Core MSCI Emerg Mkts RE-C
-0P00012O3X.F|LU0996177480|div|Amundi IS Core MSCI Emerg Mkts RE-D
-0P0001VE11.F|LU2244411265|div|Amundi IS Core MSCI EmergMktsIE EXF-I13E
-LU0389811885.LU|LU0389811885|div|Amundi IS Core MSCI Europe AE-C
-LU0389811968.LU|LU0389811968|div|Amundi IS Core MSCI Europe AE-D
-0P0001EP13.F|LU1732798928|div|Amundi IS Core MSCI Europe I13E-D
-LU0389811539.LU|LU0389811539|div|Amundi IS Core MSCI Europe IE-C
-LU0389811612.LU|LU0389811612|div|Amundi IS Core MSCI Europe IE-D
-LU0389811703.LU|LU0389811703|div|Amundi IS Core MSCI Europe ME-C
 0P0001NAEB.F|LU2244411349|div|Amundi IS FTSE EPRA NAREIT Global I14E-C
 0P0001EMLN.L|LU1854486229|div|Amundi IS FTSE EPRA NAREIT Global I14G-C
-0P00012PP6.F|LU0996182563|div|Amundi IS MSCI World AE-C
-0P00012PP7.F|LU0996182647|div|Amundi IS MSCI World AE-D
-LU0996182308-USD.LU|LU0996182308|div|Amundi IS MSCI World AU-C
-0P00012PP5|LU0996182480|div|Amundi IS MSCI World AU-D
-0P0001L6ZR.F|LU2244410960|div|Amundi IS MSCI World I14E-C
-0P0001L6ZP.L|LU2244411000|div|Amundi IS MSCI World I14G-D
-0P00011MU5.F|LU0996181599|div|Amundi IS MSCI World IE-C
-0P00012PP8.F|LU0996181672|div|Amundi IS MSCI World IE-D
-0P00012PP9.L|LU0996181755|div|Amundi IS MSCI World IG-C
-0P00012PPA.L|LU0996181839|div|Amundi IS MSCI World IG-D
-0P00012PPB|LU0996181243|div|Amundi IS MSCI World IU-C
-0P00012PPC|LU0996181326|div|Amundi IS MSCI World IU-D
-0P00012PPD.F|LU0996181912|div|Amundi IS MSCI World ME-C
-0P00012PPH.F|LU0996182720|div|Amundi IS MSCI World RE-C
-0P00012PPI.F|LU0996182993|div|Amundi IS MSCI World RE-D
-0P0001QYOU.F|LU1861133814|div|Amundi IS MSCI World SRI PAB OE Acc
 0P0001OOJG.SI|LU2420246055|div|Amundi IS Prime USA AS
 0P0001ORCB|LU2420245594|div|Amundi IS Prime USA AU
-0P00012SM2.F|LU0996178702|div|Amundi IS S&P 500 ESG OE-D
-0P00012SM3|LU0996178538|div|Amundi IS S&P 500 ESG OU-C
-0P0001VAKY.F|LU2213807204|div|Amundi IS US Corp SRI I14HE (C)
-0P0001ORCC.SI|LU2420246212|div|Amundi IS-Amundi Cr Glb Agg Bd A12HS-C
-0P0001ORCD|LU2420245834|div|Amundi IS-Amundi Cr Glb Agg Bd A12HU-C
-LU1437023085.LU|LU1437023085|div|Amundi IS-Amundi Cr Glb Agg Bd AE C EUR
-0P0001PJAT.ST|LU2490201923|div|Amundi IS-Amundi Cr Glb Agg Bd I14HSK D
-0P000195AZ.F|LU1437021626|div|Amundi IS-Amundi Cr Glb Agg Bd IE-C
-LU1437022350-GBP.LU|LU1437022350|div|Amundi IS-Amundi Cr Glb Agg Bd IG-D
-0P0001K1MB.SW|LU1437022863|div|Amundi IS-Amundi Cr Glb Agg Bd IHC CCHF
-0P000195AY.F|LU1437022434|div|Amundi IS-Amundi Cr Glb Agg Bd IHE-C
-LU2606055692-USD.LU|LU2606055692|div|Amundi IS-Amundi Cr Glb Agg Bd IU EXF C
-LU1437021972-USD.LU|LU1437021972|div|Amundi IS-Amundi Cr Glb Agg Bd IU-C
-LU1437023754-USD.LU|LU1437023754|div|Amundi IS-Amundi Cr Glb Agg Bd RU C$
-0P0001OO2D.SI|LU2420245917|div|Amundi Idx MSCI World A12S-C
-LU2420245321-USD.LU|LU2420245321|div|Amundi Idx MSCI World A12U-C
-0P0001M2K4.F|LU2310798074|div|Amundi Idx MSCI World I13HE-C
-0P0001P1U2.F|LU2451511369|div|Amundi Idx MSCI World I15E-C
-0P0001L7B9.F|LU2228388943|div|Amundi MSCI EM ESG Brd Trnstn A3E C
-0P0001LJ7I.F|LU2249056024|div|Amundi MSCI EMU Clmt Paris Algd IdxIEAcc
-LU0389811455.LU|LU0389811455|div|Amundi MSCI EMU ESG Ldrs Sel AE-D
-LU0389810994.LU|LU0389810994|div|Amundi MSCI EMU ESG Ldrs Sel IE-C
-LU0389811026.LU|LU0389811026|div|Amundi MSCI EMU ESG Ldrs Sel IE-D
-LU0389811299.LU|LU0389811299|div|Amundi MSCI EMU ESG Ldrs Sel ME-C
-LU0389811372.LU|LU0389811372|div|Amundi MSCI EMU ESG Selection - AE (C)
-0P0001V133.F|LU0326732954|div|Amundi MSCI EMUESGBrdTrnstnINDEXI12EEXFC
-0P0001H0X2.F|LU1861137724|div|Amundi MSCI EmMktsSRIClmtPrsAlgd IE C
-0P0001J8GJ.F|LU1861137997|div|Amundi MSCI EmMktsSRIClmtPrsAlgd IE D
-0P0001J2VV.L|LU2089234475|div|Amundi MSCI EmMktsSRIClmtPrsAlgd IG C
-0P0001HR29|LU1861137567|div|Amundi MSCI EmMktsSRIClmtPrsAlgd IU C
-0P0001JHMC|LU2078923948|div|Amundi MSCI Emerging Mkts Scrn IU-EXF
-0P0001H0X4.F|LU1932918052|div|Amundi MSCI EurSRIClmtPrsAlgd A3E D
-LU2360787019.LU|LU2360787019|div|Amundi MSCI EurSRIClmtPrsAlgd I13E Acc
-0P0001FKIR.F|LU1861136320|div|Amundi MSCI EurSRIClmtPrsAlgd IE C
-0P0001FKIS.F|LU1861136593|div|Amundi MSCI EurSRIClmtPrsAlgd IE D
-LU2089234046-GBP.LU|LU2089234046|div|Amundi MSCI EurSRIClmtPrsAlgd IG C
-0P00019E99.F|LU1437020222|div|Amundi MSCI Eurp Clmt Paris Aligned AE C
-0P000197G5.F|LU1437019992|div|Amundi MSCI Eurp Clmt Paris Aligned IE C
-LU1437020065-USD.LU|LU1437020065|div|Amundi MSCI Eurp Clmt Paris Aligned IU
-0P00019E9B.F|LU1437020149|div|Amundi MSCI Eurp Clmt Paris Aligned RE C
-0P00019E9D.L|LU1437019729|div|Amundi MSCI Eurp Clmt Paris Aligned XG C
-0P00015QOV.F|LU1162502337|div|Amundi MSCI Japan ESG BrdTrnstn A3E-DEUR
-0P00012S8Q.F|LU0996180864|div|Amundi MSCI Japan ESG BrdTrnstn AE-C EUR
-0P00012S8R.F|LU0996180948|div|Amundi MSCI Japan ESG BrdTrnstn AE-D EUR
-0P00012S8S.F|LU0996179858|div|Amundi MSCI Japan ESG BrdTrnstn IE-C EUR
-0P00012S8T.F|LU0996179932|div|Amundi MSCI Japan ESG BrdTrnstn IE-D EUR
-LU0996180195-GBP.LU|LU0996180195|div|Amundi MSCI Japan ESG BrdTrnstn IG-C GBP
-0P00012S8V.L|LU0996180278|div|Amundi MSCI Japan ESG BrdTrnstn IG-D GBP
-LU1322783777-CHF.LU|LU1322783777|div|Amundi MSCI Japan ESG BrdTrnstn IHC-CCHF
-0P00012S8W.F|LU0996180351|div|Amundi MSCI Japan ESG BrdTrnstn IHE-CEUR
-LU1322783850-USD.LU|LU1322783850|div|Amundi MSCI Japan ESG BrdTrnstn IHU-CUSD
-0P00012S8Y.T|LU0996179692|div|Amundi MSCI Japan ESG BrdTrnstn IJ-C JPY
-LU0996179775-JPY.LU|LU0996179775|div|Amundi MSCI Japan ESG BrdTrnstn IJ-D JPY
-0P00012S90.F|LU0996181086|div|Amundi MSCI Japan ESG BrdTrnstn RE-C EUR
-0P00012S91.F|LU0996181169|div|Amundi MSCI Japan ESG BrdTrnstn RE-D EUR
-0P0001P84T.F|LU2469335967|div|Amundi MSCI Japan ESG BrdTrnstn RHE EUR
-0P0001N0R7.F|LU2360787100|div|Amundi MSCI Jpn SRI ClmtPrsAlgd I13E Acc
-LU2270400331-GBP.LU|LU2270400331|div|Amundi MSCI Jpn SRI ClmtPrsAlgd IG C
-LU0389812347.LU|LU0389812347|div|Amundi MSCI NrthAmESGBrdTransition-AE(C)
-LU0389812420.LU|LU0389812420|div|Amundi MSCI NrthAmESGBrdTransition-AE(D)
-LU0442407853-USD.LU|LU0442407853|div|Amundi MSCI NrthAmESGBrdTransition-AU(C)
-LU0389812008.LU|LU0389812008|div|Amundi MSCI NrthAmESGBrdTransition-IE(C)
-LU0389812180.LU|LU0389812180|div|Amundi MSCI NrthAmESGBrdTransition-IE(D)
-LU0442407697-USD.LU|LU0442407697|div|Amundi MSCI NrthAmESGBrdTransition-IU(C)
-LU0389812263.LU|LU0389812263|div|Amundi MSCI NrthAmESGBrdTransition-ME(C)
-LU2970734864-GBP.LU|LU2970734864|div|Amundi MSCI Pac Ex Japan Idx I12G Acc
-LU0390717543.LU|LU0390717543|div|Amundi MSCI Pac Ex Jpn SRIClmtPrsAlgdAE
-LU0390718277.LU|LU0390718277|div|Amundi MSCI Pac Ex Jpn SRIClmtPrsAlgdAED
-LU0390718863.LU|LU0390718863|div|Amundi MSCI Pac Ex Jpn SRIClmtPrsAlgdIEC
-LU0390718947.LU|LU0390718947|div|Amundi MSCI Pac Ex Jpn SRIClmtPrsAlgdIED
-0P0001MBQT|LU2297532744|div|Amundi MSCI Pac Ex Jpn SRIClmtPrsAlgdIUC
-0P00015QOZ.F|LU1162502766|div|Amundi MSCI Pac Ex JpnSRIClmtPrsAlgdA3ED
-LU2269164153-GBP.LU|LU2269164153|div|Amundi MSCI UK IMI SRI Clmt PrsAlgdIGGBP
-0P0001VB2Y.F|LU2213807030|div|Amundi MSCI USA SRIClmtPrsAlgdI14EEURAcc
-0P0001H0X0.F|LU1861135512|div|Amundi MSCI USASRIClmtParisAligned-AE(C)
-0P0001J853.F|LU1861134622|div|Amundi MSCI USASRIClmtParisAligned-IE(C)
-0P0001J2VX.L|LU2089234129|div|Amundi MSCI USASRIClmtParisAligned-IG(C)
-0P0001IKYX|LU1861134465|div|Amundi MSCI USASRIClmtParisAligned-IU(C)
-0P00019FMP.F|LU1437021204|div|Amundi MSCI World ESG Broad Trnstn AE
-0P0001KIMB.L|LU1948821811|div|Amundi MSCI World ESG Broad Trnstn I14G
-0P00019FMQ.F|LU1437020909|div|Amundi MSCI World ESG Broad Trnstn IE
-0P00019FMR.L|LU1437020818|div|Amundi MSCI World ESG Broad Trnstn IG
-0P00019FMT.F|LU1437021113|div|Amundi MSCI World ESG Broad Trnstn RE
-0P00019FMU.F|LU1437020735|div|Amundi MSCI World ESG Broad Trnstn XE
-0P0001J2VY.L|LU2089234392|div|Amundi MSCI World SRI Clmt Prs AlgdIGC
-0P0001N0R5.F|LU2360786987|div|Amundi MSCI World SRI ClmtPrsAlgdI13EAcc
-0P0001IAIS.F|LU1861134978|div|Amundi MSCIUSASRIClmtParisAligned-IHE(C)
-0P00012SMP.F|LU0996179262|div|Amundi S&P 500 Screened INDEX A4E Acc
-0P00012SJB.F|LU0996179007|div|Amundi S&P 500 Screened INDEX AE Acc
-0P00012SJC.F|LU0996179189|div|Amundi S&P 500 Screened INDEX AE Dist
-0P0002CEVF.F|LU3277843747|div|Amundi S&P 500 Screened INDEX AHE Acc
-LU0996178884-USD.LU|LU0996178884|div|Amundi S&P 500 Screened INDEX AU Acc
-0P00012SM6|LU0996178967|div|Amundi S&P 500 Screened INDEX AU Dist
-0P00012S9G.F|LU0996177720|div|Amundi S&P 500 Screened INDEX IE Acc
-0P00012SL0.L|LU0996178025|div|Amundi S&P 500 Screened INDEX IG Acc
-0P00012SL1.L|LU0996178298|div|Amundi S&P 500 Screened INDEX IG Dist
-0P00012SKZ.F|LU0996178371|div|Amundi S&P 500 Screened INDEX IHE Acc
-0P00012SL2|LU0996177563|div|Amundi S&P 500 Screened INDEX IU Acc
-0P00012SL3|LU0996177647|div|Amundi S&P 500 Screened INDEX IU Dist
-0P00012SL5.F|LU0996179346|div|Amundi S&P 500 Screened INDEX RE Acc
-0P00012SL6.F|LU0996179429|div|Amundi S&P 500 Screened INDEX RE Dist
-0P0001FHQ4.F|LU1854487201|div|Amundi S&P 500 Screened INDEX RHE Acc
 P5U7.F|LU0271695388|div|Amundi S.F. - EUR Commodities
-LU2089234715-GBP.LU|LU2089234715|div|Amundi USD Corporate Bond ESG IG Acc
-0P0001I3HY.F|LU1806494503|div|Amundi USD Corporate Bond ESG IHE Inc
-0P0001I3HZ|LU1806494099|div|Amundi USD Corporate Bond ESG IU Acc
-0P0001N0R8.F|LU2360787282|div|AmundiMSCIUSASRIClmtParisAligned-I13E(C)
-LU1323998911-USD.LU|LU1323998911|div|BGF Asian Multi-Asset Income A2
 LU2555204317-USD.LU|LU2555204317|div|BGF China Multi-Asset A2
 0P0001O60B.F|LU2377032862|div|BGF Climate Transition Multi-Ast A2
 0P0001YON0|LU3184966250|div|BGF Diversified Tactical Fund A2
-LU1564329032-USD.LU|LU1564329032|div|BGF Dynamic High Inc A2
-0P0001CP0R.F|LU1706154686|div|BGF Dynamic High Income A6 EUR H
 0P0000GAU8.F|LU0359002093|div|BGF Emerging Markets Lcl Ccy Bd A2 EUR H
 LU0432365988.LU|LU0432365988|div|BGF Euro Reserve A2
-LU1845136925.LU|LU1845136925|div|BGF European Multi-Asset Income A2
 0P0001EI7V.F|LU1861217674|div|BGF FinTech A2 EUR Hedged
 LU0072462426-USD.LU|LU0072462426|div|BGF Global Allocation A2
 LU0468326631-AUD.LU|LU0468326631|div|BGF Global Allocation A2 AUD Hedged
@@ -2136,30 +1925,22 @@ LU0784385840-USD.LU|LU0784385840|div|BGF Global Multi-Asset Inc A2
 0P000152JK.F|LU1133085917|div|BGF Global Multi-Asset Inc A6 EUR H
 0P0000WFBH.HK|LU0784385170|div|BGF Global Multi-Asset Inc A6 HKD H
 LU2368536913-USD.LU|LU2368536913|div|BGF MyMap Cautious A2 USD H
-0P0001O78R|LU2368536160|div|BGF MyMap Growth A2 USD H
 0P0001O78U|LU2368540436|div|BGF MyMap Moderate A2 USD H
 LU0006061419-USD.LU|LU0006061419|div|BGF US Dollar Reserve A2
 LU0842063009-USD.LU|LU0842063009|div|BGF World Real Estate Securities A2
 0P0001KTZ1.F|LU2194447459|div|BNP ECPI Global ESG Blue Ecnmy Trk Cl
 B0Q0.MU|LU0283511359|div|BNP PARIBAS FUNDS - European Real Estate Securities Classc
-XU6P.MU|LU0265267285|div|BNP PARIBAS FUNDS Brazil Equity
 Y5Y0.MU|LU0823421846|div|BNP PARIBAS FUNDS Disruptive Technology
 VN30.MU|LU0823437925|div|BNP PARIBAS FUNDS Green Tigers
 PACM.F|LU0089290844|div|BNP PARIBAS FUNDS Target Risk Balanced
 PACN.F|LU0089291651|div|BNP PARIBAS FUNDS Target Risk Balanced
 PAC2.F|LU0347711466|div|BNP Paribas - Global Environment Fund
-LU2993391494-USD.LU|LU2993391494|div|BNP Paribas Easy S&P 500 II TrkPrivl$Acc
 PAC5.F|LU0406802339|div|BNP Paribas Funds - Climate Impact
 ASR2.MU|LU0823411706|div|BNP Paribas Funds - Consumer Innovators
 ZSRG.MU|LU0823412423|div|BNP Paribas Funds - Consumer Innovators
 ASR0.MU|LU0823414635|div|BNP Paribas Funds - Energy Transition
 ASRH.MU|LU0823414718|div|BNP Paribas Funds - Energy Transition
-U9L0.MU|LU0083137926|div|BNP Paribas Funds - Euro Money Market Fund
 XU6G.F|LU0823416762|div|BNP Paribas Funds - Health Care Innovators
-C6O0.MU|LU0325598166|div|BNP Paribas Funds Enhanced Bond 6 Months
-X1S0.MU|LU0325598323|div|BNP Paribas Funds Enhanced Bond 6 Months
-LU0083138064.SG|LU0083138064|div|BNP Paribas Funds Euro Money Ma
-0P0001LTAA.F|LU2244386483|div|BNP Prbs Esy € HY SRI Fssl FrTrkPrvl€Acc
 LU1291092200-USD.LU|LU1291092200|div|BNPP E JPM Scrn EMBI Glb Dvr Cmps TrkIC
 LU1291091905-USD.LU|LU1291091905|div|BNPP E JPM Scrn EMBI Glb Dvr Cmps TrkPrC
 0P00017K2S.F|LU1291092549|div|BNPP E JPM Scrn EMBI Glb Dvr CmpsTrkIH€C
@@ -2167,38 +1948,7 @@ LU2885123450-USD.LU|LU2885123450|div|BNPP E JPM Scrn EMBI Glb Dvr CmpsTrkIPlC
 0P0001RF2D.F|LU2607530537|div|BNPP E JPM Scrn EMBI Glb Dvr CmpsTrkPr€C
 0P00017K2Q.F|LU1291092119|div|BNPP E JPM Scrn EMBI Glb DvrCmpsTrkPrH€C
 0P0001U4UF.F|LU2885123617|div|BNPP E JPM Scrn EMBI GlbDvrCmpsTrkIPlH€C
-0P00017IR5.F|LU1291098660|div|BNPP E MSCI EMU MIN TE Trk Privl Cap
-0P0001INHG.F|LU1953137764|div|BNPP E MSCI EMU SRI PAB Track Cl Cap
-0P0001IIL2.F|LU1953137848|div|BNPP E MSCI EMU SRI PAB Track Pr Acc
-0P00018DEP|LU1291098157|div|BNPP E MSCI Em SRI PAB Track Pr C
-0P00017KIK|LU1291097423|div|BNPP E MSCI Emerging Min TE PrivlCap
-0P0001RGUK.F|LU2607530701|div|BNPP E MSCI Emerging Min TETrkPr€C
-0P00017IRA.F|LU1291099478|div|BNPP E MSCI Europe Min TETrkPrivlCap
-0P00017IRB.F|LU1291099635|div|BNPP E MSCI Europe MinTE TrkngPrivlDist
-0P0001EW8H.F|LU1860554978|div|BNPP E MSCI Europe SRI PAB Trk I C
-0P0001D34V.F|LU1753045688|div|BNPP E MSCI Europe SRI PAB Trk Pr C
-0P00017JS1.F|LU1291101126|div|BNPP E MSCI Eurp SmCp SRIPABETFTrkPrvlCp
-0P0001D34X.F|LU1753046579|div|BNPP E MSCI Japan SRI PAB Trk Pr C
-0P00017K3L.F|LU1291102108|div|BNPP E MSCI Jpn Min TE Trk Privl Cap
-0P00017K3M.F|LU1291102280|div|BNPP E MSCI Jpn Min TE Trk Privl Dis
-0P00017JS5.F|LU1291105895|div|BNPP E MSCI PacexJpnMinTE Trk Privl Cap
-0P00017JS6.F|LU1291106190|div|BNPP E MSCI PacexJpnMinTE TrkPrivl Dis
-0P00017K3C.F|LU1291104062|div|BNPP E MSCI USA Min TE Trk Privl Cap
-0P00017K3G.F|LU1291104906|div|BNPP E MSCI USA Min TE Trk Privl HEURCap
-LU2607531006-USD.LU|LU2607531006|div|BNPP E MSCI USA Min TETrkPr$Cap
-0P00017K3U|LU1291108485|div|BNPP E MSCI Wld PAB TrkPrl C
 0P0001XG9S.F|LU3127998550|div|BNPP E Overnight Trk E EUR Cap
-0P0001IMOD.F|LU2008760758|div|BNPP E € Corp Bond SRI PAB 1-3Y Tr I Acc
-0P0001INHI.F|LU2008760675|div|BNPP E € Corp Bond SRI PAB 1-3Y Tr PrInc
-0P0001UE52.F|LU2954943440|div|BNPP E € Corp Bond SRI PAB 3-5Y Tr PrAcc
-0P00017IJR.F|LU1291093273|div|BNPP Easy JPM Tltd EMU Govt Bd IG TrkI C
-0P00017IJS.F|LU1291092978|div|BNPP Easy JPM Tltd EMU Govt Bd IG TrkPrC
-0P00017IJT.F|LU1291093190|div|BNPP Easy JPM Tltd EMU Govt Bd IG TrkPrD
-LU1291103171-USD.LU|LU1291103171|div|BNPP Easy MSCI USA SRI PAB TrkPrCap
-LU1811365292.LU|LU1811365292|div|Blac Glo iEMGBIFL
-LU1811364642.LU|LU1811364642|div|Blac Glo iJEIFL D2
-LU1811363917.LU|LU1811363917|div|Blac Glo iNAEIFL D
-LU1811364998.LU|LU1811364998|div|Blac Glo iPeJEIFL
 MI90.F|LU0212925753|div|BlackRock Global Funds - Global Allocation Fund
 XMHP.F|LU0240613025|div|BlackRock Global Funds - Global Allocation Fund
 ERDK.F|LU0124384867|div|BlackRock Global Funds - Sustainable Energy Fund
@@ -2206,32 +1956,15 @@ H2Z1.F|LU0408221868|div|BlackRock Global Funds - Sustainable Energy Fund
 ERDN.F|LU0122376428|div|BlackRock Global Funds - World Energy Fund
 H2ZK.F|LU0171304719|div|BlackRock Global Funds - World Financials Fund
 MI9Z.F|LU0106831901|div|BlackRock Global Funds - World Financials Fund
-B3F1.F|LU0724618789|div|BlackRock Global Funds - World Gold Fund
 H2ZH.F|LU0408222320|div|BlackRock Global Funds - World Gold Fund
 MI9S.F|LU0171305526|div|BlackRock Global Funds - World Gold Fund
 ERDU.MU|LU0122379950|div|BlackRock Global Funds - World Healthscience Fund
 ERDV.F|LU0171307068|div|BlackRock Global Funds - World Healthscience Fund
 MI9T.F|LU0172157280|div|BlackRock Global Funds - World Mining Fund
 XMHQ.F|LU0408222593|div|BlackRock Global Funds - World Mining Fund
-2UJE.MU|LU1298145357|div|BlackRock Strategic Funds - Managed Index Portfolios Growth Fund
-B3F4.F|LU1273675402|div|BlackRock Strategic Funds - Managed Index Portfolios Growth Fund
-XMHV.F|LU1241524880|div|BlackRock Strategic Funds - Managed Index Portfolios Growth Fund
-33UL.MU|LU1564329115|div|Blackrock Global Fund - Dynamic High Income Fund
-B3F5.MU|LU0784383399|div|Blackrock Global Funds - Global Multi-Asset Income Fund
-B3F6.MU|LU1062843690|div|Blackrock Global Funds - Global Multi-Asset Income Fund
-XMHY.MU|LU0784383712|div|Blackrock Global Funds - Global Multi-Asset Income Fund
-ASRU.MU|LU1150255971|div|Bnp Paribas Islamic Fund - Hilal Income
-2UJC.MU|LU1298142255|div|Bsf Blackrock Managed Index Portfolios - Defensive
-B3F2.F|LU1273675238|div|Bsf Blackrock Managed Index Portfolios - Defensive
-XMHT.F|LU1241524617|div|Bsf Blackrock Managed Index Portfolios - Defensive
-2UJD.MU|LU1298143493|div|Bsf Blackrock Managed Index Portfolios - Moderate
-B3F3.F|LU1273675311|div|Bsf Blackrock Managed Index Portfolios - Moderate
-XMHU.F|LU1241524708|div|Bsf Blackrock Managed Index Portfolios - Moderate
 0P00014037.F|LU1103787690|div|CPR Invest Reactive A Acc
 0P00015QP1.F|LU1203020943|div|CPR Invest Reactive A Dist
-0P0001F58X.F|LU1864484214|div|Candriam Equities L Oncology C EUR Cap
 LU0093583077.SG|LU0093583077|div|Candriam Money Market Euro Cap
-Y9U2.F|FR0010149179|div|Carmignac Long-Short European Equities
 Y9U6.F|FR0010135103|div|Carmignac Patrimoine
 Y9UA.F|FR0010306142|div|Carmignac Patrimoine
 Y9UP.F|FR0011269588|div|Carmignac Patrimoine
@@ -2239,15 +1972,8 @@ Y9UP.F|FR0011269588|div|Carmignac Patrimoine
 0P0001ECJK.F|LU1744628287|div|Carmignac Pf Patrimoine Europe A EUR Acc
 C5Q4.F|LU1932476879|div|Carmignac Portfolio - Patrimoine Europe
 C5QA.MU|LU0807690911|div|Carmignac Portfolio Emerging Patrimoine
-C5Q7.MU|LU0336084032|div|Carmignac Portfolio Flexible Bond
-C5QM.MU|LU0992631050|div|Carmignac Portfolio Flexible Bond
-C5QK.MU|LU0992630599|div|Carmignac Portfolio Global Bond
-C5QB.HM|LU0992625839|div|Carmignac Portfolio Investissement
-C5QH.MU|LU1317704051|div|Carmignac Portfolio Long Short European Equities
 C5QC.MU|LU1163533422|div|Carmignac Portfolio Patrimoine
 C5QD.F|LU1163533778|div|Carmignac Portfolio Patrimoine
-0P0001R7IR.F|IE000I023S23|div|Comgest Gr America EUR Acc
-0P0001RKZL.F|IE000AGFGV76|div|Comgest Gr America EUR Dis
 5L42.F|LU0284394235|div|DNCA Invest - Eurose
 5L48.MU|LU0284394151|div|DNCA Invest - Eurose
 HVJ8.F|LU0093746120|div|DWS Concept ARTS Balanced
@@ -2259,8 +1985,6 @@ FP7R.F|LU0649391066|div|DWS Funds - DWS ESG Zinseinkommen
 0P00016WIT.F|LU1217268405|div|DWS Garant 80 ETF-Portfolio
 DWSA.F|LU0145648456|div|DWS Invest - Deutsche Invest Top Asia
 HVJT.MU|LU1868537090|div|DWS Invest ESG Dynamic Opportunities
-0P00015K5V.F|LU1054320897|div|DWS Invest ESG Multi Asset Income LC
-0P000137GV.F|LU1054320970|div|DWS Invest ESG Multi Asset Income LD
 0P0001HFG4.F|LU1881477043|div|DWS Invest Enh Cmdty Strat LC
 0P0001CEG7.F|LU1663931670|div|DWS Invest Global Infras TFD
 FGM8.MU|LU0507268513|div|DWS Invest Global Real Estate Securities
@@ -2270,137 +1994,52 @@ FP75.F|LU0781238778|div|DWS Invest II - US Top Dividend
 0P00011SBE.F|LU0781239586|div|DWS Invest II ESG US Top Div LCH P
 0P0000WF1S.F|LU0781238851|div|DWS Invest II ESG US Top Div LD
 DWA6.MU|LU1054321358|div|DWS Invest Multi Opportunities
-DI4C.F|LU0080237943|div|DWS Portfolio - DWS Euro Ultra Short Fixed Income Fund (3-6M)
 0P0001CNB0.F|LU1740984924|div|DWS Strategic Balance LC
 0P0001FKP2.F|LU1922430332|div|DWS Strategic Balance LD
 0P0001FKP3.F|LU1922432890|div|DWS Strategic Defensive LD
 DI44.F|LU0041580167|div|DWS USD Floating Rate Notes
 DI4E.F|LU0011254512|div|DWS Vorsorge Geldmarkt
-FGMF.F|LU0145652052|div|Deutsche Invest I - Deutsche Invest I Euro-Gov Bonds
-FGMG.F|LU0145652300|div|Deutsche Invest I - Deutsche Invest I Euro-Gov Bonds
-FKNR.F|LU0145652649|div|Deutsche Invest I - Deutsche Invest I Euro-Gov Bonds
-EHQB.MU|LU0969069516|div|Echiquier Fund - Echiquier Agenor Mid Cap Europe
 LXFP.F|LU0279509904|div|Ethna - Defensiv
 OPJ7.SG|LU0337539778|div|EuroSwitch World Profile StarLux
-FJ2M.SG|LU0052588471|div|Fidelity Funds - Euro Balanced Fund
-FPGV.F|LU0346389934|div|Fidelity Funds - Euro Balanced Fund
-FPIP.F|LU0283900842|div|Fidelity Funds - Euro Balanced Fund
-FJ2A.F|LU0064964074|div|Fidelity Funds - Euro Cash Fund
-FPIV.F|LU0261953490|div|Fidelity Funds - Euro Cash Fund
 XC48.F|LU0215158840|div|Fidelity Funds - Fidelity Target 2025 (Euro) Fund
 XC44.F|LU0215159145|div|Fidelity Funds - Fidelity Target 2030 (Euro) Fund
-FJ2K.MU|LU0905233846|div|Fidelity Funds - Global Multi Asset Income Fund
-FPIS.MU|LU0987487336|div|Fidelity Funds - Global Multi Asset Income Fund
-XC43.MU|LU1116430247|div|Fidelity Funds - Global Multi Asset Income Fund
 2LT0.MU|LU1431864153|div|Fidelity Funds - SMART Global Moderate Fund
 XC4T.F|LU1431864237|div|Fidelity Funds - SMART Global Moderate Fund
-FJ23.F|LU0064963852|div|Fidelity Funds - US Dollar Cash Fund
-XC4E.F|LU0261952922|div|Fidelity Funds - US Dollar Cash Fund
 0P00014LND.F|LU1129851157|div|Fidelity Glb Mlt Ast Inc Zins&DivAGDEURH
-0P0001CJGK.F|IE00BYX5M476|div|Fidelity MSCI Emerg Mkts Indx EUR P Acc
-0P0001CJGN.F|IE00BYX5MD61|div|Fidelity MSCI Europe Indx EUR P Acc
-0P0001CJGO.F|IE00BYX5ML46|div|Fidelity MSCI Europe Indx EUR P Acc H
-0P0001CLDI.F|IE00BYX5N771|div|Fidelity MSCI Japan Index EUR P Acc
-0P0001CJGR.F|IE00BYX5NH74|div|Fidelity MSCI Japan Index EUR P Acc H
-0P0001CLDK.F|IE00BYX5NX33|div|Fidelity MSCI World Index EUR P Acc
-0P0001CJGV.F|IE00BYX5P602|div|Fidelity MSCI World Index EUR P Acc H
-0P0001CLDM.F|IE00BYX5MX67|div|Fidelity S&P 500 Index EUR P Acc
-0P0001CJGZ.F|IE00BYX5N110|div|Fidelity S&P 500 Index EUR P Acc H
 0P00012DCJ.F|LU1025014207|div|Fidelity Target 2045 A-Dis-EUR
-FEP1.MU|IE00BYX5M039|div|Fidelity Ucits II Icav - Fidelity Msci Emerging Markets Index Fund
-FEP9.MU|IE00BYX5N334|div|Fidelity Ucits II Icav - Fidelity Msci Japan Index Fund
-10AD.F|LU0433182416|div|First Eagle Amundi SICAV
-WZF0.F|LU0366179009|div|Flossbach von Storch - Global Convertible Bond
 WZFZ.F|LU0366178969|div|Flossbach von Storch - Global Quality
 S6TD.F|LU0323578145|div|Flossbach von Storch - Multi Asset - Balanced
 IUK5.MU|LU1245470163|div|Flossbach von Storch - Multi Asset - Defensive
 S6TC.F|LU0323577923|div|Flossbach von Storch - Multi Asset - Defensive
-S6TE.F|LU0323578491|div|Flossbach von Storch - Multi Asset - Growth
 IUK0.MU|LU1280372688|div|Flossbach von Storch - Multiple Opportunities II
-LU0195948822-USD.LU|LU0195948822|div|Franklin Biotechnology Discv I(acc)USD
 LU0229948244-USD.LU|LU0229948244|div|Franklin Global Real Estate A(Qdis)USD
 LU0229948087-USD.LU|LU0229948087|div|Franklin Global Real Estate A(acc)USD
 LU0229949309-USD.LU|LU0229949309|div|Franklin Global Real Estate I(acc)USD
-LU0195951883-USD.LU|LU0195951883|div|Franklin Income I(acc)USD
-LU0195949986-USD.LU|LU0195949986|div|Franklin Mutual US Value I acc USD
-LU0300736906-USD.LU|LU0300736906|div|Franklin Natural Resources I(acc)USD
-0P0001YO1D|LU3258450587|div|Franklin OnChain US Govt Lqdty AB $ Ddis
-F7R7.MU|LU0608807516|div|Franklin Templeton Investment Funds - Templeton Emerging Markets Dynamic Income Fund
-F7R9.MU|LU0608807946|div|Franklin Templeton Investment Funds - Templeton Emerging Markets Dynamic Income Fund
-TEPE.F|LU0122613499|div|Franklin Templeton Investment Funds SICAV - Franklin Biotechnology Discovery Fund
 FLX2.MU|LU1147469677|div|Franklin Templeton Investment Funds SICAV - Franklin Diversified Balanced Fund
-FLR2.MU|LU1147470253|div|Franklin Templeton Investment Funds SICAV - Franklin Diversified Conservative Fund
-FLXL.MU|LU0496368142|div|Franklin Templeton Investment Funds SICAV - Franklin Gold and Precious Metals Fund
-FT98.F|LU0496367763|div|Franklin Templeton Investment Funds SICAV - Franklin Gold and Precious Metals Fund
-TES7.MU|LU0352132103|div|Franklin Templeton Investment Funds SICAV - Franklin MENA Fund
-TESG.SG|LU0109392836|div|Franklin Templeton Investment Funds SICAV - Franklin Technology Fund
-0P0001LEG6.F|LU2243567570|div|FvS Foundation Growth R
-0P0001LEG7.F|LU2243567653|div|FvS Foundation Growth RT
 0P00016D3R.F|LU1245470759|div|FvS Multi Asset Balanced RT
-0P00016D40.F|LU1245471211|div|FvS Multi Asset Growth RT
 0P00015F4G.SW|LU1172943745|div|FvS Multiple Opportunities II CHF-RT
 LU1103308471-USD.LU|LU1103308471|div|GS Alternative Trend I Acc USD
-0P0001H38L.F|IE00BHTFVZ61|div|GS Euro Liquid Res Administration Acc T
-0P0001H38J.F|IE00BHTFVX48|div|GS Euro Liquid Res Preferred Acc T
-LU1032466523-USD.LU|LU1032466523|div|GS Global MA Inc Base Acc USD
-LU1032466366-USD.LU|LU1032466366|div|GS Global MA Inc Base Inc USD
-LU1038298870-USD.LU|LU1038298870|div|GS Global MA Inc Base USD GrsMDist
-LU1032466952-USD.LU|LU1032466952|div|GS Global MA Inc I Acc USD
-LU1046545411-USD.LU|LU1046545411|div|GS NA Engy & Engy Infras Eq Base Acc USD
-LU1046545338-USD.LU|LU1046545338|div|GS NA Engy & Engy Infras Eq Base Inc USD
-LU1046545767-USD.LU|LU1046545767|div|GS NA Engy & Engy Infras Eq I Acc USD
-LU1046545684-USD.LU|LU1046545684|div|GS NA Engy & Engy Infras Eq I Inc USD
-0P0001JIQB.L|IE00BL0BL173|div|GS Sterling Liquid Reserve Adm Acc (T)
-0P0001JIQ9.L|IE00BL0BL405|div|GS Sterling Liquid Reserve Inst Acc (T)
-0P0001JIS8.L|IE00BKV42047|div|GS Stlg Government Liquid Res InstAcc(T)
-0P0001JIS9.L|IE00BKV41Z26|div|GS Stlg Government Liquid Res R Acc (T)
-0P0001JIS7.L|IE00BKV42153|div|GS Stlg Government Liquid Res X Acc (T)
-0P0001H38M.T|IE00BHTFW194|div|GS Yen Liquid Res Institutional Acc T
-0P0001H392.T|IE00BJ4SJP04|div|GS Yen Liquid Res X Acc T
 0P0001D53Q.F|IE00BDFK2Z48|div|Goldman Sachs Euro S/T VNAV Instl Acc
-0P0001I7W3|LU2038982661|div|HSBC GIF China A-Shares Equity BC
-0P00018V5B.F|LU1449948840|div|HSBC GIF Multi-Asset Style Factors ZC
-0P0000URE8|LU0692309460|div|HSBC GIF RMB Fixed Income AD
-XU86.F|LU0708055370|div|HSBC Global Investment Funds - Frontier Markets
-7OE0.MU|LU0708054134|div|HSBC Global Investment Funds - RMB Fixed Income
-8M10.MU|LU0708054308|div|HSBC Global Investment Funds - RMB Fixed Income
-R410.MU|LU0782296676|div|HSBC Global Investment Funds - RMB Fixed Income
-HGBP.L|IE000J4HXHK1|div|HSBC Sterling Liquidity Fund UCITS ETF Acc
 0P0001UWV8.F|FR001400BSB7|div|Harmonia 1A (EUR)
 0P0000OMXG.F|LU0503254152|div|Invesco Commodity Allocation A EUR H Acc
 6TV0.MU|LU0367024519|div|Invesco Funds - Invesco Energy Transition Fund
 IUG3.HM|LU0482499067|div|Invesco Funds - Invesco Energy Transition Fund
-IUGF.F|LU0102737730|div|Invesco Funds - Invesco Euro Ultra-Short Term Debt Fund
 IU1C.MU|LU0482498176|div|Invesco Funds, SICAV - Invesco Balanced-Risk Allocation Fund
 IU1D.MU|LU0432616737|div|Invesco Funds, SICAV - Invesco Balanced-Risk Allocation Fund
-IUGE.F|LU0028121183|div|Invesco Funds, SICAV - Invesco USD Reserve Fund
 0P0001M65R.T|LU2243043077|div|JPM Diversified Risk I acc JPY H
-0P0000ZSTK.F|LU0955580625|div|JPM EU Government Bond A dist EUR
-0P00009Y2B|LU0318933305|div|JPM Em Mkts Small Cap D perf acc USD
 0P000019C8.F|LU0210532015|div|JPM Europe Dynamic Techs A acc EUR
 LU0942618132-JPY.LU|LU0942618132|div|JPM Global Healthcare X acc JPY
-0P000188HS.T|LU1410361221|div|JPM Global Macro Opps I acc JPY Hdg
-FH56.MU|LU0363447680|div|JPMorgan Funds - EU Government Bond Fund
 JYJ7.F|LU0208853274|div|JPMorgan Funds - Global Natural Resources Fund
 JYJC.F|LU0210534813|div|JPMorgan Funds - Global Socially Responsible Fund
 0P0000UIHT.F|LU0694238501|div|MS INVF Global Bal Rsk Contr FOF A
-LU0340557775.SG|LU0340557775|div|MSCI USA SRI 10/40 GRTR USD
 0P0001H0TG.F|LU1951229035|div|Mirova Thematic Water R/A EUR
-XTSE.MU|LU0512092221|div|Morgan Stanley Investment Funds SICAV - Global Infrastructure Fund
-0P00013JGO.F|LU1009762938|div|Nordea 1 - Stable Return AI EUR
-XE63.F|LU0255639139|div|Nordea 1, SICAV - Stable Return Fund
-XE67.F|LU0227384020|div|Nordea 1, SICAV - Stable Return Fund
-XE6D.F|LU0351545230|div|Nordea 1, SICAV - Stable Return Fund
-NDJ4.MU|LU0410959117|div|Nordea 1, SICAV - US High Yield Bond Fund
 FAF3.F|LU0632979331|div|ODDO BHF Emerging Markets
 LU0340559557.SG|LU0340559557|div|PICTET-TIMBER-PEUR
-3VC0.MU|LU0248317017|div|Pictet - Asian Equities Ex Japan
 PBF9.F|LU0112497283|div|Pictet - Biotech
 PJA1.F|LU0190162189|div|Pictet - Biotech
 Q5C0.MU|LU0255977539|div|Pictet - Biotech
 PIM1.F|LU0312383663|div|Pictet - Clean Energy
 W3R0.MU|LU0340555134|div|Pictet - Digital Communication
-I3G0.MU|LU0726357873|div|Pictet - EUR Short Term High Yield
 PJAH.F|LU0188499254|div|Pictet - Emerging Markets Index
 PJAD.F|LU0255980913|div|Pictet - Euroland Index
 G7K0.MU|LU0503634734|div|Pictet - High Dividend Selection
@@ -2439,20 +2078,9 @@ LU0188798671-USD.LU|LU0188798671|div|Pictet-USA Index I USD
 0P0001CZ4I.F|LU1777194397|div|Pictet-USA Index IS EUR
 LU0328683478-USD.LU|LU0328683478|div|Pictet-USA Index IS USD
 0P0001U238.F|LU2617521823|div|Prio Partners Core Strategy EUR D
-ROBC.MU|LU0503372608|div|Robeco Capital Growth Funds - RobecoSAM Euro SDG Credits
 2AU0.MU|LU0683716608|div|Schroder International Selection Fund - Global Cities
 3ZJ0.MU|LU0638090042|div|Schroder International Selection Fund - Global Cities
 XR5Z.MU|LU0224509132|div|Schroder International Selection Fund - Global Cities
-ZPJP.F|LU0136043394|div|Schroder International Selection Fund SICAV - EURO Liquidity
-ZPJQ.F|LU0136043550|div|Schroder International Selection Fund SICAV - EURO Liquidity
-ZPJR.F|LU0136043634|div|Schroder International Selection Fund SICAV - EURO Liquidity
-XR5T.F|LU0306804302|div|Schroder International Selection Fund SICAV - Global Climate Change Equity
-SRVR.F|LU0106258741|div|Schroder International Selection Fund SICAV - Global Corporate Bond
-YO60.MU|LU0106258667|div|Schroder International Selection Fund SICAV - Global Corporate Bond
-0I70.F|LU0776411570|div|Schroder International Selection Fund SICAV - Global Diversified Growth
-HV88.F|LU0776410689|div|Schroder International Selection Fund SICAV - Global Diversified Growth
-HV8Z.F|LU0776410762|div|Schroder International Selection Fund SICAV - Global Diversified Growth
-SRV0.F|LU0776410846|div|Schroder International Selection Fund SICAV - Global Diversified Growth
 017U.MU|LU0269905138|div|Schroder International Selection Fund SICAV - Global Emerging Market Opportunities
 0I7P.MU|LU0509642566|div|Schroder International Selection Fund SICAV - Global Emerging Market Opportunities
 ZJPQ.F|LU0269904917|div|Schroder International Selection Fund SICAV - Global Emerging Market Opportunities
@@ -2465,30 +2093,7 @@ SRVY.F|LU0555008191|div|Schroder International Selection Fund SICAV - Global Ene
 0I74.F|LU0776414913|div|Schroder International Selection Fund SICAV - Global Multi-Asset Balanced
 SRVZ.F|LU0776414830|div|Schroder International Selection Fund SICAV - Global Multi-Asset Balanced
 XR5H.F|LU0776414160|div|Schroder International Selection Fund SICAV - Global Multi-Asset Balanced
-HV8W.F|LU0757360531|div|Schroder International Selection Fund SICAV - Global Multi-Asset Income
-HV8Q.MU|LU0557290698|div|Schroder International Selection Fund SICAV - Global Sustainable Growth Fund
-LU0195951610-USD.LU|LU0195951610|div|Templeton Emerging Markets I(acc)USD
-XRZ0.F|LU0570870567|div|Threadneedle (Lux) - Global Smaller Companies
-0P0001LMQL.F|LU2060604845|div|UBS JPM EM Gov BndUSDScrIF hCHF QX acc
-0P0001PYWG.F|LU2160859653|div|UBS JPM EM Gov BndUSDScrIF hEUR I-B dis
-0P0001EVP1.SW|LU1884803575|div|UBS JPM EM Local Gov Bnd IF CHF I-A acc
-0P0001DIPI.SW|LU1831055824|div|UBS JPM EM Local Gov Bnd IF CHF I-B acc
-0P0001IMWB|LU2054449801|div|UBS JPM EM Local Gov Bnd IF USD QX acc
 0P0001OOIA.F|LU2358390594|div|Varenne Valeur IT EUR Acc
-LU1811365029-USD.LU|LU1811365029|div|iShares Em Mkts Govt Bd Idx (LU) D2
-0P0001D9EF.F|LU1811364303|div|iShares Emerging Mkts Eq Idx (LU) D2 EUR
-LU1811364212-USD.LU|LU1811364212|div|iShares Emerging Mkts Eq Idx (LU) D2USDC
-LU0960941754-USD.LU|LU0960941754|div|iShares Emerging Mkts Eq Idx (LU) N7 USD
-0P0001DCMQ.F|LU1811365375|div|iShares Euro Aggt Bd Idx (LU) D2 EUR
-LU1811364139-USD.LU|LU1811364139|div|iShares Global Govt Bd Idx (LU) D2 USD
-0P0000ZEF1.F|LU0965779233|div|iShares Global Govt Bd Idx (LU) N2 EUR
-LU1811364568-USD.LU|LU1811364568|div|iShares Japan Equity Index (LU) D2
-0P0001DCMO|LU1811364725|div|iShares Pacific exJpn Eq Idx (LU) D2 USD
-LU0875157702.LU|LU0875157702|div|iShares World Equity Index (LU) D2 EUR
-LU1811364055-USD.LU|LU1811364055|div|iShares World Equity Index (LU) D2 USD
-0P0001R913.F|LU2595018149|div|onemarkets J.P. Morgan US Eqs M EUR Acc
-0P0001R9FT.F|LU2595021879|div|onemarkets PIMCO Glbl S/T Bd M EUR Acc
-0P0001R91I.F|LU2595024626|div|onemarkets PIMCO Global Strat BdMEURAcc
 0P0001R9FC.F|LU2595021283|div|onemarkets Pictet Glbl Opps Allc M €Acc
 IE000ST7KGV2.SG|IE000ST7KGV2|etf|A.E.I.U.Q.Equit.Gl.enh.ETF Reg.Shs EUR Dis. oN
 AAVD.DE|DE000A428XC1|etf|ACATIS Altersvorsorgedepot UCITS ETF
@@ -5760,6 +5365,7 @@ AW40.MU|LU0184061520|fac|AXA World Funds II - Evolving Trends Equities
 XRU2.F|LU0011972584|fac|AXA World Funds II - Evolving Trends Equities
 XRU1.F|LU0011972238|fac|AXA World Funds II - North American Equities
 0P0000XUN1.F|LU0868490383|fac|AXAWF Global Small Cap Equity QI ACapEUR
+0P00007Y2K.F|LU0266013126|fac|AXAWF People & Planet Eq A Cap EUR
 AEF5.F|LU0278937759|fac|Aberdeen Standard SICAV I - Emerging Markets Smaller Companies Fund
 AEF9.F|LU0278932362|fac|Aberdeen Standard SICAV I - Emerging Markets Smaller Companies Fund
 7UJ0.MU|LU2211814178|fac|Allianz - Clean Planet Fund
@@ -5778,6 +5384,7 @@ UQ2L.SG|LU0348788117|fac|Allianz Global Investors Fund - Allianz Emerging Asia E
 AH87.MU|LU0542502157|fac|Allianz Global Investors Fund - Allianz Euroland Equity SRI
 UQ2A.F|LU0256839191|fac|Allianz Global Investors Fund - Allianz Europe Equity Growth
 UQ2B.F|LU0256839274|fac|Allianz Global Investors Fund - Allianz Europe Equity Growth
+AZHA.F|LU0908554255|fac|Allianz Global Investors Fund - Allianz Europe Equity Growth Select
 AH80.F|LU0414045582|fac|Allianz Global Investors Fund - Allianz European Equity Dividend
 ALW2.F|LU1111122583|fac|Allianz Global Investors Fund - Allianz European Equity Dividend
 ZZR9.F|LU1302929846|fac|Allianz Global Investors Fund - Allianz European Equity Dividend
@@ -5785,6 +5392,7 @@ AH8J.F|LU0840617350|fac|Allianz Global Investors Fund - Allianz German Equity Fu
 ZZRA.F|LU1548497186|fac|Allianz Global Investors Fund - Allianz Global Artificial Intelligence Fund
 ZZRF.F|LU1548497772|fac|Allianz Global Investors Fund - Allianz Global Artificial Intelligence Fund
 AZHB.F|LU1508476725|fac|Allianz Global Investors Fund - Allianz Global Equity Insights
+UQ2C.F|LU0342677829|fac|Allianz Global Investors Fund - Allianz Global Equity Unconstrained
 UQ2K.F|LU0158827948|fac|Allianz Global Investors Fund - Allianz Global Sustainability
 DJEZ.MU|LU1255915826|fac|Allianz Global Investors Fund - Allianz Income and Growth
 L790.MU|LU0913601281|fac|Allianz Global Investors Fund - Allianz Income and Growth
@@ -5800,24 +5408,34 @@ ZZR8.F|LU1479563717|fac|Allianz Global Investors Fund - Allianz Thematica
 0P0001FJMN|LU1917777945|fac|Allianz Thematica AT USD
 LU3307955909-USD.LU|LU3307955909|fac|Amun Ind ACGAB A13
 LU2713266703-SGD.LU|LU2713266703|fac|Amun Ind ACME I12H
+LU0557865424.LU|LU0557865424|fac|Amun Ind ACME OE C
 LU3307956030-USD.LU|LU3307956030|fac|Amun Ind ACMEM A13
 LU1361118091.LU|LU1361118091|fac|Amun Ind AFENG I13
 LU2710736666.LU|LU2710736666|fac|Amun Ind AGABE I14
 LU3307955578-SGD.LU|LU3307955578|fac|Amun Ind AIMW A13S
 LU3307955651-USD.LU|LU3307955651|fac|Amun Ind AIMW A13U
+LU0996182217.LU|LU0996182217|fac|Amun Ind AIMW OE D
+LU0996182050-USD.LU|LU0996182050|fac|Amun Ind AIMW OU C
 LU3339855192.LU|LU3339855192|fac|Amun Ind AMEEBT I1
 LU3339855275-GBP.LU|LU3339855275|fac|Amun Ind AMEEBT I1
+LU0557865341.LU|LU0557865341|fac|Amun Ind AMEES OE
 LU3339858881.LU|LU3339858881|fac|Amun Ind AMEMEBT I
 LU3339858964-GBP.LU|LU3339858964|fac|Amun Ind AMEMEBT I
 LU1861138532.LU|LU1861138532|fac|Amun Ind AMEMSCPA
 LU3206582762.LU|LU3206582762|fac|Amun Ind AMEMSCPA
+LU2219646168.LU|LU2219646168|fac|Amun Ind AMESCPA I
+LU1861137054.LU|LU1861137054|fac|Amun Ind AMESCPA O
 LU3237647949.LU|LU3237647949|fac|Amun Ind AMGSCOEU
 LU3340542177.LU|LU3340542177|fac|Amun Ind AMJEBT I1
 LU3340542250-GBP.LU|LU3340542250|fac|Amun Ind AMJEBT I1
+LU0996180609.LU|LU0996180609|fac|Amun Ind AMJEBT OE
+LU0996180781.LU|LU0996180781|fac|Amun Ind AMJEBT OE
 LU2451511443.LU|LU2451511443|fac|Amun Ind AMNAEBT I
 LU3339858022-GBP.LU|LU3339858022|fac|Amun Ind AMNAEBT I
 LU3339858295.LU|LU3339858295|fac|Amun Ind AMNAEBT I
+LU0557865770.LU|LU0557865770|fac|Amun Ind AMNAEBT O
 LU1049756742-USD.LU|LU1049756742|fac|Amun Ind AMNAEBT O
+LU0557865853.LU|LU0557865853|fac|Amun Ind AMPEJSCPA
 LU2368674557-USD.LU|LU2368674557|fac|Amun Ind AMPEJSCPA
 LU2022263029-GBP.LU|LU2022263029|fac|Amun Ind AMWSCPA I
 LU3242526575-GBP.LU|LU3242526575|fac|Amun Ind APU IHG A
@@ -5834,6 +5452,7 @@ FR0012399772-GBP.LU|FR0012399772|fac|Amundi EURO STOXX 50 II UCITS ETF GBP Hedge
 FR0012399806-USD.LU|FR0012399806|fac|Amundi EURO STOXX 50 II UCITS ETF USD Hedged Acc
 0P0001XJL7.F|LU2753546352|fac|Amundi Euro Govt Tltd Grn Bd A12E EURAcc
 0P0001GRAF.F|FR0013356094|fac|Amundi European Sector Rotation Fd P C/D
+0P00015DFR.F|LU1121647157|fac|Amundi FS Multi-Asset Growth A C
 LU0568619638.LU|LU0568619638|fac|Amundi Fds Absolute Ret Forex A EUR C
 LU0568619042.LU|LU0568619042|fac|Amundi Fds Absolute Ret Forex I EUR C
 LU0568620560.LU|LU0568620560|fac|Amundi Fds Cash EUR A2 EUR C
@@ -5882,6 +5501,8 @@ AME5.MU|LU1883305846|fac|Amundi Funds - Euroland Equity
 X130.F|LU1883306497|fac|Amundi Funds - European Equity Small Cap
 X137.F|LU1883314244|fac|Amundi Funds - European Equity Value
 10AN.MU|LU0557861274|fac|Amundi Funds - Global Aggregate Bond
+ACU1.MU|LU1883318823|fac|Amundi Funds - Global Equity Responsible Fund
+AME7.MU|LU1883320480|fac|Amundi Funds - Global Equity Responsible Fund
 GANL.F|LU0248702192|fac|Amundi Funds - Japan Equity Value
 AME9.MU|LU1883342708|fac|Amundi Funds - Pioneer Global Equity
 AMEP.MU|LU1894680757|fac|Amundi Funds - Pioneer Income Opportunities
@@ -5908,15 +5529,44 @@ LU1525413412-USD.LU|LU1525413412|fac|Amundi Global Corp Bd 1-5Y ESG IU-C
 0P0001L209|LU1525414816|fac|Amundi Global Corp Bd 1-5Y ESG RU-C
 0P00012S9I.F|LU0987207585|fac|Amundi IS Core Global Gvt Bd RHE-C
 0P00012S9J.F|LU0987207668|fac|Amundi IS Core Global Gvt Bd RHE-D
+0P0001OO2F.SI|LU2420246139|fac|Amundi IS Core MSCI Emerg Mkts A12S Acc
+0P0001OO2G|LU2420245750|fac|Amundi IS Core MSCI Emerg Mkts A12U Acc
 LU3307956113-SGD.LU|LU3307956113|fac|Amundi IS Core MSCI Emerg Mkts A13S-C
+0P00015QOW.F|LU1162503061|fac|Amundi IS Core MSCI Emerg Mkts A3E-C
+0P00015QOX.F|LU1162503145|fac|Amundi IS Core MSCI Emerg Mkts A3E-D
+0P00015QOY|LU1162503491|fac|Amundi IS Core MSCI Emerg Mkts A3U-D
+0P00012TNM.F|LU0996177134|fac|Amundi IS Core MSCI Emerg Mkts AE-C
+0P00012TNN.F|LU0996177217|fac|Amundi IS Core MSCI Emerg Mkts AE-D
+0P00011MU1|LU0996176912|fac|Amundi IS Core MSCI Emerg Mkts AU-C
+0P00012O3Q|LU0996177050|fac|Amundi IS Core MSCI Emerg Mkts AU-D
 0P0001H4SR.ST|LU1903509831|fac|Amundi IS Core MSCI Emerg Mkts I13SK-C
 LU2200579410-USD.LU|LU2200579410|fac|Amundi IS Core MSCI Emerg Mkts I13U-C
 0P0001L6ZQ.F|LU2244411182|fac|Amundi IS Core MSCI Emerg Mkts I14E-C
+LU1854486658-GBP.LU|LU1854486658|fac|Amundi IS Core MSCI Emerg Mkts I14G-C
+0P00011MU2.F|LU0996175948|fac|Amundi IS Core MSCI Emerg Mkts IE-C
+0P00012O3R.F|LU0996176086|fac|Amundi IS Core MSCI Emerg Mkts IE-D
+0P00012O3S.L|LU0996176243|fac|Amundi IS Core MSCI Emerg Mkts IG-C
+LU0996176326-GBP.LU|LU0996176326|fac|Amundi IS Core MSCI Emerg Mkts IG-D
 LU2710736583-SEK.LU|LU2710736583|fac|Amundi IS Core MSCI Emerg Mkts ISK-C
+LU0996175781-USD.LU|LU0996175781|fac|Amundi IS Core MSCI Emerg Mkts IU-C
+0P00012O3U|LU0996175864|fac|Amundi IS Core MSCI Emerg Mkts IU-D
+0P00012O3V.F|LU0996176599|fac|Amundi IS Core MSCI Emerg Mkts ME-C
+0P00012TNO.F|LU0996176755|fac|Amundi IS Core MSCI Emerg Mkts OE-C
+0P00012TNP.F|LU0996176839|fac|Amundi IS Core MSCI Emerg Mkts OE-D
+LU0996176672-USD.LU|LU0996176672|fac|Amundi IS Core MSCI Emerg Mkts OU-C
 0P0001UH2B.F|LU2931919646|fac|Amundi IS Core MSCI Emerg Mkts R13E Acc
+0P00012O3W.F|LU0996177308|fac|Amundi IS Core MSCI Emerg Mkts RE-C
+0P00012O3X.F|LU0996177480|fac|Amundi IS Core MSCI Emerg Mkts RE-D
+0P0001VE11.F|LU2244411265|fac|Amundi IS Core MSCI EmergMktsIE EXF-I13E
 0P00017AUI.F|LU1327398894|fac|Amundi IS Core MSCI Europe A3E-C
 0P00017UK9.F|LU1327398977|fac|Amundi IS Core MSCI Europe A3E-D
+LU0389811885.LU|LU0389811885|fac|Amundi IS Core MSCI Europe AE-C
+LU0389811968.LU|LU0389811968|fac|Amundi IS Core MSCI Europe AE-D
 0P0001VATQ.F|LU3022519915|fac|Amundi IS Core MSCI Europe I12E EUR ACC
+0P0001EP13.F|LU1732798928|fac|Amundi IS Core MSCI Europe I13E-D
+LU0389811539.LU|LU0389811539|fac|Amundi IS Core MSCI Europe IE-C
+LU0389811612.LU|LU0389811612|fac|Amundi IS Core MSCI Europe IE-D
+LU0389811703.LU|LU0389811703|fac|Amundi IS Core MSCI Europe ME-C
 0P0001VATR.F|LU3022520095|fac|Amundi IS Core MSCI Europe R12E EUR ACC
 0P0002PRBK|LU3339839584|fac|Amundi IS Core MSCI Europe RE A12U ACC
 0P0002PRBL.SI|LU3339839667|fac|Amundi IS Core MSCI Europe RE A12US ACC
@@ -5946,7 +5596,23 @@ LU1328851255-USD.LU|LU1328851255|fac|Amundi IS FTSE EPRA NAREIT Global IU-C
 0P0001Q6UB.F|LU2402389188|fac|Amundi IS MSCI EUROPE SRI PAB I13 HE (C)
 0P0001KK0D|LU2113060920|fac|Amundi IS MSCI Emerging ESG Lds I17U
 0P0001NGXR|LU2368674391|fac|Amundi IS MSCI Emerging ESG Lds OU
+0P00012PP6.F|LU0996182563|fac|Amundi IS MSCI World AE-C
+0P00012PP7.F|LU0996182647|fac|Amundi IS MSCI World AE-D
+LU0996182308-USD.LU|LU0996182308|fac|Amundi IS MSCI World AU-C
+0P00012PP5|LU0996182480|fac|Amundi IS MSCI World AU-D
 0P0001U9ZF|LU2753546436|fac|Amundi IS MSCI World I12U-C
+0P0001L6ZR.F|LU2244410960|fac|Amundi IS MSCI World I14E-C
+0P0001L6ZP.L|LU2244411000|fac|Amundi IS MSCI World I14G-D
+0P00011MU5.F|LU0996181599|fac|Amundi IS MSCI World IE-C
+0P00012PP8.F|LU0996181672|fac|Amundi IS MSCI World IE-D
+0P00012PP9.L|LU0996181755|fac|Amundi IS MSCI World IG-C
+0P00012PPA.L|LU0996181839|fac|Amundi IS MSCI World IG-D
+0P00012PPB|LU0996181243|fac|Amundi IS MSCI World IU-C
+0P00012PPC|LU0996181326|fac|Amundi IS MSCI World IU-D
+0P00012PPD.F|LU0996181912|fac|Amundi IS MSCI World ME-C
+0P00012PPH.F|LU0996182720|fac|Amundi IS MSCI World RE-C
+0P00012PPI.F|LU0996182993|fac|Amundi IS MSCI World RE-D
+0P0001QYOU.F|LU1861133814|fac|Amundi IS MSCI World SRI PAB OE Acc
 0P0001YHSA.L|LU3206583653|fac|Amundi IS Prime Europe IG GBP C
 0P0001YHSC.L|LU3206583737|fac|Amundi IS Prime Eurozone IG GBP (C)
 0P0002F1OG.L|LU3242526229|fac|Amundi IS Prime Eurozone IHG GBP (C)
@@ -5954,15 +5620,29 @@ LU2753546519-GBP.LU|LU2753546519|fac|Amundi IS Prime Japan IG (C)
 0P0001V130.F|LU3046359249|fac|Amundi IS Prime USA RE Acc EUR
 0P0001V12Z.F|LU3046359595|fac|Amundi IS Prime USA RHE Acc EUR
 LU3046359322-USD.LU|LU3046359322|fac|Amundi IS Prime USA RU Acc USD
+0P00012SM2.F|LU0996178702|fac|Amundi IS S&P 500 ESG OE-D
+0P00012SM3|LU0996178538|fac|Amundi IS S&P 500 ESG OU-C
 0P0002P70J.SI|LU3307955818|fac|Amundi IS-Amundi Cr Glb Agg Bd A13S-C
+0P0001OO2D.SI|LU2420245917|fac|Amundi Idx MSCI World A12S-C
+LU2420245321-USD.LU|LU2420245321|fac|Amundi Idx MSCI World A12U-C
 LU2297533395-CZK.LU|LU2297533395|fac|Amundi Idx MSCI World AK-C
+0P0001M2K4.F|LU2310798074|fac|Amundi Idx MSCI World I13HE-C
+0P0001P1U2.F|LU2451511369|fac|Amundi Idx MSCI World I15E-C
 0P0002PG6T.F|LU3307955735|fac|Amundi Index Solutions AMUNDI INDEX MSCI WORLD AHE ACC
+0P0001L7B9.F|LU2228388943|fac|Amundi MSCI EM ESG Brd Trnstn A3E C
 LU2022263615-GBP.LU|LU2022263615|fac|Amundi MSCI EM SRIClmtPrsAlgdI14GGBPAcc
+0P0001LJ7I.F|LU2249056024|fac|Amundi MSCI EMU Clmt Paris Algd IdxIEAcc
+LU0389811455.LU|LU0389811455|fac|Amundi MSCI EMU ESG Ldrs Sel AE-D
 LU2297533718-CZK.LU|LU2297533718|fac|Amundi MSCI EMU ESG Ldrs Sel AK-C
+LU0389810994.LU|LU0389810994|fac|Amundi MSCI EMU ESG Ldrs Sel IE-C
+LU0389811026.LU|LU0389811026|fac|Amundi MSCI EMU ESG Ldrs Sel IE-D
+LU0389811299.LU|LU0389811299|fac|Amundi MSCI EMU ESG Ldrs Sel ME-C
 0P00012O1W.F|LU0987205530|fac|Amundi MSCI EMU ESG Ldrs Sel RE-C
 0P00012O1X.F|LU0987205613|fac|Amundi MSCI EMU ESG Ldrs Sel RE-D
+LU0389811372.LU|LU0389811372|fac|Amundi MSCI EMU ESG Selection - AE (C)
 0P0001K6DH.F|LU2113060508|fac|Amundi MSCI EMU SRI ClmtPrsAlgd I17E
 LU2382233265-GBP.LU|LU2382233265|fac|Amundi MSCI EMU SRI ClmtPrsAlgd IGGBPAcc
+0P0001V133.F|LU0326732954|fac|Amundi MSCI EMUESGBrdTrnstnINDEXI12EEXFC
 0P0001SFFA.F|LU2710736401|fac|Amundi MSCI Em Ex China ESG Sel AE C
 0P0001SRRG.F|LU2774389170|fac|Amundi MSCI Em Ex China ESG Sel IdxIEAcc
 0P0001T2CJ|LU2798197484|fac|Amundi MSCI Em Ex China ESG Sel IdxRUAcc
@@ -5970,29 +5650,89 @@ LU2382233265-GBP.LU|LU2382233265|fac|Amundi MSCI EMU SRI ClmtPrsAlgd IGGBPAcc
 0P0001H0X3.F|LU1861138375|fac|Amundi MSCI EmMktsSRIClmtPrsAlgd AE C
 LU2297533478-CZK.LU|LU2297533478|fac|Amundi MSCI EmMktsSRIClmtPrsAlgd AK-C
 0P0001INXJ.ST|LU2059754627|fac|Amundi MSCI EmMktsSRIClmtPrsAlgd I13 C
+0P0001H0X2.F|LU1861137724|fac|Amundi MSCI EmMktsSRIClmtPrsAlgd IE C
+0P0001J8GJ.F|LU1861137997|fac|Amundi MSCI EmMktsSRIClmtPrsAlgd IE D
+0P0001J2VV.L|LU2089234475|fac|Amundi MSCI EmMktsSRIClmtPrsAlgd IG C
+0P0001HR29|LU1861137567|fac|Amundi MSCI EmMktsSRIClmtPrsAlgd IU C
 0P0001KXYJ.F|LU1861138029|fac|Amundi MSCI EmMktsSRIClmtPrsAlgd RE C
+0P0001JHMC|LU2078923948|fac|Amundi MSCI Emerging Mkts Scrn IU-EXF
+0P0001H0X4.F|LU1932918052|fac|Amundi MSCI EurSRIClmtPrsAlgd A3E D
 0P0001H0X1.F|LU1861136833|fac|Amundi MSCI EurSRIClmtPrsAlgd AE C
 0P0001INXK.ST|LU2059754890|fac|Amundi MSCI EurSRIClmtPrsAlgd I13 C
+LU2360787019.LU|LU2360787019|fac|Amundi MSCI EurSRIClmtPrsAlgd I13E Acc
+0P0001FKIR.F|LU1861136320|fac|Amundi MSCI EurSRIClmtPrsAlgd IE C
+0P0001FKIS.F|LU1861136593|fac|Amundi MSCI EurSRIClmtPrsAlgd IE D
+LU2089234046-GBP.LU|LU2089234046|fac|Amundi MSCI EurSRIClmtPrsAlgd IG C
 0P0001LJ7F.F|LU1861136676|fac|Amundi MSCI EurSRIClmtPrsAlgd RE C
 0P0001KPU2.F|LU2175892749|fac|Amundi MSCI Eurp Clmt Paris Aligned A5EC
+0P00019E99.F|LU1437020222|fac|Amundi MSCI Eurp Clmt Paris Aligned AE C
+0P000197G5.F|LU1437019992|fac|Amundi MSCI Eurp Clmt Paris Aligned IE C
+LU1437020065-USD.LU|LU1437020065|fac|Amundi MSCI Eurp Clmt Paris Aligned IU
+0P00019E9B.F|LU1437020149|fac|Amundi MSCI Eurp Clmt Paris Aligned RE C
+0P00019E9D.L|LU1437019729|fac|Amundi MSCI Eurp Clmt Paris Aligned XG C
+0P00015QOV.F|LU1162502337|fac|Amundi MSCI Japan ESG BrdTrnstn A3E-DEUR
 0P0001QO16.F|LU2083144910|fac|Amundi MSCI Japan ESG BrdTrnstn A5E EUR
+0P00012S8Q.F|LU0996180864|fac|Amundi MSCI Japan ESG BrdTrnstn AE-C EUR
+0P00012S8R.F|LU0996180948|fac|Amundi MSCI Japan ESG BrdTrnstn AE-D EUR
 LU2297533635-CZK.LU|LU2297533635|fac|Amundi MSCI Japan ESG BrdTrnstn AK-C CZK
+0P00012S8S.F|LU0996179858|fac|Amundi MSCI Japan ESG BrdTrnstn IE-C EUR
+0P00012S8T.F|LU0996179932|fac|Amundi MSCI Japan ESG BrdTrnstn IE-D EUR
+LU0996180195-GBP.LU|LU0996180195|fac|Amundi MSCI Japan ESG BrdTrnstn IG-C GBP
+0P00012S8V.L|LU0996180278|fac|Amundi MSCI Japan ESG BrdTrnstn IG-D GBP
+LU1322783777-CHF.LU|LU1322783777|fac|Amundi MSCI Japan ESG BrdTrnstn IHC-CCHF
+0P00012S8W.F|LU0996180351|fac|Amundi MSCI Japan ESG BrdTrnstn IHE-CEUR
+LU1322783850-USD.LU|LU1322783850|fac|Amundi MSCI Japan ESG BrdTrnstn IHU-CUSD
+0P00012S8Y.T|LU0996179692|fac|Amundi MSCI Japan ESG BrdTrnstn IJ-C JPY
+LU0996179775-JPY.LU|LU0996179775|fac|Amundi MSCI Japan ESG BrdTrnstn IJ-D JPY
+0P00012S90.F|LU0996181086|fac|Amundi MSCI Japan ESG BrdTrnstn RE-C EUR
+0P00012S91.F|LU0996181169|fac|Amundi MSCI Japan ESG BrdTrnstn RE-D EUR
+0P0001P84T.F|LU2469335967|fac|Amundi MSCI Japan ESG BrdTrnstn RHE EUR
+0P0001N0R7.F|LU2360787100|fac|Amundi MSCI Jpn SRI ClmtPrsAlgd I13E Acc
+LU2270400331-GBP.LU|LU2270400331|fac|Amundi MSCI Jpn SRI ClmtPrsAlgd IG C
+LU0389812347.LU|LU0389812347|fac|Amundi MSCI NrthAmESGBrdTransition-AE(C)
+LU0389812420.LU|LU0389812420|fac|Amundi MSCI NrthAmESGBrdTransition-AE(D)
 LU2297533551-CZK.LU|LU2297533551|fac|Amundi MSCI NrthAmESGBrdTransition-AK(C)
+LU0442407853-USD.LU|LU0442407853|fac|Amundi MSCI NrthAmESGBrdTransition-AU(C)
 0P00016QCO|LU1049756585|fac|Amundi MSCI NrthAmESGBrdTransition-AU(D)
+LU0389812008.LU|LU0389812008|fac|Amundi MSCI NrthAmESGBrdTransition-IE(C)
+LU0389812180.LU|LU0389812180|fac|Amundi MSCI NrthAmESGBrdTransition-IE(D)
+LU0442407697-USD.LU|LU0442407697|fac|Amundi MSCI NrthAmESGBrdTransition-IU(C)
+LU0389812263.LU|LU0389812263|fac|Amundi MSCI NrthAmESGBrdTransition-ME(C)
 LU1049756825-USD.LU|LU1049756825|fac|Amundi MSCI NrthAmESGBrdTransition-MU(C)
 LU0987206421-USD.LU|LU0987206421|fac|Amundi MSCI NrthAmESGBrdTransition-RU(C)
 0P00012S9F|LU0987206694|fac|Amundi MSCI NrthAmESGBrdTransition-RU(D)
+LU2970734864-GBP.LU|LU2970734864|fac|Amundi MSCI Pac Ex Japan Idx I12G Acc
+LU0390717543.LU|LU0390717543|fac|Amundi MSCI Pac Ex Jpn SRIClmtPrsAlgdAE
+LU0390718277.LU|LU0390718277|fac|Amundi MSCI Pac Ex Jpn SRIClmtPrsAlgdAED
+LU0390718863.LU|LU0390718863|fac|Amundi MSCI Pac Ex Jpn SRIClmtPrsAlgdIEC
+LU0390718947.LU|LU0390718947|fac|Amundi MSCI Pac Ex Jpn SRIClmtPrsAlgdIED
+0P0001MBQT|LU2297532744|fac|Amundi MSCI Pac Ex Jpn SRIClmtPrsAlgdIUC
 0P00012PPK.F|LU0987207155|fac|Amundi MSCI Pac Ex Jpn SRIClmtPrsAlgdREC
 0P00012PPL.F|LU0987207239|fac|Amundi MSCI Pac Ex Jpn SRIClmtPrsAlgdRED
+0P00015QOZ.F|LU1162502766|fac|Amundi MSCI Pac Ex JpnSRIClmtPrsAlgdA3ED
 PACX.L|LU3469350816|fac|Amundi MSCI Pacific Ex Japan U ETFS
+LU2269164153-GBP.LU|LU2269164153|fac|Amundi MSCI UK IMI SRI Clmt PrsAlgdIGGBP
 LU2531807571-GBP.LU|LU2531807571|fac|Amundi MSCI UK IMI SRI ClmtPrsAlgdIGGBPD
 0P0001NGXS.L|LU2368674474|fac|Amundi MSCI UK IMI SRI OG GBP
+0P0001VB2Y.F|LU2213807030|fac|Amundi MSCI USA SRIClmtPrsAlgdI14EEURAcc
+0P0001H0X0.F|LU1861135512|fac|Amundi MSCI USASRIClmtParisAligned-AE(C)
+0P0001J853.F|LU1861134622|fac|Amundi MSCI USASRIClmtParisAligned-IE(C)
 0P0001P1M9.F|LU1861134895|fac|Amundi MSCI USASRIClmtParisAligned-IE(D)
+0P0001J2VX.L|LU2089234129|fac|Amundi MSCI USASRIClmtParisAligned-IG(C)
+0P0001IKYX|LU1861134465|fac|Amundi MSCI USASRIClmtParisAligned-IU(C)
 LWLD.PA|FR0014010HV4|fac|Amundi MSCI World (2x) Leverage
+0P00019FMP.F|LU1437021204|fac|Amundi MSCI World ESG Broad Trnstn AE
+0P0001KIMB.L|LU1948821811|fac|Amundi MSCI World ESG Broad Trnstn I14G
+0P00019FMQ.F|LU1437020909|fac|Amundi MSCI World ESG Broad Trnstn IE
+0P00019FMR.L|LU1437020818|fac|Amundi MSCI World ESG Broad Trnstn IG
+0P00019FMT.F|LU1437021113|fac|Amundi MSCI World ESG Broad Trnstn RE
+0P00019FMU.F|LU1437020735|fac|Amundi MSCI World ESG Broad Trnstn XE
 0P0001H0WZ.F|LU1861133657|fac|Amundi MSCI World SRI Clmt Prs AlgdAEC
 LU2059755277-SEK.LU|LU2059755277|fac|Amundi MSCI World SRI Clmt Prs AlgdI13C
 0P0001H0WY.F|LU1861133145|fac|Amundi MSCI World SRI Clmt Prs AlgdIEC
+0P0001J2VY.L|LU2089234392|fac|Amundi MSCI World SRI Clmt Prs AlgdIGC
 0P0001QAB9.L|LU2547940408|fac|Amundi MSCI World SRI Clmt Prs AlgdIGInc
+0P0001N0R5.F|LU2360786987|fac|Amundi MSCI World SRI ClmtPrsAlgdI13EAcc
 LU2022263292-GBP.LU|LU2022263292|fac|Amundi MSCI World SRIClmtPrsAlgdI14EHG-C
 WLDC.MI|FR0014003IY1|fac|Amundi MSCI World Swap II UCITS ETF Acc
 0P00017UK1.F|LU1327399439|fac|Amundi MSCINrthAmESGBrdTransition-A3E(D)
@@ -6004,8 +5744,24 @@ LU1049757393-CZK.LU|LU1049757393|fac|Amundi MSCINrthAmESGBrdTransition-AHK(C)
 LU0987206934-GBP.LU|LU0987206934|fac|Amundi MSCINrthAmESGBrdTransition-RHG(C)
 0P00012S9D.L|LU0987207072|fac|Amundi MSCINrthAmESGBrdTransition-RHG(D)
 0P0001INXL.ST|LU2059754973|fac|Amundi MSCIUSASRIClmtParisAligned-I13(C)
+0P0001IAIS.F|LU1861134978|fac|Amundi MSCIUSASRIClmtParisAligned-IHE(C)
 LU2873560309-GBP.LU|LU2873560309|fac|Amundi Prime Emerging Markets IG GBP Acc
 LU2753546600-GBP.LU|LU2753546600|fac|Amundi Prime UK Mid & Small Cap IG GBP
+0P00012SMP.F|LU0996179262|fac|Amundi S&P 500 Screened INDEX A4E Acc
+0P00012SJB.F|LU0996179007|fac|Amundi S&P 500 Screened INDEX AE Acc
+0P00012SJC.F|LU0996179189|fac|Amundi S&P 500 Screened INDEX AE Dist
+0P0002CEVF.F|LU3277843747|fac|Amundi S&P 500 Screened INDEX AHE Acc
+LU0996178884-USD.LU|LU0996178884|fac|Amundi S&P 500 Screened INDEX AU Acc
+0P00012SM6|LU0996178967|fac|Amundi S&P 500 Screened INDEX AU Dist
+0P00012S9G.F|LU0996177720|fac|Amundi S&P 500 Screened INDEX IE Acc
+0P00012SL0.L|LU0996178025|fac|Amundi S&P 500 Screened INDEX IG Acc
+0P00012SL1.L|LU0996178298|fac|Amundi S&P 500 Screened INDEX IG Dist
+0P00012SKZ.F|LU0996178371|fac|Amundi S&P 500 Screened INDEX IHE Acc
+0P00012SL2|LU0996177563|fac|Amundi S&P 500 Screened INDEX IU Acc
+0P00012SL3|LU0996177647|fac|Amundi S&P 500 Screened INDEX IU Dist
+0P00012SL5.F|LU0996179346|fac|Amundi S&P 500 Screened INDEX RE Acc
+0P00012SL6.F|LU0996179429|fac|Amundi S&P 500 Screened INDEX RE Dist
+0P0001FHQ4.F|LU1854487201|fac|Amundi S&P 500 Screened INDEX RHE Acc
 0P0001VJ30.SI|LU3043533333|fac|Amundi Singapore Straits Times SGD ASAcc
 0P0001YHS6.F|LU3236616184|fac|Amundi Smart Overnight Ret AE EUR Dis
 0P0001XZ36.F|LU1190418134|fac|Amundi Smart Overnight Ret IE EUR
@@ -6014,6 +5770,7 @@ LU1190419967-USD.LU|LU1190419967|fac|Amundi Smart Overnight Ret IHU USD
 0P0001YEDJ.SW|LU3168133133|fac|Amundi Smart Overnight Ret Idx Ihc Acc
 LU2928618268-GBP.LU|LU2928618268|fac|Amundi UK Equity All Cap ETF IG GBP Acc
 LU2297533122-CZK.LU|LU2297533122|fac|Amundi USD Corporate Bond ESG AK Acc
+0P0001N0R8.F|LU2360787282|fac|AmundiMSCIUSASRIClmtParisAligned-I13E(C)
 GQC3.MU|LU1901908894|fac|Artemis SICAV-US Smaller Companies
 LU2871778101-USD.LU|LU2871778101|fac|BGF AI Innov A2
 LU0072462343-USD.LU|LU0072462343|fac|BGF Asian Dragon A2
@@ -6045,6 +5802,7 @@ LU0249410860-JPY.LU|LU0249410860|fac|BGF Japan Flexible Equity A2
 LU2123743341-USD.LU|LU2123743341|fac|BGF Multi-Theme Equity A2
 0P0001TU91.F|LU2885245139|fac|BGF MyMap Cautious A2 EUR
 0P0001TU93.F|LU2885244751|fac|BGF MyMap Growth A2 EUR
+0P0001O78R|LU2368536160|fac|BGF MyMap Growth A2 USD H
 0P0001TU95.F|LU2885244918|fac|BGF MyMap Moderate A2 EUR
 LU0612318385-USD.LU|LU0612318385|fac|BGF Natural Resources A2
 LU1861215975-USD.LU|LU1861215975|fac|BGF Next Generation Technology A2
@@ -6074,6 +5832,7 @@ U8M0.MU|LU1165135440|fac|BNP PARIBAS FUNDS Aqua
 VLUT.MU|LU1165135879|fac|BNP PARIBAS FUNDS Aqua
 ASR4.F|LU0823397525|fac|BNP PARIBAS FUNDS Asia ex-Japan Equity
 ASR6.F|LU0823398176|fac|BNP PARIBAS FUNDS Asia ex-Japan Equity
+XU6P.MU|LU0265267285|fac|BNP PARIBAS FUNDS Brazil Equity
 F6WL.F|LU0823404248|fac|BNP PARIBAS FUNDS Europe Growth
 PAC6.F|LU0212178676|fac|BNP PARIBAS FUNDS Europe Small Cap
 PACI.F|LU0212178916|fac|BNP PARIBAS FUNDS Europe Small Cap
@@ -6086,6 +5845,7 @@ BA10.MU|LU0823410997|fac|BNP PARIBAS FUNDS US Small Cap
 0P0001BRME.F|LU1596576550|fac|BNP Paribas China A-Shares C Eur C
 0P0000YSZ4.F|LU0823425912|fac|BNP Paribas China Eq Cl EUR Dis
 0P000154WP.F|FR0012182871|fac|BNP Paribas Développement Humain R
+LU2993391494-USD.LU|LU2993391494|fac|BNP Paribas Easy S&P 500 II TrkPrivl$Acc
 0P0000YSWQ|LU0823413587|fac|BNP Paribas Emerging Eq Cl C USD
 0P0000YST9.F|LU0823400501|fac|BNP Paribas Europe Eq N C
 ASRL.MU|LU0823426480|fac|BNP Paribas Funds - China Equity
@@ -6093,9 +5853,11 @@ XU6L.F|LU0823426308|fac|BNP Paribas Funds - China Equity
 ZSRD.F|LU0823425839|fac|BNP Paribas Funds - China Equity
 ASR9.F|LU0823413660|fac|BNP Paribas Funds - Emerging Equity
 ASRJ.F|LU0823414049|fac|BNP Paribas Funds - Emerging Equity
+U9L0.MU|LU0083137926|fac|BNP Paribas Funds - Euro Money Market Fund
 XU6I.F|LU0111493325|fac|BNP Paribas Funds - Europe Dividend
 8HJ0.MU|LU0823399810|fac|BNP Paribas Funds - Europe Equity
 39Q0.MU|LU0823417810|fac|BNP Paribas Funds - Global Low Vol Equity
+LU0083138064.SG|LU0083138064|fac|BNP Paribas Funds Euro Money Ma
 ASR8.F|LU0194438338|fac|BNP Paribas Funds Japan Equity
 PAC8.F|LU0012181748|fac|BNP Paribas Funds Japan Equity
 XU6N.F|LU0012181664|fac|BNP Paribas Funds Japan Equity
@@ -6110,12 +5872,33 @@ XU6K.MU|LU0154245673|fac|BNP Paribas Funds US Mid Cap
 0P0001HFPZ.F|LU1953136790|fac|BNPP E ECPI Circular Economy Ldr Trk Cl
 0P0001HFQ0.F|LU1953136873|fac|BNPP E ECPI Circular Economy Ldr Trk Pr
 LU3459110576-USD.LU|LU3459110576|fac|BNPP E MSCI ACWI Track J Acc USD
+0P00017IR5.F|LU1291098660|fac|BNPP E MSCI EMU MIN TE Trk Privl Cap
+0P0001INHG.F|LU1953137764|fac|BNPP E MSCI EMU SRI PAB Track Cl Cap
+0P0001IIL2.F|LU1953137848|fac|BNPP E MSCI EMU SRI PAB Track Pr Acc
+0P00018DEP|LU1291098157|fac|BNPP E MSCI Em SRI PAB Track Pr C
 0P0001RGUM.F|LU2607530883|fac|BNPP E MSCI Em SRI PAB Track Pr € C
+0P00017KIK|LU1291097423|fac|BNPP E MSCI Emerging Min TE PrivlCap
+0P0001RGUK.F|LU2607530701|fac|BNPP E MSCI Emerging Min TETrkPr€C
+0P00017IRA.F|LU1291099478|fac|BNPP E MSCI Europe Min TETrkPrivlCap
+0P00017IRB.F|LU1291099635|fac|BNPP E MSCI Europe MinTE TrkngPrivlDist
+0P0001EW8H.F|LU1860554978|fac|BNPP E MSCI Europe SRI PAB Trk I C
+0P0001D34V.F|LU1753045688|fac|BNPP E MSCI Europe SRI PAB Trk Pr C
+0P00017JS1.F|LU1291101126|fac|BNPP E MSCI Eurp SmCp SRIPABETFTrkPrvlCp
+0P0001D34X.F|LU1753046579|fac|BNPP E MSCI Japan SRI PAB Trk Pr C
 0P0001JH1Z.F|LU1753046652|fac|BNPP E MSCI Japan SRI PABTrkPr € H C
+0P00017K3L.F|LU1291102108|fac|BNPP E MSCI Jpn Min TE Trk Privl Cap
+0P00017K3M.F|LU1291102280|fac|BNPP E MSCI Jpn Min TE Trk Privl Dis
+0P00017JS5.F|LU1291105895|fac|BNPP E MSCI PacexJpnMinTE Trk Privl Cap
+0P00017JS6.F|LU1291106190|fac|BNPP E MSCI PacexJpnMinTE TrkPrivl Dis
+0P00017K3C.F|LU1291104062|fac|BNPP E MSCI USA Min TE Trk Privl Cap
+0P00017K3G.F|LU1291104906|fac|BNPP E MSCI USA Min TE Trk Privl HEURCap
+LU2607531006-USD.LU|LU2607531006|fac|BNPP E MSCI USA Min TETrkPr$Cap
 0P0001RGUR.F|LU2314316089|fac|BNPP E MSCI Wld PAB Trk Pr€C
+0P00017K3U|LU1291108485|fac|BNPP E MSCI Wld PAB TrkPrl C
 0P0001VQCL.F|LU3025346597|fac|BNPP E Overnight Trk I Pl EUR Cap
 0P0001V907.F|LU3025346753|fac|BNPP E Overnight Trk X EUR Cap
 0P0001MT6N.F|LU2194449232|fac|BNPP EASY Low Cb 300 WldPABTrPrivlEURAcc
+LU1291103171-USD.LU|LU1291103171|fac|BNPP Easy MSCI USA SRI PAB TrkPrCap
 0P0001EQSU.F|LU1859445816|fac|BNPP Easy MSCI USA SRI PAB TrkPrH€Cap
 0P0001V903.F|LU3025346241|fac|BNPP Easy Overnight Trk I EUR Cap
 LU3470616890-USD.LU|LU3470616890|fac|BNPP Easy Overnight Trk I Pl H USD Cap
@@ -6125,6 +5908,9 @@ LU3470616890-USD.LU|LU3470616890|fac|BNPP Easy Overnight Trk I Pl H USD Cap
 0P0000VG62.F|LU0725892466|fac|BSF Systematic US Eq Abs Ret A2 EUR H
 LU3364740947-USD.LU|LU3364740947|fac|Blac Glo SF Class
 LU1055028937.LU|LU1055028937|fac|Blac Glo iEMEIFL F
+LU1811364642.LU|LU1811364642|fac|Blac Glo iJEIFL D2
+LU1811363917.LU|LU1811363917|fac|Blac Glo iNAEIFL D
+LU1811364998.LU|LU1811364998|fac|Blac Glo iPeJEIFL
 LU1055041369.LU|LU1055041369|fac|Blac Glo iWEIF F2
 0P0001E0GL|IE00BFZP7Q95|fac|BlackRock Advtg Asia ex Jpn Eq D USD Acc
 0P0001E0HF|IE00BFZP7L41|fac|BlackRock Advtg Em Mkts Eq D USD Acc
@@ -6178,6 +5964,7 @@ H2ZJ.F|LU0171298648|fac|BlackRock Global Funds - US Mid-Cap Value Fund
 31QF.MU|LU0171293334|fac|BlackRock Global Funds - United Kingdom Fund
 ERDX.F|LU0171293177|fac|BlackRock Global Funds - United Kingdom Fund
 H2Z6.F|LU0326422176|fac|BlackRock Global Funds - World Energy Fund
+B3F1.F|LU0724618789|fac|BlackRock Global Funds - World Gold Fund
 H2ZG.F|LU0326422689|fac|BlackRock Global Funds - World Gold Fund
 2UJL.MU|LU1822774284|fac|BlackRock Global Funds - World Healthscience Fund
 31QD.MU|LU2112291526|fac|BlackRock Global Funds - World Healthscience Fund
@@ -6186,9 +5973,18 @@ LU0494093205.SG|LU0494093205|fac|BlackRock Global Funds ESG Mult
 XMHE.SG|LU0313923228|fac|BlackRock Strategic Funds - BlackRock European Opportunities Extension Fund
 ERDG.F|LU1254583351|fac|BlackRock Strategic Funds - BlackRock Impact World Equity Fund
 B92E.MU|LU0725887540|fac|BlackRock Strategic Funds - BlackRock Systematic US Equity Absolute Return Fund
+2UJE.MU|LU1298145357|fac|BlackRock Strategic Funds - Managed Index Portfolios Growth Fund
+B3F4.F|LU1273675402|fac|BlackRock Strategic Funds - Managed Index Portfolios Growth Fund
+XMHV.F|LU1241524880|fac|BlackRock Strategic Funds - Managed Index Portfolios Growth Fund
 XMH6.F|LU1861215389|fac|Blackrock Global Funds - Bgf Future Of Transport Fund
 XMH2.MU|LU1580142542|fac|Blackrock Global Funds - BlackRock Systematic China A-Share Opportunities Fund
 XMH9.F|LU1321847805|fac|Blackrock Strategic Funds - Emerging Markets Equity Strategies Fund
+2UJC.MU|LU1298142255|fac|Bsf Blackrock Managed Index Portfolios - Defensive
+B3F2.F|LU1273675238|fac|Bsf Blackrock Managed Index Portfolios - Defensive
+XMHT.F|LU1241524617|fac|Bsf Blackrock Managed Index Portfolios - Defensive
+2UJD.MU|LU1298143493|fac|Bsf Blackrock Managed Index Portfolios - Moderate
+B3F3.F|LU1273675311|fac|Bsf Blackrock Managed Index Portfolios - Moderate
+XMHU.F|LU1241524708|fac|Bsf Blackrock Managed Index Portfolios - Moderate
 0P0000X6Z2.F|FR0011278720|fac|CM-AM Advanced AR
 0P0001D446.F|FR0013240678|fac|CM-AM Advanced ER
 NY21.MU|FR0007390174|fac|CM-AM Global Gold
@@ -6215,6 +6011,7 @@ DX1.F|LU0056052961|fac|Candriam Equities L - Candriam Equities L Emerging Market
 DX1B.F|LU0056053001|fac|Candriam Equities L - Candriam Equities L Emerging Markets
 DX1E.F|LU0133352731|fac|Candriam Equities L - Candriam Equities L Emerging Markets
 DXKE.MU|LU1502282988|fac|Candriam Equities L - Robotics & Innovative Technology Fund
+0P0001F58X.F|LU1864484214|fac|Candriam Equities L Oncology C EUR Cap
 0P0001F592.F|LU1864481624|fac|Candriam Equities L Oncology CH EUR Cap
 DXK6.MU|LU2343014036|fac|Candriam SRI - Candriam SRI Equity Emerging Markets
 YF90.MU|LU1434523954|fac|Candriam SRI - Candriam SRI Equity Emerging Markets
@@ -6234,15 +6031,20 @@ Y9U3.F|FR0010149302|fac|Carmignac Emergents
 Y9U8.MU|FR0011147446|fac|Carmignac Emergents
 Y9UM.F|FR0011269349|fac|Carmignac Emergents
 Y9UE.F|FR0010312660|fac|Carmignac Investissement
+Y9U2.F|FR0010149179|fac|Carmignac Long-Short European Equities
 C5Q1.F|LU0099161993|fac|Carmignac Portfolio - Carmignac Portfolio - Grande Europe
 C5Q8.F|LU0294249692|fac|Carmignac Portfolio - Carmignac Portfolio - Grande Europe
 C5QQ.MU|LU1966631001|fac|Carmignac Portfolio - Grandchildren Fund
 C5Q3.F|LU0336083810|fac|Carmignac Portfolio Emerging Discovery
+C5QB.HM|LU0992625839|fac|Carmignac Portfolio Investissement
+C5QH.MU|LU1317704051|fac|Carmignac Portfolio Long Short European Equities
 Y9UD.F|FR0010149203|fac|Carmignac Profil Réactif 50
 0P000156ZZ.F|LU1100077525|fac|Clartan Patrimoine D
 0P0001KSY6.F|LU2225829204|fac|Clartan Small & MidCap Europe C
 1SCD.MU|LU1100076550|fac|Clartan Valeurs
 GQCJ.SG|LU0153359632|fac|Columbia Threadneedle (Lux) III - Responsible Global Emerging Markets Equity
+0P0001R7IR.F|IE000I023S23|fac|Comgest Gr America EUR Acc
+0P0001RKZL.F|IE000AGFGV76|fac|Comgest Gr America EUR Dis
 0P0001CJNP.F|IE00BDZQR791|fac|Comgest Gr America EUR Z Acc
 0P000166SB|IE00BQ3D6V05|fac|Comgest Gr Asia USD Acc
 0P0000WDH7.F|IE00B65D2871|fac|Comgest Gr Emerging Mkts EUR R Acc
@@ -6351,6 +6153,7 @@ DWS9.F|LU0145644893|fac|Deutsche Invest I - Deutsche Invest I Top Euroland
 6F80.MU|LU2353012292|fac|Dws Concept - Esg Blue Economy Fund
 0P0001DYQM.F|LU1819480192|fac|Echiquier Artificial Intelligence B EUR
 0P0000ZTA4.F|FR0011558246|fac|Echiquier Entrepreneurs A
+EHQB.MU|LU0969069516|fac|Echiquier Fund - Echiquier Agenor Mid Cap Europe
 EHQ1.HM|FR0010321828|fac|Echiquier Major SRI Growth Europe
 EHQ0.MU|FR0010863688|fac|Echiquier Positive Impact Europe
 EHQ8.MU|FR0010859769|fac|Echiquier World Equity Growth
@@ -6432,8 +6235,19 @@ XC46.F|LU0048585144|fac|Fidelity Funds - Sustainable Japan Equity Fund
 0P00016FYD.F|LU1261431768|fac|Fidelity Global Dividend A-Acc-EUR
 0P0001HWUV.F|LU2009125860|fac|Fidelity Global Dividend A-Inc-EUR
 0P00015OFP.F|LU1213836080|fac|Fidelity Global Technology A-Acc-EUR
+0P0001CJGK.F|IE00BYX5M476|fac|Fidelity MSCI Emerg Mkts Indx EUR P Acc
+0P0001CJGN.F|IE00BYX5MD61|fac|Fidelity MSCI Europe Indx EUR P Acc
+0P0001CJGO.F|IE00BYX5ML46|fac|Fidelity MSCI Europe Indx EUR P Acc H
+0P0001CLDI.F|IE00BYX5N771|fac|Fidelity MSCI Japan Index EUR P Acc
+0P0001CJGR.F|IE00BYX5NH74|fac|Fidelity MSCI Japan Index EUR P Acc H
+0P0001CLDK.F|IE00BYX5NX33|fac|Fidelity MSCI World Index EUR P Acc
+0P0001CJGV.F|IE00BYX5P602|fac|Fidelity MSCI World Index EUR P Acc H
+0P0001CLDM.F|IE00BYX5MX67|fac|Fidelity S&P 500 Index EUR P Acc
+0P0001CJGZ.F|IE00BYX5N110|fac|Fidelity S&P 500 Index EUR P Acc H
 0P0001F5AI.F|LU1881514001|fac|Fidelity Technology Opps A Acc EUR
 FEP0.MU|IE00BDZVHT63|fac|Fidelity UCITS II ICAV - Fidelity MSCI Pacific Ex-Japan Index Fund
+FEP1.MU|IE00BYX5M039|fac|Fidelity Ucits II Icav - Fidelity Msci Emerging Markets Index Fund
+FEP9.MU|IE00BYX5N334|fac|Fidelity Ucits II Icav - Fidelity Msci Japan Index Fund
 0P000148JC.F|LU1095740236|fac|First Eagle Amundi Income Builder AHE-C
 LU1095739816-USD.LU|LU1095739816|fac|First Eagle Amundi Income Builder AU-C
 0P00014IZS.F|LU1095740749|fac|First Eagle Amundi Income Builder FHE-QD
@@ -6441,19 +6255,29 @@ LU1095739816-USD.LU|LU1095739816|fac|First Eagle Amundi Income Builder AU-C
 AK81.MU|LU1095739733|fac|First Eagle Amundi Income Builder Fund
 LU0068578508-USD.LU|LU0068578508|fac|First Eagle Amundi International AU-C
 LU0433182176-USD.LU|LU0433182176|fac|First Eagle Amundi International IU-C
+10AD.F|LU0433182416|fac|First Eagle Amundi SICAV
 10AZ.F|LU0565135745|fac|First Eagle Amundi SICAV
 AK80.MU|LU0565419693|fac|First Eagle Amundi SICAV
 X13E.MU|LU0565135232|fac|First Eagle Amundi SICAV
 S6TJ.F|LU0399027613|fac|Flossbach von Storch - Bond Opportunities Fund
 S6TL.F|LU0831568729|fac|Flossbach von Storch - Dividend
+S6TE.F|LU0323578491|fac|Flossbach von Storch - Multi Asset - Growth
 LU1093756168-USD.LU|LU1093756168|fac|Franklin Alt Strats A(acc)USD
 LU1093756838-USD.LU|LU1093756838|fac|Franklin Alt Strats I(acc)USD
+LU0195948822-USD.LU|LU0195948822|fac|Franklin Biotechnology Discv I(acc)USD
 LU0231204701-USD.LU|LU0231204701|fac|Franklin India I(acc)USD
+LU0195949986-USD.LU|LU0195949986|fac|Franklin Mutual US Value I acc USD
+LU0300736906-USD.LU|LU0300736906|fac|Franklin Natural Resources I(acc)USD
 LU0390134871-USD.LU|LU0390134871|fac|Franklin Sustainable Global Gr I(acc)USD
+TEPE.F|LU0122613499|fac|Franklin Templeton Investment Funds SICAV - Franklin Biotechnology Discovery Fund
+FLR2.MU|LU1147470253|fac|Franklin Templeton Investment Funds SICAV - Franklin Diversified Conservative Fund
+FLXL.MU|LU0496368142|fac|Franklin Templeton Investment Funds SICAV - Franklin Gold and Precious Metals Fund
+FT98.F|LU0496367763|fac|Franklin Templeton Investment Funds SICAV - Franklin Gold and Precious Metals Fund
 TESU.F|LU0231205187|fac|Franklin Templeton Investment Funds SICAV - Franklin India Fund
 TESV.F|LU0231203729|fac|Franklin Templeton Investment Funds SICAV - Franklin India Fund
 XQ1U.F|LU0260862304|fac|Franklin Templeton Investment Funds SICAV - Franklin India Fund
 FT9I.MU|LU0352132285|fac|Franklin Templeton Investment Funds SICAV - Franklin MENA Fund
+TES7.MU|LU0352132103|fac|Franklin Templeton Investment Funds SICAV - Franklin MENA Fund
 TEPZ.F|LU0140363002|fac|Franklin Templeton Investment Funds SICAV - Franklin Mutual European Fund
 TESC.F|LU0128530259|fac|Franklin Templeton Investment Funds SICAV - Franklin Mutual European Fund
 XQ1D.F|LU0211331839|fac|Franklin Templeton Investment Funds SICAV - Franklin Mutual Global Discovery Fund
@@ -6461,6 +6285,7 @@ XQ1E.F|LU0211333025|fac|Franklin Templeton Investment Funds SICAV - Franklin Mut
 XQ1V.F|LU0260862726|fac|Franklin Templeton Investment Funds SICAV - Franklin Mutual Global Discovery Fund
 TEPG.F|LU0140362707|fac|Franklin Templeton Investment Funds SICAV - Franklin Mutual U.S. Value Fund
 TEPV.F|LU0070302665|fac|Franklin Templeton Investment Funds SICAV - Franklin Mutual U.S. Value Fund
+TESG.SG|LU0109392836|fac|Franklin Templeton Investment Funds SICAV - Franklin Technology Fund
 TEPX.F|LU0029872446|fac|Franklin Templeton Investment Funds SICAV - Franklin U.S. Government Fund
 TESH.F|LU0109391861|fac|Franklin Templeton Investment Funds SICAV - Franklin U.S. Opportunities Fund
 XQ1T.F|LU0260861751|fac|Franklin Templeton Investment Funds SICAV - Franklin U.S. Opportunities Fund
@@ -6497,7 +6322,10 @@ LU0195948665-USD.LU|LU0195948665|fac|Franklin US Opportunities I(acc)USD
 PBF0.MU|LU0503631805|fac|Friends Provident International - Pictet Global Environmental Opportunities
 PBFW.MU|LU0503631987|fac|Friends Provident International - Pictet Global Environmental Opportunities
 0P0001RAAP.F|LU2634693134|fac|FvS Dividend H
+0P0001LEG6.F|LU2243567570|fac|FvS Foundation Growth R
+0P0001LEG7.F|LU2243567653|fac|FvS Foundation Growth RT
 0P00000CCV.F|LU0097333701|fac|FvS Global Quality F
+0P00016D40.F|LU1245471211|fac|FvS Multi Asset Growth RT
 GAF8.F|IE0033640933|fac|GAM Star Fund p.l.c. - GAM Star Continental European Equity Fund
 LU1103307317-USD.LU|LU1103307317|fac|GS Absolute Ret Trkr Base Acc USD
 LU1103307820-CHF.LU|LU1103307820|fac|GS Absolute Ret Trkr I Acc CHF Hdg
@@ -6605,6 +6433,10 @@ LU1220104142-GBP.LU|LU1220104142|fac|GS Japan Equity Ptnrs I Acc GBP (Snap)
 LU1220104654-GBP.LU|LU1220104654|fac|GS Japan Equity Ptnrs I Acc GBP H (Snap)
 LU1217871059-JPY.LU|LU1217871059|fac|GS Japan Equity Ptnrs I Acc JPY (Snap)
 LU1217871216-USD.LU|LU1217871216|fac|GS Japan Equity Ptnrs I Acc USD H (Snap)
+LU1046545411-USD.LU|LU1046545411|fac|GS NA Engy & Engy Infras Eq Base Acc USD
+LU1046545338-USD.LU|LU1046545338|fac|GS NA Engy & Engy Infras Eq Base Inc USD
+LU1046545767-USD.LU|LU1046545767|fac|GS NA Engy & Engy Infras Eq I Acc USD
+LU1046545684-USD.LU|LU1046545684|fac|GS NA Engy & Engy Infras Eq I Inc USD
 LU0122977423-USD.LU|LU0122977423|fac|GS US CORE Equity A Inc USD
 LU0234571726-USD.LU|LU0234571726|fac|GS US CORE Equity Base Acc USD Snap
 LU0133265412.LU|LU0133265412|fac|GS US CORE Equity E Acc EUR
@@ -6651,6 +6483,7 @@ LU0404496126-USD.LU|LU0404496126|fac|HSBC GIF Asia ex Jpn Eq Smlr Coms J1C
 LU0449509958-USD.LU|LU0449509958|fac|HSBC GIF BRIC Equity IC
 LU0254983488-USD.LU|LU0254983488|fac|HSBC GIF BRIC Markets Equity IC
 LU0254992554-USD.LU|LU0254992554|fac|HSBC GIF BRIC Markets Equity J1C
+0P0001I7W3|LU2038982661|fac|HSBC GIF China A-Shares Equity BC
 LU0039217434-USD.LU|LU0039217434|fac|HSBC GIF Chinese Equity AD
 LU0164902883-USD.LU|LU0164902883|fac|HSBC GIF Economic Scale US Equity IC
 LU0165074823.LU|LU0165074823|fac|HSBC GIF Euroland Value IC
@@ -6667,6 +6500,7 @@ LU2436908201-USD.LU|LU2436908201|fac|HSBC GIF Global Eq Qual Inc ZM1
 LU2080399624-JPY.LU|LU2080399624|fac|HSBC GIF Global RE Eq ZBFIX8.5JPY
 0P0001D3O2|LU1796207824|fac|HSBC GIF Global RE Eq ZM2
 0P00016EEE|LU1163228031|fac|HSBC GIF Global RE Eq ZQ1
+0P00018V5B.F|LU1449948840|fac|HSBC GIF Multi-Asset Style Factors ZC
 JHS5.F|LU0210637038|fac|HSBC Global Investment Funds - Asean Equity
 JM5J.SG|LU0210636733|fac|HSBC Global Investment Funds - Asean Equity
 JM5M.F|LU0197773673|fac|HSBC Global Investment Funds - Asia Pacific Ex Japan Equity High Dividend Fund
@@ -6691,6 +6525,7 @@ JHS7.F|LU0165073858|fac|HSBC Global Investment Funds - Euroland Equity Smaller C
 JHSD.F|LU0149719808|fac|HSBC Global Investment Funds - European Equity
 JHSU.F|LU0164906959|fac|HSBC Global Investment Funds - European Equity
 6JJ0.MU|LU0717916968|fac|HSBC Global Investment Funds - Frontier Markets
+XU86.F|LU0708055370|fac|HSBC Global Investment Funds - Frontier Markets
 JM53.F|LU0164872284|fac|HSBC Global Investment Funds - Global Emerging Markets Equity
 JSG3.F|LU0622167517|fac|HSBC Global Investment Funds - Global Emerging Markets Equity
 XU8H.F|LU0449515922|fac|HSBC Global Investment Funds - Global Emerging Markets Equity
@@ -6740,6 +6575,7 @@ LU0210536198.SG|LU0210536198|fac|JP Morgan US Growth Fund A USD
 0P0000SUHN|LU0613488591|fac|JPM Asia Pacific Equity A dist USD
 0P0000ZK22|LU0441854741|fac|JPM Asia Pacific Equity D acc USD
 0P0000P3RW.F|LU0522352607|fac|JPM China D acc EUR
+0P00009Y2B|LU0318933305|fac|JPM Em Mkts Small Cap D perf acc USD
 0P00000MD3|LU0117895366|fac|JPM Emerging Mkts Eq D acc USD
 LU0248044025-USD.LU|LU0248044025|fac|JPM Emerging Mkts Eq I acc USD
 0P0000WJ8O|LU0431993236|fac|JPM Emerging Mkts Opps D acc USD
@@ -6748,6 +6584,7 @@ LU0289228842.SG|LU0289228842|fac|JPM Europe Equity Plus A perf A
 LU0143829413.LU|LU0143829413|fac|JPM Europe Small Cap X acc EUR
 0P0000PUY8.F|LU0248053109|fac|JPM Global Focus I acc EUR
 0P00016C9V.F|LU0897034418|fac|JPM Global Healthcare A dist EUR
+0P000188HS.T|LU1410361221|fac|JPM Global Macro Opps I acc JPY Hdg
 LU0088300024-USD.LU|LU0088300024|fac|JPM Global Select Equity C acc USD
 0P00000ME3|LU0117881739|fac|JPM India D acc USD
 0P0000A1U7.T|LU0329206329|fac|JPM Japan Strategic Value D acc JPY
@@ -6860,6 +6697,7 @@ AN06.F|LU1670715207|fac|M&G Investment Funds (1) - M&G Global Sustain Paris Alig
 AN0.F|LU1670618344|fac|M&G Lux Investment Funds (1) - Asian Fund
 AN0E.F|LU1670618187|fac|M&G Lux Investment Funds (1) - Asian Fund
 LU1670724373.SG|LU1670724373|fac|M&G Lux Investment Funds 1 - M
+LU0340557775.SG|LU0340557775|fac|MSCI USA SRI 10/40 GRTR USD
 0P00018KOU.F|LU1303940784|fac|Mandarine Europe Microcap R EUR
 0P00011IV8.F|LU0914733059|fac|Mirova Thematic Eurp Envirtl R/A (EUR)
 MSJC.MU|LU1378878430|fac|Morgan Stanley Investment Funds - Asia Opportunity Fund
@@ -6869,6 +6707,7 @@ MSJ0.F|LU0868753731|fac|Morgan Stanley Investment Funds - Global Insight Fund
 MSJL.MU|LU0868754382|fac|Morgan Stanley Investment Funds - Global Insight Fund
 MSJ4.F|LU0073229840|fac|Morgan Stanley Investment Funds SICAV - Emerging Markets Equity Fund
 XTSB.F|LU0384381660|fac|Morgan Stanley Investment Funds SICAV - Global Infrastructure Fund
+XTSE.MU|LU0512092221|fac|Morgan Stanley Investment Funds SICAV - Global Infrastructure Fund
 XTSH.MU|LU0552385618|fac|Morgan Stanley Investment Funds SICAV - Global Opportunity Fund
 XTSC.F|LU0955010870|fac|Morgan Stanley Investment Funds SICAV - Global Quality Fund
 MSJ9.F|LU0118140002|fac|Morgan Stanley Investment Funds SICAV - NextGen Emerging Markets Fund
@@ -6898,6 +6737,7 @@ N52J.F|LU0112467450|fac|Nordea 1 - Global Stable Equity Fund
 0P0001478J.F|LU1079987720|fac|Nordea 1 - Nordic Sust Stars Eq BP EUR
 XE68.F|LU0173786863|fac|Nordea 1 - Norwegian Short-Term Bond Fund
 0P0000WA7T.F|LU0772958012|fac|Nordea 1 - Nrth Am Sust Stars Eq BP EUR
+0P00013JGO.F|LU1009762938|fac|Nordea 1 - Stable Return AI EUR
 NDJP.SG|LU0173785626|fac|Nordea 1 - Swedish Short-Term Bond Fund
 N52F.F|LU0255614140|fac|Nordea 1, SICAV - Asian Focus Equity Fund
 NDJG.F|LU0064675985|fac|Nordea 1, SICAV - Asian Focus Equity Fund
@@ -6922,6 +6762,9 @@ N52N.F|LU0772958525|fac|Nordea 1, SICAV - North American Stars Equity Fund
 XE6J.MU|LU0772959259|fac|Nordea 1, SICAV - North American Stars Equity Fund
 N52L.MU|LU0081952003|fac|Nordea 1, SICAV - Norwegian Equity Fund
 NDJS.F|LU0173784223|fac|Nordea 1, SICAV - Norwegian Equity Fund
+XE63.F|LU0255639139|fac|Nordea 1, SICAV - Stable Return Fund
+XE67.F|LU0227384020|fac|Nordea 1, SICAV - Stable Return Fund
+XE6D.F|LU0351545230|fac|Nordea 1, SICAV - Stable Return Fund
 NDJU.MU|LU1940855080|fac|Nordea 1, Sicav - Global Disruption Fund
 LU1830407745.LU|LU1830407745|fac|Nordea Sp inv - European Sr Loan BI EUR
 LU2607415788-SEK.LU|LU2607415788|fac|Nordea Sp inv - European Sr Loan HBT SEK
@@ -6955,6 +6798,7 @@ Z750.MU|LU1433232854|fac|PTR - Atlas Fund
 XU6U.F|LU0823401731|fac|Parvest Equity Best Select Europe Fund
 ZSRF.MU|LU0823401574|fac|Parvest Equity Best Select Europe Fund
 XU63.MU|LU1165137149|fac|Parvest Sicav - Smart Food Fund
+3VC0.MU|LU0248317017|fac|Pictet - Asian Equities Ex Japan
 PBF6.F|LU0111012836|fac|Pictet - Asian Equities Ex Japan
 2R30.MU|LU0280438564|fac|Pictet - Asian Local Currency Debt
 PJAQ.HM|LU0280438309|fac|Pictet - Asian Local Currency Debt
@@ -7195,8 +7039,13 @@ HV8U.F|LU0191612000|fac|Schroder International Selection Fund SICAV - European V
 SRV2.F|LU0161305593|fac|Schroder International Selection Fund SICAV - European Value
 0I7N.MU|LU0562313402|fac|Schroder International Selection Fund SICAV - Frontier Markets Equity
 XR5U.F|LU1046231319|fac|Schroder International Selection Fund SICAV - Frontier Markets Equity
+XR5T.F|LU0306804302|fac|Schroder International Selection Fund SICAV - Global Climate Change Equity
 XR5V.F|LU0302446991|fac|Schroder International Selection Fund SICAV - Global Climate Change Equity
 ZJPN.F|LU0302445910|fac|Schroder International Selection Fund SICAV - Global Climate Change Equity
+0I70.F|LU0776411570|fac|Schroder International Selection Fund SICAV - Global Diversified Growth
+HV88.F|LU0776410689|fac|Schroder International Selection Fund SICAV - Global Diversified Growth
+HV8Z.F|LU0776410762|fac|Schroder International Selection Fund SICAV - Global Diversified Growth
+SRV0.F|LU0776410846|fac|Schroder International Selection Fund SICAV - Global Diversified Growth
 0I7B.F|LU0306807586|fac|Schroder International Selection Fund SICAV - Global Dividend Maximiser
 ZJPV.MU|LU0306806265|fac|Schroder International Selection Fund SICAV - Global Dividend Maximiser
 ZJPK.F|LU0279459456|fac|Schroder International Selection Fund SICAV - Global Emerging Market Opportunities
@@ -7209,6 +7058,7 @@ HV8X.F|LU0757360614|fac|Schroder International Selection Fund SICAV - Global Mul
 HV8Y.F|LU0757360960|fac|Schroder International Selection Fund SICAV - Global Multi-Asset Income
 ZJPT.F|LU0757359368|fac|Schroder International Selection Fund SICAV - Global Multi-Asset Income
 XR5Y.F|LU0240877869|fac|Schroder International Selection Fund SICAV - Global Smaller Companies
+HV8Q.MU|LU0557290698|fac|Schroder International Selection Fund SICAV - Global Sustainable Growth Fund
 HV83.F|LU0365775922|fac|Schroder International Selection Fund SICAV - Greater China
 SRVE.F|LU0140637140|fac|Schroder International Selection Fund SICAV - Greater China
 SRVF.F|LU0140636928|fac|Schroder International Selection Fund SICAV - Greater China
@@ -7251,6 +7101,7 @@ LU0592649072-HKD.LU|LU0592649072|fac|Templeton China X(acc)HKD
 LU0195951297.LU|LU0195951297|fac|Templeton Eastern Europe I(acc)EUR
 0P00000MKL.F|LU0122613903|fac|Templeton Eastern Europe N(acc)EUR
 LU0543330723.LU|LU0543330723|fac|Templeton Eastern Europe X(acc)EUR
+LU0195951610-USD.LU|LU0195951610|fac|Templeton Emerging Markets I(acc)USD
 LU0181997262-USD.LU|LU0181997262|fac|Templeton Global Bond I(acc)USD
 LU0109395698-USD.LU|LU0109395698|fac|Templeton Global Focus I (acc) USD
 LU0211327647-USD.LU|LU0211327647|fac|Templeton Global Income I(acc)USD
@@ -7263,6 +7114,7 @@ FV2F.F|LU0198728585|fac|Threadneedle (Lux) - Global Focus
 XRZ5.F|LU0061474960|fac|Threadneedle (Lux) - Global Focus
 XRZG.F|LU0757431068|fac|Threadneedle (Lux) - Global Focus
 FV29.MU|LU1854166821|fac|Threadneedle (Lux) - Global Smaller Companies
+XRZ0.F|LU0570870567|fac|Threadneedle (Lux) - Global Smaller Companies
 XRZH.F|LU1832003567|fac|Threadneedle (Lux) - Pan European Equities Fund
 YML0.MU|IE00B2NLMT64|fac|Top Managers Funds
 LU1808485335-USD.LU|LU1808485335|fac|UBS JPM EM Gov BndUSDScrIF USD A acc
@@ -7270,8 +7122,11 @@ LU1808485335-USD.LU|LU1808485335|fac|UBS JPM EM Gov BndUSDScrIF USD A acc
 0P0001S4K1.F|LU2723594235|fac|iShares Em Mkts Govt Bd Idx (LU) N2 EUR
 0P0001IW69|LU2087589268|fac|iShares Em Mkts Govt Bd Idx (LU) X7
 LU0836513183-USD.LU|LU0836513183|fac|iShares Emerging Mkts Eq Idx (LU) A2 USD
+0P0001D9EF.F|LU1811364303|fac|iShares Emerging Mkts Eq Idx (LU) D2 EUR
+LU1811364212-USD.LU|LU1811364212|fac|iShares Emerging Mkts Eq Idx (LU) D2USDC
 LU0836515980-USD.LU|LU0836515980|fac|iShares Emerging Mkts Eq Idx (LU) F2 USD
 LU0852473528.LU|LU0852473528|fac|iShares Emerging Mkts Eq Idx (LU) N7 EUR
+LU0960941754-USD.LU|LU0960941754|fac|iShares Emerging Mkts Eq Idx (LU) N7 USD
 LU0914706592.LU|LU0914706592|fac|iShares Emerging Mkts Eq Idx (LU) X2 EUR
 LU0826452509-USD.LU|LU0826452509|fac|iShares Emerging Mkts Eq Idx (LU) X2 USD
 LU0836513266.LU|LU0836513266|fac|iShares Euro Govt Bd Idx (LU) A2 EUR
@@ -7286,6 +7141,7 @@ LU0826446790.LU|LU0826446790|fac|iShares Europe Equity Index (LU) X2 EUR
 LU3119468893-USD.LU|LU3119468893|fac|iShares Glb Mltfct Eq Idx (LU) S2 $ Acc
 LU3119468976-USD.LU|LU3119468976|fac|iShares Glb Mltfct Eq Idx (LU) X2 $ Acc
 LU0836512888-USD.LU|LU0836512888|fac|iShares Japan Equity Index (LU) A2 USD
+LU1811364568-USD.LU|LU1811364568|fac|iShares Japan Equity Index (LU) D2
 LU0836515634-USD.LU|LU0836515634|fac|iShares Japan Equity Index (LU) F2 USD
 LU0836514231-USD.LU|LU0836514231|fac|iShares Japan Equity Index (LU) N2 USD
 LU0852473288.LU|LU0852473288|fac|iShares Japan Equity Index (LU) N7 EUR
@@ -7299,8 +7155,11 @@ LU0836514405-USD.LU|LU0836514405|fac|iShares North America Eq Idx (LU) N2 USD
 LU0852473445.LU|LU0852473445|fac|iShares North America Eq Idx (LU) N7 EUR
 0P0000YWZ6.F|LU0938202586|fac|iShares North America Eq Idx (LU) X2 EUR
 LU0826450636-USD.LU|LU0826450636|fac|iShares North America Eq Idx (LU) X2 USD
+0P0001DCMO|LU1811364725|fac|iShares Pacific exJpn Eq Idx (LU) D2 USD
 0P0001PS7I.F|LU2504564761|fac|iShares World Equity Index (LU) A2 EUR
 LU0836512615-USD.LU|LU0836512615|fac|iShares World Equity Index (LU) A2 USD
+LU0875157702.LU|LU0875157702|fac|iShares World Equity Index (LU) D2 EUR
+LU1811364055-USD.LU|LU1811364055|fac|iShares World Equity Index (LU) D2 USD
 LU1396764083-GBP.LU|LU1396764083|fac|iShares World Equity Index (LU) F2 GBP
 LU0836515477-USD.LU|LU0836515477|fac|iShares World Equity Index (LU) F2 USD
 0P0001IKY8|LU2060767121|fac|iShares World Equity Index (LU) I2 USD
@@ -7309,6 +7168,7 @@ LU0852473015.LU|LU0852473015|fac|iShares World Equity Index (LU) N2 EUR
 LU0852472983.LU|LU0852472983|fac|iShares World Equity Index (LU) N7 EUR
 0P0000YRTW.F|LU0839962346|fac|iShares World Equity Index (LU) X2 EUR
 LU0826442534-USD.LU|LU0826442534|fac|iShares World Equity Index (LU) X2 USD
+0P0001R913.F|LU2595018149|fac|onemarkets J.P. Morgan US Eqs M EUR Acc
 0P0000GBJZ.F|FR0010611293|fac|Échiquier Arty SRI A
 XRU0.MU|LU0546066993|fob|AXA IM Fixed Income Investment Strategies - US Corporate Bonds
 AW48.MU|LU0292586350|fob|AXA IM Fixed Income Investment Strategies - US Short Duration High Yield
@@ -7327,11 +7187,18 @@ FH4U.MU|LU0125750504|fob|AXA World Funds - Global High Yield Bonds
 FH4X.MU|LU0184630837|fob|AXA World Funds - Global High Yield Bonds
 FH4Y.MU|LU0184630167|fob|AXA World Funds - Global High Yield Bonds
 XRUG.MU|LU0266009793|fob|AXA World Funds - Global Inflation Bonds
+AW43.F|LU0179866438|fob|AXA World Funds - Optimal Income Fund
+AW47.F|LU0179866354|fob|AXA World Funds - Optimal Income Fund
+0P00012BB1|LU0931226079|fob|AXAIMFIIS US Short Dur HY A Dis MlyflUSD
 0P0000XQRX.F|LU0800572702|fob|AXAWF Em Mkts Sh Dur Bds A Cap EUR H
 0P0000WZNB.F|LU0800573007|fob|AXAWF Em Mkts Sh Dur Bds E Cap EUR H
 0P00006A0X.F|LU0251661913|fob|AXAWF Euro Credit Short Dur A Dis EUR
+0P00015VZ9.F|LU1164219682|fob|AXAWF Euro Credit Total Ret A Cap EUR
+0P0001BJX9.F|LU1164219922|fob|AXAWF Euro Credit Total Ret A Dis EUR
 0P0000LZIB.F|LU0451400831|fob|AXAWF Global Infl Bds A Dis EUR
 0P00017IKA.F|LU1353950725|fob|AXAWF Global Infl Sh Dur Bds A Cap EUR H
+0P0000YEFJ.F|LU0465917044|fob|AXAWF Global Optimal Income A Cap EUR
+0P00012DYW.F|LU0465917127|fob|AXAWF Global Optimal Income A Dis gr EUR
 0P0000ZFM4.F|LU0960403342|fob|AXAWF US Credit Short Dur IG A Cap EUR H
 0P00014IEK.F|LU1105450024|fob|AXAWF US Dynamic HY Bds A Cap EUR H
 0P0000985L.F|LU0276013082|fob|AXAWF US High Yield Bonds A Cap EUR H
@@ -7340,6 +7207,7 @@ XRUG.MU|LU0266009793|fob|AXA World Funds - Global Inflation Bonds
 0P00013CCV.F|LU1069922828|fob|Allianz Advcd Fxd Inc S/D €Rsrv+ P+G A2€
 0P0000VAH0.F|LU0706716205|fob|Allianz Convertible Bond A EUR
 0P0001IO1G.F|LU1958620012|fob|Allianz Emerging Mkts Sov Bd A H2-EUR
+0P0001QK4X.F|LU2575877977|fob|Allianz Euro Cash AT EUR
 0P000157FR.F|LU1149865930|fob|Allianz Euro Credit SRI A EUR
 0P00015BJF.F|LU1145633407|fob|Allianz Euro Credit SRI AT EUR
 AH8Q.MU|LU0398560267|fob|Allianz European Pension Investments - Allianz Strategy 15 Fund
@@ -7347,15 +7215,24 @@ ALW3.F|LU0352312184|fob|Allianz European Pension Investments - Strategy 50
 ZZR0.MU|LU0995865168|fob|Allianz European Pension Investments - Strategy 50
 ZZR4.F|LU0352312853|fob|Allianz European Pension Investments - Strategy 75
 0P00014BFE.F|LU1100107371|fob|Allianz Floating Rt Notes+ VarZn A EUR
+CBC.F|LU0052221412|fob|Allianz Global Investors - CB Geldmarkt Deutschland I
+ZZRB.DU|LU0585535577|fob|Allianz Global Investors - CB Geldmarkt Deutschland I
 AH8Z.F|LU0856992614|fob|Allianz Global Investors Fund - Allianz Advanced Fixed Income Short Duration
 AH8M.MU|LU0482909818|fob|Allianz Global Investors Fund - Allianz European High Yield Bond Fund
 M2S0.MU|LU0482909909|fob|Allianz Global Investors Fund - Allianz European High Yield Bond Fund
 Y7C0.MU|LU1542252181|fob|Allianz Global Investors Fund - Allianz Green Bond Fund
+AH8T.MU|LU0964807845|fob|Allianz Global Investors Fund - Allianz Income and Growth
+AH8X.F|LU0766462104|fob|Allianz Global Investors Fund - Allianz Income and Growth
 AH8Y.F|LU0739342060|fob|Allianz Global Investors Fund - Allianz Income and Growth
+ZZRD.MU|LU0820561909|fob|Allianz Global Investors Fund - Allianz Income and Growth
 UQ2Y.HM|LU0178431259|fob|Allianz Global Investors Fund - Allianz Treasury Short Term Plus Euro
+LU0820561818.SG|LU0820561818|fob|Allianz Income and Growth
+0P00017IA5.F|LU1291192091|fob|Allianz Income and Growth RT H2 EUR
 0P0000WMAL.F|LU0795385821|fob|Allianz US High Yield AT H2 EUR
 LU3242526815-GBP.LU|LU3242526815|fob|Amun Ind ACECB IHG
+LU2297532827.LU|LU2297532827|fob|Amun Ind ACEGB I15
 LU3243305342.LU|LU3243305342|fob|Amun Ind ACES5 I13
+LU2430581046.LU|LU2430581046|fob|Amun Ind ACGGB I12
 LU3242526732-GBP.LU|LU3242526732|fob|Amun Ind ACUCB IHG
 LU3206583810.LU|LU3206583810|fob|Amun Ind AEABE OE
 LU2657847989.LU|LU2657847989|fob|Amun Ind AGCI I13H
@@ -7376,9 +7253,11 @@ LU1688575601.LU|LU1688575601|fob|Amun Pla EGO Senio
 0P00012PMD.F|LU1050470027|fob|Amundi Core Euro Govt Bd ETF ME (C)
 0P00012PMF.F|LU1050470530|fob|Amundi Core Euro Govt Bd ETF RE (C)
 0P00012PMG.F|LU1050470613|fob|Amundi Core Euro Govt Bd ETF RE (D)
+0P0001P4Y8.F|LU2430581129|fob|Amundi Core Euro Govt Bd I12E Acc
 0P00012PME.F|LU1050470290|fob|Amundi Core Euro Govt Bd OE Acc
 LU2928618698-GBP.LU|LU2928618698|fob|Amundi Core UK Govt Bd IG Acc
 0P0001JUAG.F|LU2130769065|fob|Amundi EUR Corporate Bd 0-3Y ESG A13 E D
+0P0001INI6.F|LU2037748931|fob|Amundi EUR Corporate Bd 0-3Y ESG A13E
 LU2531807811.LU|LU2531807811|fob|Amundi EUR Corporate Bd 0-3Y ESG IE €Cap
 0P00012PM0.F|LU1050469367|fob|Amundi EUR Corporate Bond ESG AE-C
 0P00012PM1.F|LU1050469441|fob|Amundi EUR Corporate Bond ESG AE-D
@@ -7386,15 +7265,19 @@ LU2531807811.LU|LU2531807811|fob|Amundi EUR Corporate Bd 0-3Y ESG IE €Cap
 0P0001L20D.F|LU2183780480|fob|Amundi EUR Corporate Bond ESG I14E-C
 0P00012PM2.F|LU1050468989|fob|Amundi EUR Corporate Bond ESG IE-C
 0P00012PM3.F|LU1050469011|fob|Amundi EUR Corporate Bond ESG IE-D
+0P0001J3V9.L|LU2089234632|fob|Amundi EUR Corporate Bond ESG IG-C
 0P00012PM5.F|LU1050469284|fob|Amundi EUR Corporate Bond ESG OE-C
 0P00012PM6.F|LU1050469524|fob|Amundi EUR Corporate Bond ESG RE-C
 0P00012PM7.F|LU1050469797|fob|Amundi EUR Corporate Bond ESG RE-D
 0P0001VJ2Z.F|LU3070028256|fob|Amundi Euro Government Bond 3-5Y IE Acc
 0P0001XA2A.F|LU3109046196|fob|Amundi Euro Govt Bd 7-10Y IE EUR Acc
 LU1882439323.LU|LU1882439323|fob|Amundi Fds Abs Ret MS A EUR C
+LU0568621022-USD.LU|LU0568621022|fob|Amundi Fds Cash USD I2 USD C
 LU1882449801.LU|LU1882449801|fob|Amundi Fds Em Mkts Bd A EUR C
 LU0557858130.LU|LU0557858130|fob|Amundi Fds Emerging Wld Eq A EUR C
+LU0616241476.LU|LU0616241476|fob|Amundi Fds Euro Aggt Bd A EUR C
 0P0001HOSW.F|LU1882467704|fob|Amundi Fds Euro Aggt Bd A2 QTD D
+LU0616240585.LU|LU0616240585|fob|Amundi Fds Euro Aggt Bd I EUR C
 LU0119099819.LU|LU0119099819|fob|Amundi Fds Euro Corp Bd Sel A EUR C
 LU0119099496.LU|LU0119099496|fob|Amundi Fds Euro Corp Bd Sel I EUR C
 LU0119110723.LU|LU0119110723|fob|Amundi Fds Euro HY Bd A EUR C
@@ -7417,9 +7300,16 @@ EE00.MU|LU0557863130|fob|Amundi Funds - Global Corporate Bond
 X13L.F|LU1883854355|fob|Amundi Funds - Pioneer U.S. Equity Fundamental Growth
 10A7.MU|LU1883859230|fob|Amundi Funds - Pioneer U.S. Equity Research
 10AX.MU|LU1883849603|fob|Amundi Funds - Pioneer US Bond
+AK85.MU|LU1883866367|fob|Amundi Funds - Real Assets Target Income
+0P0001Q8QG.F|LU2470620928|fob|Amundi Glb Aggt Bd 1-5Y ESG I13 HE C
 LU2573570665-GBP.LU|LU2573570665|fob|Amundi Glb Aggt Bd 1-5Y ESG IHG (D)
+0P0001N36S.SW|LU2343868753|fob|Amundi Glbl InflLnkd Bd Sel I13HCEXFCHFC
+0P0001N4XR.F|LU2360786805|fob|Amundi Glbl InflLnkd Bd Sel I13HE EUR C
+0P0001N36R.F|LU2343878984|fob|Amundi Glbl InflLnkd Bd Sel I13HEEXFEURC
 0P0001NLDF.F|LU2382233349|fob|Amundi Glbl InflLnkd Bd Sel I13HEEXFEURD
 0P0001NLDG|LU2382233422|fob|Amundi Glbl InflLnkd Bd Sel I13HEEXFUSDD
+0P0001N36T.L|LU2343866039|fob|Amundi Glbl InflLnkd Bd Sel I13HGEXFGBPD
+0P0001N36Q|LU2343996083|fob|Amundi Glbl InflLnkd Bd Sel I13HUEXFUSDC
 LU3022519832-SGD.LU|LU3022519832|fob|Amundi Global Agg Bd SRI 1-5 AHS SGD Acc
 0P0001XA29|LU3022519758|fob|Amundi Global Agg Bd SRI 1-5 AHU USD Acc
 0P0001RCS5.L|LU2621112379|fob|Amundi Global Corp Bd 1-5Y ESG IHG-D
@@ -7427,15 +7317,37 @@ LU3022519832-SGD.LU|LU3022519832|fob|Amundi Global Agg Bd SRI 1-5 AHS SGD Acc
 LU3206583570-GBP.LU|LU3206583570|fob|Amundi Global Corporate Bd IHG Acc
 LU2924154193-GBP.LU|LU2924154193|fob|Amundi Global Corporate Bond IHG GBP Dis
 LU3122198248-GBP.LU|LU3122198248|fob|Amundi IS - Amundi Core GBP Corp BdI12G
+0P0001VATU.IR|LU2439113114|fob|Amundi IS - Amundi Cr GlbAggBd -I13HN(C)
+0P0001LK91.F|LU1818749456|fob|Amundi IS Core Global Gvt Bd A4E-C
+0P0001I86Y.F|LU1854486492|fob|Amundi IS Core Global Gvt Bd A4HE-C
+LU0389812933.LU|LU0389812933|fob|Amundi IS Core Global Gvt Bd AHE-C
+LU0389813071.LU|LU0389813071|fob|Amundi IS Core Global Gvt Bd AHE-D
 0P0001XRW6.F|LU2402389006|fob|Amundi IS Core Global Gvt Bd I13E-C
+0P0001XRW5.F|LU2244410531|fob|Amundi IS Core Global Gvt Bd I13HE-C
 0P0001L6ZN.F|LU2244410614|fob|Amundi IS Core Global Gvt Bd I14HE-C
 0P0001L6ZO.L|LU2244410705|fob|Amundi IS Core Global Gvt Bd I14HG-D
+0P0001LK58.F|LU2269164070|fob|Amundi IS Core Global Gvt Bd I16HE-C
 0P00018ICE.F|LU1435162026|fob|Amundi IS Core Global Gvt Bd IE-C
+LU0389812693.LU|LU0389812693|fob|Amundi IS Core Global Gvt Bd IHE-C
+LU0389812776.LU|LU0389812776|fob|Amundi IS Core Global Gvt Bd IHE-D
+LU0389812859.LU|LU0389812859|fob|Amundi IS Core Global Gvt Bd MHE-C
 0P0001I00Y.F|LU1435162968|fob|Amundi IS Core Global Gvt Bd RE C€
 0P0001V951.L|LU3022520251|fob|Amundi IS Global Aggt Bd ESG IHG GBP Acc
 LU3206583141-GBP.LU|LU3206583141|fob|Amundi IS Prime Euro Govt Bd IHG GBP C
+0P0001VAKY.F|LU2213807204|fob|Amundi IS US Corp SRI I14HE (C)
+0P0001ORCC.SI|LU2420246212|fob|Amundi IS-Amundi Cr Glb Agg Bd A12HS-C
+0P0001ORCD|LU2420245834|fob|Amundi IS-Amundi Cr Glb Agg Bd A12HU-C
+LU1437023085.LU|LU1437023085|fob|Amundi IS-Amundi Cr Glb Agg Bd AE C EUR
 LU1668813311-USD.LU|LU1668813311|fob|Amundi IS-Amundi Cr Glb Agg Bd I13 U D
+0P0001PJAT.ST|LU2490201923|fob|Amundi IS-Amundi Cr Glb Agg Bd I14HSK D
+0P000195AZ.F|LU1437021626|fob|Amundi IS-Amundi Cr Glb Agg Bd IE-C
+LU1437022350-GBP.LU|LU1437022350|fob|Amundi IS-Amundi Cr Glb Agg Bd IG-D
+0P0001K1MB.SW|LU1437022863|fob|Amundi IS-Amundi Cr Glb Agg Bd IHC CCHF
+0P000195AY.F|LU1437022434|fob|Amundi IS-Amundi Cr Glb Agg Bd IHE-C
 0P0001U1ZL.L|LU2873560135|fob|Amundi IS-Amundi Cr Glb Agg Bd IHG GBP
+LU2606055692-USD.LU|LU2606055692|fob|Amundi IS-Amundi Cr Glb Agg Bd IU EXF C
+LU1437021972-USD.LU|LU1437021972|fob|Amundi IS-Amundi Cr Glb Agg Bd IU-C
+LU1437023754-USD.LU|LU1437023754|fob|Amundi IS-Amundi Cr Glb Agg Bd RU C$
 0P0001MJRW.F|LU2332964738|fob|Amundi IS-Amundi Cr GlbAggBd MII14HECEUR
 LU1688574620-USD.LU|LU1688574620|fob|Amundi Planet SICAV-SIF Em Grn O Jr1EURC
 LU1688575783.LU|LU1688575783|fob|Amundi Planet SICAV-SIF Em Grn O SrEURHD
@@ -7453,14 +7365,20 @@ LU2928619159-GBP.LU|LU2928619159|fob|Amundi US Treasury 7-10Y Idx IHG GBP Acc
 0P0001UYF7.L|LU2928619076|fob|Amundi US Treasury Bond 3-7Y Idx IHG Acc
 LU2928619233-GBP.LU|LU2928619233|fob|Amundi US Treasury Bond Lng Dtd IHG £Acc
 0P0001NUKZ.F|LU1806494842|fob|Amundi USD Corporate Bond ESG AE Acc
+LU2089234715-GBP.LU|LU2089234715|fob|Amundi USD Corporate Bond ESG IG Acc
 0P0001DB2W.F|LU1806494412|fob|Amundi USD Corporate Bond ESG IHE Acc
+0P0001I3HY.F|LU1806494503|fob|Amundi USD Corporate Bond ESG IHE Inc
+0P0001I3HZ|LU1806494099|fob|Amundi USD Corporate Bond ESG IU Acc
 0P0001DB2X.F|LU1806495062|fob|Amundi USD Corporate Bond ESG OE Acc
 0P0001L72I|LU2197934487|fob|BGF Asia Pacific Bond A2
 LU1564328067-USD.LU|LU1564328067|fob|BGF Asian High Yield Bond A2
+LU1323998911-USD.LU|LU1323998911|fob|BGF Asian Multi-Asset Income A2
 LU0063729296-USD.LU|LU0063729296|fob|BGF Asian Tiger Bond A2
 LU0764618053-USD.LU|LU0764618053|fob|BGF Asian Tiger Bond A6
 0P0000UNZG.HK|LU0679940949|fob|BGF China Bond A2
 LU2374593346-CNY.LU|LU2374593346|fob|BGF China Onshore Bond A2
+LU1564329032-USD.LU|LU1564329032|fob|BGF Dynamic High Inc A2
+0P0001CP0R.F|LU1706154686|fob|BGF Dynamic High Income A6 EUR H
 0P0001E4NO|LU1860487765|fob|BGF ESG Em Mkts Local Ccy Bd A2
 LU1860488060-USD.LU|LU1860488060|fob|BGF ESG Emerging Markets Blnd Bd A2
 0P0001E4NN|LU1860487849|fob|BGF ESG Emerging Markets Bond A2
@@ -7484,6 +7402,7 @@ LU0162658883.LU|LU0162658883|fob|BGF Euro Corporate Bond A2
 LU0093503810.LU|LU0093503810|fob|BGF Euro Short Duration Bond A2
 LU0562822386.LU|LU0562822386|fob|BGF European Equity Income A2
 LU1191877379.LU|LU1191877379|fob|BGF European High Yield Bond A2
+LU1845136925.LU|LU1845136925|fob|BGF European Multi-Asset Income A2
 0P000154UV|LU1153584997|fob|BGF Fixed Income Global Opps A4
 0P0000ZQG9.F|LU0973708182|fob|BGF Fixed Income Global Opps A4 EUR H
 LU0171283459.SG|LU0171283459|fob|BGF GLOBAL ALLOCATION A2 EUR
@@ -7522,6 +7441,8 @@ L2M0.MU|LU0823391676|fob|BNP Paribas Funds - Global Bond Opportunities
 PAC9.MU|LU0249332619|fob|BNP Paribas Funds - Global Inflation-Linked Bond
 XU6S.MU|LU0249332452|fob|BNP Paribas Funds - Global Inflation-Linked Bond
 WYJB.F|LU0012182399|fob|BNP Paribas Funds - US Short Duration Bond
+C6O0.MU|LU0325598166|fob|BNP Paribas Funds Enhanced Bond 6 Months
+X1S0.MU|LU0325598323|fob|BNP Paribas Funds Enhanced Bond 6 Months
 PAC3.MU|LU0131210790|fob|BNP Paribas Funds Euro Corporate Bond
 PACJ.MU|LU0131210360|fob|BNP Paribas Funds Euro Corporate Bond
 PACD.F|LU0099625146|fob|BNP Paribas Funds SICAV - Euro Short Term Corporate Bond Opportunities Fund
@@ -7529,15 +7450,22 @@ PACD.F|LU0099625146|fob|BNP Paribas Funds SICAV - Euro Short Term Corporate Bond
 0P00015SSE|LU1022396367|fob|BNP Paribas Glbl Cnvrt Cl D
 0P00000Z86.F|LU0194438841|fob|BNP Paribas Japan Sm Cp Cl H Eur C
 0P0001LTAC.F|LU2244386996|fob|BNP Prbs Esy € HY SRI Fssl Fr Trk I €Acc
+0P0001LTAA.F|LU2244386483|fob|BNP Prbs Esy € HY SRI Fssl FrTrkPrvl€Acc
 0P0001V062.F|LU2881686369|fob|BNPP E Global Corp Bond S H EUR Cap
 LU2929405566-GBP.LU|LU2929405566|fob|BNPP E JPM Scrn EMBI GlbDvrCmpsTrkIPlH£D
 0P0001IO0T.F|LU2008763000|fob|BNPP E JPM Tltd EMU Govt Bd IG 3-5YPrDis
 0P0001QGNJ.F|LU2533813452|fob|BNPP E JPM Tltd EMU Govt BdIG3-5Y Pr Cap
 0P0001IN8I.F|LU2008763182|fob|BNPP E JPM Tltd EMU GovtBd IG 3-5Y I Cap
+0P0001IMOD.F|LU2008760758|fob|BNPP E € Corp Bond SRI PAB 1-3Y Tr I Acc
 0P0001QL6N.F|LU2587525382|fob|BNPP E € Corp Bond SRI PAB 1-3Y Tr PrAcc
+0P0001INHI.F|LU2008760675|fob|BNPP E € Corp Bond SRI PAB 1-3Y Tr PrInc
 0P0001IMOF.F|LU2008761210|fob|BNPP E € Corp Bond SRI PAB 3-5Y Tr I Acc
+0P0001UE52.F|LU2954943440|fob|BNPP E € Corp Bond SRI PAB 3-5Y Tr PrAcc
 0P0001INHH.F|LU2008761137|fob|BNPP E € Corp Bond SRI PAB 3-5Y Tr PrInc
 0P0001VO7K.F|LU3025347728|fob|BNPP EJPMTltdEMUGovtBdIG1-10YTrkPrPlEURD
+0P00017IJR.F|LU1291093273|fob|BNPP Easy JPM Tltd EMU Govt Bd IG TrkI C
+0P00017IJS.F|LU1291092978|fob|BNPP Easy JPM Tltd EMU Govt Bd IG TrkPrC
+0P00017IJT.F|LU1291093190|fob|BNPP Easy JPM Tltd EMU Govt Bd IG TrkPrD
 0P0001VF8Z.F|LU2885122130|fob|BNPP Easy € Corp Bd SRI PAB Trk I Pl Acc
 0P0001FTQ6.F|LU1862449235|fob|BNPP Easy € Corp Bond SRI PAB Trk I
 0P0001FTQ5.F|LU1859444843|fob|BNPP Easy € Corp Bond SRI PAB Trk Privl
@@ -7548,6 +7476,7 @@ LU2929405566-GBP.LU|LU2929405566|fob|BNPP E JPM Scrn EMBI GlbDvrCmpsTrkIPlH£D
 0P00018N3B.F|LU1435395717|fob|BSF ESG Euro Bond A4 EUR
 0P00012D0U.F|LU1040967272|fob|BSF ESG Fixed Income Strategies A4 EUR
 LU2488121257-USD.LU|LU2488121257|fob|Blac Glo SGAF Clas
+LU1811365292.LU|LU1811365292|fob|Blac Glo iEMGBIFL
 H2Z8.MU|LU0063728728|fob|BlackRock Global Funds - Asian Tiger Bond Fund
 H2ZB.MU|LU1250980452|fob|BlackRock Global Funds - Asian Tiger Bond Fund
 33UI.MU|LU0679941327|fob|BlackRock Global Funds - China Bond Fund
@@ -7570,10 +7499,15 @@ ERDB.MU|LU0839485744|fob|BlackRock Global Funds - US Dollar Short Duration Bond 
 MI95.F|LU0154237225|fob|BlackRock Global Funds - US Dollar Short Duration Bond Fund
 2S5.MU|LU0330917880|fob|BlackRock Global Funds - World Bond Fund
 XMHW.MU|LU0438336264|fob|BlackRock Strategic Funds - Fixed Income Strategies Fund
+33UL.MU|LU1564329115|fob|Blackrock Global Fund - Dynamic High Income Fund
 9UI0.MU|LU2125116090|fob|Blackrock Global Funds - Asian High Yield Bond Fund
 B3FJ.MU|LU1845137063|fob|Blackrock Global Funds - ESG Global Conservative Income Fund
 B3F8.MU|LU0278457204|fob|Blackrock Global Funds - Emerging Markets Local Currency Bond Fund
 31Q.MU|LU0425308169|fob|Blackrock Global Funds - Global Inflation Linked Bond Fund
+B3F5.MU|LU0784383399|fob|Blackrock Global Funds - Global Multi-Asset Income Fund
+B3F6.MU|LU1062843690|fob|Blackrock Global Funds - Global Multi-Asset Income Fund
+XMHY.MU|LU0784383712|fob|Blackrock Global Funds - Global Multi-Asset Income Fund
+ASRU.MU|LU1150255971|fob|Bnp Paribas Islamic Fund - Hilal Income
 LU0807690085.SG|LU0807690085|fob|CAR.PTF.-GL BD ADLAH
 XUO1.MU|LU0077500055|fob|Candriam Bonds - Candriam Bonds Euro Corporate 2036
 DX1Y.MU|LU0012119789|fob|Candriam Bonds - Candriam Bonds Euro High Yield
@@ -7590,8 +7524,11 @@ Y9U7.F|FR0010149161|fob|Carmignac Court Terme
 C5QN.MU|LU1623763221|fob|Carmignac Portfolio - Em Debt Fund
 C5QL.MU|LU1623762926|fob|Carmignac Portfolio - Unconstrained Credit
 C5QP.MU|LU1299303229|fob|Carmignac Portfolio Emergents
+C5Q7.MU|LU0336084032|fob|Carmignac Portfolio Flexible Bond
+C5QM.MU|LU0992631050|fob|Carmignac Portfolio Flexible Bond
 C5Q0.MU|LU0807690168|fob|Carmignac Portfolio Global Bond
 C5Q5.MU|LU0336083497|fob|Carmignac Portfolio Global Bond
+C5QK.MU|LU0992630599|fob|Carmignac Portfolio Global Bond
 C5Q2.MU|LU1299306321|fob|Carmignac Portfolio Sécurité
 Y9U4.F|FR0010149120|fob|Carmignac Sécurité
 Y9UK.MU|FR0011269083|fob|Carmignac Sécurité
@@ -7616,6 +7553,8 @@ FGMK.F|LU0145656475|fob|DWS Invest ESG Euro Bonds (Short)
 FGMY.F|LU0145656715|fob|DWS Invest ESG Euro Bonds (Short)
 0P0001I1UR.F|LU2001241897|fob|DWS Invest ESG Euro Corporate Bonds LC
 0P0001H7YH.F|LU1965927921|fob|DWS Invest ESG Fltng Rt Nots LC
+0P00015K5V.F|LU1054320897|fob|DWS Invest ESG Multi Asset Income LC
+0P000137GV.F|LU1054320970|fob|DWS Invest ESG Multi Asset Income LD
 0P000137GL.F|LU0616844923|fob|DWS Invest Global Bonds LC
 FGMU.HM|LU0826452848|fob|DWS Invest II - Global Equity High Conviction Fund
 0P0000Y0YI.F|LU0826452921|fob|DWS Invest II Global Eq Hi Conv LD
@@ -7623,6 +7562,7 @@ FGMU.HM|LU0826452848|fob|DWS Invest II - Global Equity High Conviction Fund
 AH57.MU|LU2331315981|fob|DWS Invest Low Carbon Corporate Bonds
 LU1891311430.SG|LU1891311430|fob|DWS Invest SDG Global Equities
 0P00011WF6.F|LU0507269321|fob|DWS Invest Short Duration Credit LD
+DI4C.F|LU0080237943|fob|DWS Portfolio - DWS Euro Ultra Short Fixed Income Fund (3-6M)
 DW6P.MU|LU0309482544|fob|DWS Vermoegensmandat-Defensiv
 DW6N.MU|LU0309483435|fob|DWS Vermögensmandat-Balance
 DW6D.MU|LU0309483781|fob|DWS Vermögensmandat-Dynamik
@@ -7630,6 +7570,9 @@ DI4B.MU|LU0616856422|fob|Deutsche Invest I - Deutsche Invest I China Bonds
 DWST.F|LU0300357554|fob|Deutsche Invest I - Deutsche Invest I Euro Corporate Bonds
 FGMZ.F|LU0441433728|fob|Deutsche Invest I - Deutsche Invest I Euro Corporate Bonds
 FP74.F|LU0300357638|fob|Deutsche Invest I - Deutsche Invest I Euro Corporate Bonds
+FGMF.F|LU0145652052|fob|Deutsche Invest I - Deutsche Invest I Euro-Gov Bonds
+FGMG.F|LU0145652300|fob|Deutsche Invest I - Deutsche Invest I Euro-Gov Bonds
+FKNR.F|LU0145652649|fob|Deutsche Invest I - Deutsche Invest I Euro-Gov Bonds
 HVJQ.HM|LU0236145453|fob|Deutsche Invest I - Deutsche Invest I Short Duration Credit
 LXFJ.F|LU0279509144|fob|Ethna - Defensiv
 0P00019XA8.F|LU0417495982|fob|Fidelity Climate Trnstn Bd A Acc EUR H
@@ -7637,12 +7580,22 @@ LXFJ.F|LU0279509144|fob|Ethna - Defensiv
 XC4L.MU|LU0605512275|fob|Fidelity Funds - Asian Bond Fund
 IPG7.SG|LU0238205289|fob|Fidelity Funds - Emerging Market Debt Fund
 IPGE.MU|LU0337572712|fob|Fidelity Funds - Emerging Market Debt Fund
+FJ2M.SG|LU0052588471|fob|Fidelity Funds - Euro Balanced Fund
+FPGV.F|LU0346389934|fob|Fidelity Funds - Euro Balanced Fund
+FPIP.F|LU0283900842|fob|Fidelity Funds - Euro Balanced Fund
 FJ2V.F|LU0048579097|fob|Fidelity Funds - Euro Bond Fund
 FN8B.F|LU0238209513|fob|Fidelity Funds - Euro Bond Fund
 FN8C.F|LU0346390197|fob|Fidelity Funds - Euro Bond Fund
 XC4N.F|LU0251130638|fob|Fidelity Funds - Euro Bond Fund
+FJ2A.F|LU0064964074|fob|Fidelity Funds - Euro Cash Fund
+FPIV.F|LU0261953490|fob|Fidelity Funds - Euro Cash Fund
 FJ2N.MU|LU0370787193|fob|Fidelity Funds - Euro Corporate Bond Fund
 FJ2Y.MU|LU0346393613|fob|Fidelity Funds - Euro Short Term Bond Fund
+FJ2K.MU|LU0905233846|fob|Fidelity Funds - Global Multi Asset Income Fund
+FPIS.MU|LU0987487336|fob|Fidelity Funds - Global Multi Asset Income Fund
+XC43.MU|LU1116430247|fob|Fidelity Funds - Global Multi Asset Income Fund
+FJ23.F|LU0064963852|fob|Fidelity Funds - US Dollar Cash Fund
+XC4E.F|LU0261952922|fob|Fidelity Funds - US Dollar Cash Fund
 LU0132282301.SG|LU0132282301|fob|Fidelity Funds - US High Yield
 FJ24.DU|LU0132385880|fob|Fidelity Funds - US High Yield Fund
 IPGU.MU|LU0261953904|fob|Fidelity Funds - US High Yield Fund
@@ -7661,10 +7614,15 @@ IPGU.MU|LU0261953904|fob|Fidelity Funds - US High Yield Fund
 0P0000Z68Q.F|LU0954695234|fob|Fidelity Strategic Bond FRK A-Dist-EUR H
 LU0952573136.SG|LU0952573136|fob|Flossbach von Storch - Bond Def
 IUK4.MU|LU1481583711|fob|Flossbach von Storch - Bond Opportunities Fund
+WZF0.F|LU0366179009|fob|Flossbach von Storch - Global Convertible Bond
 WZFX.F|LU0097335235|fob|Flossbach von Storch - Global Convertible Bond
 S6TN.F|LU0952573482|fob|Flossbach von Storch - Multiple Opportunities II
 LU0366776432-USD.LU|LU0366776432|fob|Franklin High Yield I(acc)USD
+LU0195951883-USD.LU|LU0195951883|fob|Franklin Income I(acc)USD
+0P0001YO1D|LU3258450587|fob|Franklin OnChain US Govt Lqdty AB $ Ddis
 FT9C.F|LU0052767562|fob|Franklin Templeton Investment Funds - Franklin U.S. Dollar Short-Term Money Market Fund
+F7R7.MU|LU0608807516|fob|Franklin Templeton Investment Funds - Templeton Emerging Markets Dynamic Income Fund
+F7R9.MU|LU0608807946|fob|Franklin Templeton Investment Funds - Templeton Emerging Markets Dynamic Income Fund
 TEPP.F|LU0093669546|fob|Franklin Templeton Investment Funds SICAV - Franklin Euro Government Bond Fund
 TEPI.F|LU0131126574|fob|Franklin Templeton Investment Funds SICAV - Franklin Euro High Yield Fund
 TEPN.F|LU0109395268|fob|Franklin Templeton Investment Funds SICAV - Franklin Euro High Yield Fund
@@ -7695,9 +7653,11 @@ LU0302282511-USD.LU|LU0302282511|fob|GS Emerging Mkts Dbt Lcl Base Inc USD
 LU0302283675-USD.LU|LU0302283675|fob|GS Emerging Mkts Dbt Lcl I Acc USD
 LU0302283329-USD.LU|LU0302283329|fob|GS Emerging Mkts Dbt Lcl I Inc USD
 0P00000TMQ.F|IE0031295821|fob|GS Euro Liquid Res Adm Acc
+0P0001H38L.F|IE00BHTFVZ61|fob|GS Euro Liquid Res Administration Acc T
 0P00000TMX.F|IE0031295938|fob|GS Euro Liquid Res Inst Acc
 0P0000Y647.F|IE00B96CNN65|fob|GS Euro Liquid Res Inst Acc T
 0P00000TN4.F|IE0031296019|fob|GS Euro Liquid Res Pref Acc
+0P0001H38J.F|IE00BHTFVX48|fob|GS Euro Liquid Res Preferred Acc T
 LU0997588131.LU|LU0997588131|fob|GS Euro Short Dur Bd Pl Port I Inc €
 LU0997587752.LU|LU0997587752|fob|GS Euro Short Dur Bd Pl Port Inc €
 LU1056557389.LU|LU1056557389|fob|GS Europe High Yield Bd Base Acc EUR
@@ -7735,13 +7695,22 @@ LU1057460674-USD.LU|LU1057460674|fob|GS Global MA Cnsv Base Acc USD
 LU1057460591-USD.LU|LU1057460591|fob|GS Global MA Cnsv Base Inc USD
 LU1057461136-USD.LU|LU1057461136|fob|GS Global MA Cnsv I Acc USD
 LU1057461052-USD.LU|LU1057461052|fob|GS Global MA Cnsv I Inc USD
+LU1032466523-USD.LU|LU1032466523|fob|GS Global MA Inc Base Acc USD
+LU1032466366-USD.LU|LU1032466366|fob|GS Global MA Inc Base Inc USD
+LU1038298870-USD.LU|LU1038298870|fob|GS Global MA Inc Base USD GrsMDist
+LU1032466952-USD.LU|LU1032466952|fob|GS Global MA Inc I Acc USD
 0P00000T34.L|IE0031296126|fob|GS Sterling Liquid Reserve Adm Acc
+0P0001JIQB.L|IE00BL0BL173|fob|GS Sterling Liquid Reserve Adm Acc (T)
 0P00000T2U.L|IE0006948453|fob|GS Sterling Liquid Reserve Adm Inc
 0P00000T36.L|IE0031296233|fob|GS Sterling Liquid Reserve Inst Acc
+0P0001JIQ9.L|IE00BL0BL405|fob|GS Sterling Liquid Reserve Inst Acc (T)
 0P00000T0M.L|IE0006948016|fob|GS Sterling Liquid Reserve Inst Inc
 0P00000T37.L|IE0031296456|fob|GS Sterling Liquid Reserve Pref Acc
 0P00000T2W.L|IE0006948677|fob|GS Sterling Liquid Reserve Pref Inc
 0P0000J36B.L|IE00B3KDV951|fob|GS Stlg Government Liquid Res Inst Acc
+0P0001JIS8.L|IE00BKV42047|fob|GS Stlg Government Liquid Res InstAcc(T)
+0P0001JIS9.L|IE00BKV41Z26|fob|GS Stlg Government Liquid Res R Acc (T)
+0P0001JIS7.L|IE00BKV42153|fob|GS Stlg Government Liquid Res X Acc (T)
 LU1409378277-USD.LU|LU1409378277|fob|GS US Dollar Short Dur Bd I Acc USD
 LU1409378350-USD.LU|LU1409378350|fob|GS US Dollar Short Dur Bd I Inc USD
 LU0122978074-USD.LU|LU0122978074|fob|GS US Fixed Income A Inc USD
@@ -7755,6 +7724,8 @@ LU0129915251-USD.LU|LU0129915251|fob|GS US Fixed Income I Inc USD
 0P00000TNI|IE0009407531|fob|GS USD Liquid Reserve Pref Inc
 0P00000TNN|IE0033246111|fob|GS USD Liquid Reserve Vle Inc
 0P0000IPY8.T|IE00B1VR4Y86|fob|GS Yen Liquid Res Inst Acc
+0P0001H38M.T|IE00BHTFW194|fob|GS Yen Liquid Res Institutional Acc T
+0P0001H392.T|IE00BJ4SJP04|fob|GS Yen Liquid Res X Acc T
 0P00016U1A.TO|IE00BYYJH093|fob|HSBC Canadian Dollar Liquidity K Acc
 HEUR.DE|IE0004L7EQG2|fob|HSBC Euro Liquidity Fund UCITS ETF EUR Acc
 0P00016U1N.F|IE00BYYJGL31|fob|HSBC Euro Liquidity K
@@ -7788,6 +7759,7 @@ LU2080400737-JPY.LU|LU2080400737|fob|HSBC GIF GlobalIGSecCreditBdZBFIX8.5HJPY
 LU0780248521-USD.LU|LU0780248521|fob|HSBC GIF India Fixed Income XD
 0P00019HMQ|LU1508645931|fob|HSBC GIF India Fixed Income XM2
 LU0780248877-USD.LU|LU0780248877|fob|HSBC GIF India Fixed Income ZD
+0P0000URE8|LU0692309460|fob|HSBC GIF RMB Fixed Income AD
 LU0011820056-USD.LU|LU0011820056|fob|HSBC GIF US Dollar Bond PD
 J1I0.MU|LU0712166163|fob|HSBC Global Investment Funds - Asian Currencies Bond
 JHS8.F|LU0165129403|fob|HSBC Global Investment Funds - Euro Bond
@@ -7807,6 +7779,9 @@ XU8T.MU|LU0234592995|fob|HSBC Global Investment Funds - Global Emerging Markets 
 JHSL.MU|LU0524291613|fob|HSBC Global Investment Funds - Global High Income Bond Fund
 XU8Y.MU|LU0770104676|fob|HSBC Global Investment Funds - Global High Income Bond Fund
 3NI0.MU|LU0522826162|fob|HSBC Global Investment Funds - Global Inflation Linked Bond
+7OE0.MU|LU0708054134|fob|HSBC Global Investment Funds - RMB Fixed Income
+8M10.MU|LU0708054308|fob|HSBC Global Investment Funds - RMB Fixed Income
+R410.MU|LU0782296676|fob|HSBC Global Investment Funds - RMB Fixed Income
 XU89.SG|LU0213961765|fob|HSBC Global Investment Funds - Turkey Equity
 JHSK.F|LU0165076018|fob|HSBC Global Investment Funds - US Dollar Bond
 JSGT.F|LU0149734781|fob|HSBC Global Investment Funds - US Dollar Bond
@@ -7831,6 +7806,7 @@ JSGT.F|LU0149734781|fob|HSBC Global Investment Funds - US Dollar Bond
 0P00016UDH.L|IE00BYYJHC15|fob|HSBC Global Liq Sterling Liquidity H
 0P00016UDK.L|IE00BYYJHG52|fob|HSBC Global Liq Sterling Liquidity K
 0P00016UDL.L|IE00BYYJHH69|fob|HSBC Global Liq Sterling Liquidity L
+HGBP.L|IE000J4HXHK1|fob|HSBC Sterling Liquidity Fund UCITS ETF Acc
 0P000026NU|IE0009489620|fob|HSBC US Dollar Liquidity A
 0P000026NV|IE0030028322|fob|HSBC US Dollar Liquidity B
 0P000026NW|IE0030819274|fob|HSBC US Dollar Liquidity C
@@ -7843,13 +7819,16 @@ JSGT.F|LU0149734781|fob|HSBC Global Investment Funds - US Dollar Bond
 0P00016U20|IE00BYYJHT81|fob|HSBC US Dollar Liquidity J
 0P00016U21|IE00BYYJHV04|fob|HSBC US Dollar Liquidity K
 0P00016U22|IE00BYYJHW11|fob|HSBC US Dollar Liquidity L
+IUGF.F|LU0102737730|fob|Invesco Funds - Invesco Euro Ultra-Short Term Debt Fund
 IUGC.F|LU0102737144|fob|Invesco Funds - Invesco Sustainable Multi-Sector Credit Fund
 IUGD.F|LU0066341099|fob|Invesco Funds SICAV - Invesco Euro Bond Fund
 IU1I.MU|LU0794790476|fob|Invesco Funds, SICAV - Invesco Euro Corporate Bond Fund
 IUGZ.SG|LU0243957825|fob|Invesco Funds, SICAV - Invesco Euro Corporate Bond Fund
+IUGE.F|LU0028121183|fob|Invesco Funds, SICAV - Invesco USD Reserve Fund
 0P0000KXFO.F|LU0432616570|fob|Invesco Glbl IG Corp Bd A EURH Acc
 0P0000PT6W.F|LU0534239909|fob|Invesco Global Total Ret Bd A EUR Acc
 0P0000WEPP.F|LU0794790716|fob|Invesco Pan European Hi Inc A EUR AD
+0P0000ZSTK.F|LU0955580625|fob|JPM EU Government Bond A dist EUR
 LU0938962544-JPY.LU|LU0938962544|fob|JPM Emerg Mkts Inv Grd Bd I acc JPY Hdg
 0P0000TW34|LU0332401552|fob|JPM Emerg Mkts Lcl Ccy Dbt I acc USD
 LU0809804775-USD.LU|LU0809804775|fob|JPM Emerging Markets Debt C mth USD
@@ -7865,6 +7844,7 @@ LU0930041917-JPY.LU|LU0930041917|fob|JPM Global Strat Bd I perf acc JPY H
 LU1974794007-JPY.LU|LU1974794007|fob|JPM US Aggregate Bond X mth JPY
 LU1974791912-JPY.LU|LU1974791912|fob|JPM US Aggregate Bond X mth JPY Hdg
 Y1W0.MU|LU0408877412|fob|JPMorgan Fds-Euro Gov.Sh.Dur.BA
+FH56.MU|LU0363447680|fob|JPMorgan Funds - EU Government Bond Fund
 BBLN.MU|LU0512127548|fob|JPMorgan Funds - Emerging Markets Corporate Bond Fund
 JYJU.MU|LU0560335993|fob|JPMorgan Funds - Emerging Markets Corporate Bond Fund
 JP5I.MU|LU0210532528|fob|JPMorgan Funds - Emerging Markets Debt Fund
@@ -7947,6 +7927,7 @@ XE6E.MU|LU0173781559|fob|Nordea 1, SICAV - Norwegian Bond Fund
 74A0.MU|LU0458980595|fob|Nordea 1, SICAV - US Corporate Bond Fund
 L4S0.MU|LU0278531701|fob|Nordea 1, SICAV - US High Yield Bond Fund
 NDJ3.MU|LU0278531610|fob|Nordea 1, SICAV - US High Yield Bond Fund
+NDJ4.MU|LU0410959117|fob|Nordea 1, SICAV - US High Yield Bond Fund
 I330.MU|LU1927798717|fob|Nordea 1, SICAV- European High Yield Stars Bond Fund
 W9M0.MU|LU1927799798|fob|Nordea 1, SICAV- European High Yield Stars Bond Fund
 LU2470621140.LU|LU2470621140|fob|Nordea Sp inv - Global Prvt Crd BI EUR
@@ -7999,6 +7980,7 @@ PIMI.F|LU0133807593|fob|Pictet - EUR High Yield
 XK81.MU|LU0133807916|fob|Pictet - EUR High Yield
 1A20.MU|LU0167160653|fob|Pictet - EUR Short Mid-Term Bonds
 PIMA.F|LU0167158327|fob|Pictet - EUR Short Mid-Term Bonds
+I3G0.MU|LU0726357873|fob|Pictet - EUR Short Term High Yield
 D4N0.MU|LU0844698232|fob|Pictet - Emerging Corporate Bonds
 PIMQ.SG|LU0255798281|fob|Pictet - Emerging Local Currency Debt
 PJAB.MU|LU0255798109|fob|Pictet - Emerging Local Currency Debt
@@ -8026,6 +8008,7 @@ FHQN.HM|LU0230242504|fob|Robeco (LU) Funds III - Robeco QI Long/Short Dynamic Du
 FHQE.F|LU0085135894|fob|Robeco Capital Growth Funds - Robeco All Strategy Euro Bonds
 XRQB.MU|LU0545439217|fob|Robeco Capital Growth Funds - Robeco High Yield Bonds Fund
 ROBG.MU|LU1152268865|fob|Robeco Capital Growth Funds - Robeco QI Dynamic High Yield
+ROBC.MU|LU0503372608|fob|Robeco Capital Growth Funds - RobecoSAM Euro SDG Credits
 LU0213453771.LU|LU0213453771|fob|Robeco Euro Credit Bonds D €
 LU0213453268.LU|LU0213453268|fob|Robeco Euro Government Bonds D €
 LU1408526512-USD.LU|LU1408526512|fob|Robeco European High Yield Bonds DH $
@@ -8065,6 +8048,9 @@ ZPJS.F|LU0113257694|fob|Schroder International Selection Fund SICAV - EURO Corpo
 HV8G.F|LU0062904189|fob|Schroder International Selection Fund SICAV - EURO Government Bond
 ZPJV.F|LU0106235962|fob|Schroder International Selection Fund SICAV - EURO Government Bond
 ZPJZ.F|LU0053903893|fob|Schroder International Selection Fund SICAV - EURO Government Bond
+ZPJP.F|LU0136043394|fob|Schroder International Selection Fund SICAV - EURO Liquidity
+ZPJQ.F|LU0136043550|fob|Schroder International Selection Fund SICAV - EURO Liquidity
+ZPJR.F|LU0136043634|fob|Schroder International Selection Fund SICAV - EURO Liquidity
 ZJP7.F|LU0106234726|fob|Schroder International Selection Fund SICAV - EURO Short Term Bond
 ZPJD.F|LU0106234999|fob|Schroder International Selection Fund SICAV - EURO Short Term Bond
 ZPJL.F|LU0085618261|fob|Schroder International Selection Fund SICAV - EURO Short Term Bond
@@ -8075,11 +8061,14 @@ ZJP.F|LU0177592218|fob|Schroder International Selection Fund SICAV - Emerging Ma
 ZJP6.F|LU0106253437|fob|Schroder International Selection Fund SICAV - Emerging Markets Debt Absolute Return
 XR5J.MU|LU0106256372|fob|Schroder International Selection Fund SICAV - Global Bond
 XR58.MU|LU0352097439|fob|Schroder International Selection Fund SICAV - Global Convertible Bond
+SRVR.F|LU0106258741|fob|Schroder International Selection Fund SICAV - Global Corporate Bond
+YO60.MU|LU0106258667|fob|Schroder International Selection Fund SICAV - Global Corporate Bond
 0I7C.F|LU0671501129|fob|Schroder International Selection Fund SICAV - Global Dividend Maximiser
 0I7D.MU|LU0671501392|fob|Schroder International Selection Fund SICAV - Global Dividend Maximiser
 SRVT.F|LU0189893794|fob|Schroder International Selection Fund SICAV - Global High Yield
 XR51.MU|LU0189894842|fob|Schroder International Selection Fund SICAV - Global High Yield
 0I78.MU|LU0180781121|fob|Schroder International Selection Fund SICAV - Global Inflation Linked Bond
+HV8W.F|LU0757360531|fob|Schroder International Selection Fund SICAV - Global Multi-Asset Income
 ZJPR.MU|LU0083284397|fob|Schroder International Selection Fund SICAV - Schroder ISF US Dollar Bond
 ZJPS.MU|LU0106260564|fob|Schroder International Selection Fund SICAV - Schroder ISF US Dollar Bond
 XR55.F|LU0201323531|fob|Schroder International Selection Fund SICAV - Strategic Bond
@@ -8100,13 +8089,19 @@ LU1808485509-USD.LU|LU1808485509|fob|UBS JPM EM Gov BndUSDScrIF USD I-A acc
 0P0001DBTR|LU1808485178|fob|UBS JPM EM Gov BndUSDScrIF USD I-B acc
 0P0001H7AN|LU1963848715|fob|UBS JPM EM Gov BndUSDScrIF USD I-B dis
 0P0001IMWD|LU2054449983|fob|UBS JPM EM Gov BndUSDScrIF USD QX dis
+0P0001LMQL.F|LU2060604845|fob|UBS JPM EM Gov BndUSDScrIF hCHF QX acc
+0P0001PYWG.F|LU2160859653|fob|UBS JPM EM Gov BndUSDScrIF hEUR I-B dis
 0P0001IO3C.F|LU2076204671|fob|UBS JPM EM Gov BndUSDScrIF hEUR QX acc
+0P0001EVP1.SW|LU1884803575|fob|UBS JPM EM Local Gov Bnd IF CHF I-A acc
+0P0001DIPI.SW|LU1831055824|fob|UBS JPM EM Local Gov Bnd IF CHF I-B acc
 0P0001ECUT|LU1808484957|fob|UBS JPM EM Local Gov Bnd IF USD A acc
 0P0001FC0G|LU1808484791|fob|UBS JPM EM Local Gov Bnd IF USD I-A acc
 0P0001DDR6|LU1808484445|fob|UBS JPM EM Local Gov Bnd IF USD I-B acc
 0P0001FDOE|LU1928509592|fob|UBS JPM EM Local Gov Bnd IF USD I-B dis
+0P0001IMWB|LU2054449801|fob|UBS JPM EM Local Gov Bnd IF USD QX acc
 LU1373035580.LU|LU1373035580|fob|iShares Em Mkts Govt Bd Idx (LU) A2 EURH
 LU0836513696-USD.LU|LU0836513696|fob|iShares Em Mkts Govt Bd Idx (LU) A2 USD
+LU1811365029-USD.LU|LU1811365029|fob|iShares Em Mkts Govt Bd Idx (LU) D2
 LU1640626278-USD.LU|LU1640626278|fob|iShares Em Mkts Govt Bd Idx (LU) F2 USD
 0P00017VAV.F|LU1373035663|fob|iShares Em Mkts Govt Bd Idx (LU) I2 EURH
 0P000131VM|LU1064902957|fob|iShares Em Mkts Govt Bd Idx (LU) I2 USD
@@ -8117,6 +8112,7 @@ LU0916237901.LU|LU0916237901|fob|iShares Em Mkts Govt Bd Idx (LU) N7 EUR
 LU1499592894-SEK.LU|LU1499592894|fob|iShares Em Mkts Govt Bd Idx (LU) X2 SEKH
 LU0826455437-USD.LU|LU0826455437|fob|iShares Em Mkts Govt Bd Idx (LU) X2 USD
 LU0836513423.LU|LU0836513423|fob|iShares Euro Aggt Bd Idx (LU) A2 EUR
+0P0001DCMQ.F|LU1811365375|fob|iShares Euro Aggt Bd Idx (LU) D2 EUR
 LU0916238545.LU|LU0916238545|fob|iShares Euro Aggt Bd Idx (LU) N7 EUR
 LU0826455353.LU|LU0826455353|fob|iShares Euro Aggt Bd Idx (LU) X2 EUR
 0P0000XX6W.F|LU0839964631|fob|iShares Euro Govt Bd Idx (LU) D2 EUR
@@ -8125,10 +8121,14 @@ LU0852473791.LU|LU0852473791|fob|iShares Euro Govt Bd Idx (LU) N7 EUR
 LU0826454976.LU|LU0826454976|fob|iShares Euro Govt Bd Idx (LU) X2 EUR
 LU0836513852-USD.LU|LU0836513852|fob|iShares Global Govt Bd Idx (LU) A2 USD
 LU0875157884.LU|LU0875157884|fob|iShares Global Govt Bd Idx (LU) D2 EUR
+LU1811364139-USD.LU|LU1811364139|fob|iShares Global Govt Bd Idx (LU) D2 USD
 LU0836517176-USD.LU|LU0836517176|fob|iShares Global Govt Bd Idx (LU) F2 USD
+0P0000ZEF1.F|LU0965779233|fob|iShares Global Govt Bd Idx (LU) N2 EUR
 LU0839971503-USD.LU|LU0839971503|fob|iShares Global Govt Bd Idx (LU) N2 USD
 LU0852473874.LU|LU0852473874|fob|iShares Global Govt Bd Idx (LU) N7 EUR
 LU3124424428-USD.LU|LU3124424428|fob|iShares Global Govt Bd Idx (LU) S2 USD
 0P0001A3RC.F|LU0839970364|fob|iShares Global Govt Bd Idx (LU) X2 EUR
 LU0826459850-USD.LU|LU0826459850|fob|iShares Global Govt Bd Idx (LU) X2 USD
 0P0001CH0S|IE00BD8QG463|fob|iShares Green Bd Idx (IE) D Acc USD H
+0P0001R9FT.F|LU2595021879|fob|onemarkets PIMCO Glbl S/T Bd M EUR Acc
+0P0001R91I.F|LU2595024626|fob|onemarkets PIMCO Global Strat BdMEURAcc
