@@ -1,0 +1,729 @@
+{
+ "requetes": 78,
+ "lignes": [
+  {
+   "groupe": "Actions",
+   "id": "FR0000120073",
+   "recherche": 200,
+   "trouves": [
+    [
+     "AI.PA",
+     "PAR",
+     "L'Air Liquide S.A."
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "AI.PA",
+   "cours": 186.0,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "L'Air Liquide S.A."
+  },
+  {
+   "groupe": "Actions",
+   "id": "FR0000121014",
+   "recherche": 200,
+   "trouves": [
+    [
+     "MC.PA",
+     "PAR",
+     "LVMH Moët Hennessy - Louis Vuitton, Société Européenne"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "MC.PA",
+   "cours": 372.3,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne"
+  },
+  {
+   "groupe": "Actions",
+   "id": "FR0000120321",
+   "recherche": 200,
+   "trouves": [
+    [
+     "OR.PA",
+     "PAR",
+     "L'Oréal S.A."
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "OR.PA",
+   "cours": 451.45,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "L'Oréal S.A."
+  },
+  {
+   "groupe": "Actions",
+   "id": "FR0000120271",
+   "recherche": 200,
+   "trouves": [
+    [
+     "TTE.PA",
+     "PAR",
+     "TotalEnergies SE"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "TTE.PA",
+   "cours": 80.49,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "TotalEnergies SE"
+  },
+  {
+   "groupe": "Actions",
+   "id": "FR0000131104",
+   "recherche": 200,
+   "trouves": [
+    [
+     "BNP.PA",
+     "PAR",
+     "BNP Paribas SA"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "BNP.PA",
+   "cours": 96.92,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "BNP Paribas SA"
+  },
+  {
+   "groupe": "Actions",
+   "id": "FR0000120578",
+   "recherche": 200,
+   "trouves": [
+    [
+     "SAN.PA",
+     "PAR",
+     "Sanofi"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "SAN.PA",
+   "cours": 100.5,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Sanofi"
+  },
+  {
+   "groupe": "Actions",
+   "id": "FR0000121972",
+   "recherche": 200,
+   "trouves": [
+    [
+     "SU.PA",
+     "PAR",
+     "Schneider Electric S.E."
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "SU.PA",
+   "cours": 238.5,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Schneider Electric S.E."
+  },
+  {
+   "groupe": "Actions",
+   "id": "FR0000125486",
+   "recherche": 200,
+   "trouves": [
+    [
+     "DG.PA",
+     "PAR",
+     "Vinci SA"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "DG.PA",
+   "cours": 116.15,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Vinci SA"
+  },
+  {
+   "groupe": "Actions",
+   "id": "NL0000235190",
+   "recherche": 200,
+   "trouves": [
+    [
+     "AIR.PA",
+     "PAR",
+     "Airbus SE"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "AIR.PA",
+   "cours": 208.95,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Airbus SE"
+  },
+  {
+   "groupe": "Actions",
+   "id": "FR0000133308",
+   "recherche": 200,
+   "trouves": [
+    [
+     "ORA.PA",
+     "PAR",
+     "Orange S.A."
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "ORA.PA",
+   "cours": 17.235,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Orange S.A."
+  },
+  {
+   "groupe": "Actions",
+   "id": "US0378331005",
+   "recherche": 200,
+   "trouves": [
+    [
+     "AAPL",
+     "NMS",
+     "Apple Inc."
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "AAPL",
+   "cours": 343.13,
+   "devise": "USD",
+   "date": "2026-12-29",
+   "nom": "Apple Inc."
+  },
+  {
+   "groupe": "Actions",
+   "id": "US5949181045",
+   "recherche": 200,
+   "trouves": [
+    [
+     "MSFT",
+     "NMS",
+     "Microsoft Corporation"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "MSFT",
+   "cours": 459.85,
+   "devise": "USD",
+   "date": "2026-12-29",
+   "nom": "Microsoft Corporation"
+  },
+  {
+   "groupe": "ETF",
+   "id": "LU1681043599",
+   "recherche": 200,
+   "trouves": [
+    [
+     "CW8.PA",
+     "PAR",
+     "Amundi Index Solutions - Amundi MSCI World Swap UCITS ETF EUR Acc"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "CW8.PA",
+   "cours": 719.96,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Amundi Index Solutions - Amundi MSCI World Swap UCITS ETF EUR Acc"
+  },
+  {
+   "groupe": "ETF",
+   "id": "IE00B4L5Y983",
+   "recherche": 200,
+   "trouves": [
+    [
+     "IWDA.L",
+     "LSE",
+     "iShares Core MSCI World UCITS ETF USD (Acc)"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "IWDA.L",
+   "cours": 141.18,
+   "devise": "USD",
+   "date": "2026-12-29",
+   "nom": "iShares Core MSCI World UCITS ETF USD (Acc)"
+  },
+  {
+   "groupe": "ETF",
+   "id": "IE00BK5BQT80",
+   "recherche": 200,
+   "trouves": [
+    [
+     "VWRA.L",
+     "LSE",
+     "Vanguard FTSE All-World UCITS ETF USD Accumulation"
+    ],
+    [
+     "IE00BK5BQT80.SG",
+     "STU",
+     "Vanguard FTSE All-World UCITS E"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "VWRA.L",
+   "cours": 183.2,
+   "devise": "USD",
+   "date": "2026-12-29",
+   "nom": "Vanguard FTSE All-World UCITS ETF USD Accumulation"
+  },
+  {
+   "groupe": "ETF",
+   "id": "FR0011871128",
+   "recherche": 200,
+   "trouves": [
+    [
+     "PSP5.PA",
+     "PAR",
+     "Amundi PEA S&P 500 UCITS ETF Acc"
+    ],
+    [
+     "FR0011871128.SG",
+     "STU",
+     "Amundi PEA S&P 500 UCITS ETF Ac"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "PSP5.PA",
+   "cours": 61.17,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Amundi PEA S&P 500 UCITS ETF Acc"
+  },
+  {
+   "groupe": "ETF",
+   "id": "FR0013412020",
+   "recherche": 200,
+   "trouves": [
+    [
+     "PAEEM.PA",
+     "PAR",
+     "Amundi PEA Émergent (MSCI Emerging) ESG Transition UCITS ETF Acc"
+    ],
+    [
+     "FR0013412020.SG",
+     "STU",
+     "Amundi PEA Emergent (MSCI Emerg"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "PAEEM.PA",
+   "cours": 33.69,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Amundi PEA Émergent (MSCI Emerging) ESG Transition UCITS ETF Acc"
+  },
+  {
+   "groupe": "ETF",
+   "id": "IE00B5BMR087",
+   "recherche": 200,
+   "trouves": [
+    [
+     "CSSPX.MI",
+     "MIL",
+     "iShares Core S&P 500 UCITS ETF USD (Acc)"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "CSSPX.MI",
+   "cours": 751.4,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "iShares Core S&P 500 UCITS ETF USD (Acc)"
+  },
+  {
+   "groupe": "ETF",
+   "id": "LU1829221024",
+   "recherche": 200,
+   "trouves": [
+    [
+     "NASD.L",
+     "LSE",
+     "Amundi Core Nasdaq-100 Swap UCITS ETF Acc"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "NASD.L",
+   "cours": 113.56,
+   "devise": "USD",
+   "date": "2026-12-29",
+   "nom": "Amundi Core Nasdaq-100 Swap UCITS ETF Acc"
+  },
+  {
+   "groupe": "ETF",
+   "id": "FR0013412285",
+   "recherche": 200,
+   "trouves": [
+    [
+     "PE500.PA",
+     "PAR",
+     "Amundi PEA S&P 500 Screened UCITS ETF - Acc"
+    ],
+    [
+     "FR0013412285.SG",
+     "STU",
+     "Amundi PEA S&P 500 Screened UCI"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "PE500.PA",
+   "cours": 54.85,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Amundi PEA S&P 500 Screened UCITS ETF - Acc"
+  },
+  {
+   "groupe": "ETF",
+   "id": "IE00BKM4GZ66",
+   "recherche": 200,
+   "trouves": [
+    [
+     "EIMI.L",
+     "LSE",
+     "iShares Core MSCI EM IMI UCITS ETF USD (Acc)"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "EIMI.L",
+   "cours": 47.53,
+   "devise": "USD",
+   "date": "2026-12-29",
+   "nom": "iShares Core MSCI EM IMI UCITS ETF USD (Acc)"
+  },
+  {
+   "groupe": "ETF",
+   "id": "FR0011550185",
+   "recherche": 200,
+   "trouves": [
+    [
+     "ESE.PA",
+     "PAR",
+     "BNP Paribas Easy S&P 500 UCITS ETF EUR C"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "ESE.PA",
+   "cours": 35.2941,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "BNP Paribas Easy S&P 500 UCITS ETF EUR C"
+  },
+  {
+   "groupe": "Fonds actions",
+   "id": "FR0010148981",
+   "recherche": 200,
+   "trouves": []
+  },
+  {
+   "groupe": "Fonds actions",
+   "id": "FR0000292278",
+   "recherche": 200,
+   "trouves": []
+  },
+  {
+   "groupe": "Fonds actions",
+   "id": "LU1100076550",
+   "recherche": 200,
+   "trouves": [
+    [
+     "1SCD.MU",
+     "MUN",
+     "Clartan Valeurs"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "1SCD.MU",
+   "cours": 231.828,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Clartan Valeurs"
+  },
+  {
+   "groupe": "Fonds actions",
+   "id": "LU0099574567",
+   "recherche": 200,
+   "trouves": [
+    [
+     "FJ2P.F",
+     "FRA",
+     "Fidelity Funds - Global Technology Fund"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "FJ2P.F",
+   "cours": 97.62,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Fidelity Funds - Global Technology Fund"
+  },
+  {
+   "groupe": "Fonds actions",
+   "id": "FR0010321810",
+   "recherche": 200,
+   "trouves": []
+  },
+  {
+   "groupe": "Fonds actions",
+   "id": "FR0000284689",
+   "recherche": 200,
+   "trouves": [
+    [
+     "CL54.F",
+     "FRA",
+     "Comgest Monde"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "CL54.F",
+   "cours": 34.739,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Comgest Monde"
+  },
+  {
+   "groupe": "Fonds obligataires",
+   "id": "FR0010149120",
+   "recherche": 200,
+   "trouves": [
+    [
+     "Y9U4.F",
+     "FRA",
+     "Carmignac Sécurité"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "Y9U4.F",
+   "cours": 1923.391,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Carmignac Sécurité"
+  },
+  {
+   "groupe": "Fonds obligataires",
+   "id": "LU0336084032",
+   "recherche": 200,
+   "trouves": [
+    [
+     "C5Q7.MU",
+     "MUN",
+     "Carmignac Portfolio Flexible Bond"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "C5Q7.MU",
+   "cours": 1418.123,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Carmignac Portfolio Flexible Bond"
+  },
+  {
+   "groupe": "Fonds obligataires",
+   "id": "IE00B80G9288",
+   "recherche": 200,
+   "trouves": [
+    [
+     "0P0000X9NZ.F",
+     "FRA",
+     "PIMCO GIS Income Instl EURH Acc"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "0P0000X9NZ.F",
+   "cours": 15.87,
+   "devise": "EUR",
+   "date": "2026-12-24",
+   "nom": "PIMCO GIS Income Instl EURH Acc"
+  },
+  {
+   "groupe": "Fonds obligataires",
+   "id": "FR0010032573",
+   "recherche": 200,
+   "trouves": [
+    [
+     "0P00000PT1.F",
+     "FRA",
+     "Amundi Oblig Internat Flex EUR-I-C"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "0P00000PT1.F",
+   "cours": 715.84,
+   "devise": "EUR",
+   "date": "2026-12-23",
+   "nom": "Amundi Oblig Internat Flex EUR-I-C"
+  },
+  {
+   "groupe": "Fonds obligataires",
+   "id": "LU0151325312",
+   "recherche": 200,
+   "trouves": []
+  },
+  {
+   "groupe": "Fonds diversifiés",
+   "id": "FR0010135103",
+   "recherche": 200,
+   "trouves": [
+    [
+     "Y9U6.F",
+     "FRA",
+     "Carmignac Patrimoine"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "Y9U6.F",
+   "cours": 847.176,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Carmignac Patrimoine"
+  },
+  {
+   "groupe": "Fonds diversifiés",
+   "id": "FR0010097683",
+   "recherche": 200,
+   "trouves": [
+    [
+     "0P00000CGO.F",
+     "FRA",
+     "CPR Croissance Réactive P"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "0P00000CGO.F",
+   "cours": 582.1,
+   "devise": "EUR",
+   "date": "2026-12-23",
+   "nom": "CPR Croissance Réactive P"
+  },
+  {
+   "groupe": "Fonds diversifiés",
+   "id": "LU0243957239",
+   "recherche": 200,
+   "trouves": [
+    [
+     "IUGU.F",
+     "FRA",
+     "Invesco Funds, SICAV - Invesco Pan European High Income Fund"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "IUGU.F",
+   "cours": 27.755,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Invesco Funds, SICAV - Invesco Pan European High Income Fund"
+  },
+  {
+   "groupe": "Fonds diversifiés",
+   "id": "FR0011253624",
+   "recherche": 200,
+   "trouves": [
+    [
+     "0P00017T6E.F",
+     "FRA",
+     "R-co Valor C EUR"
+    ],
+    [
+     "FR0011253624.SG",
+     "STU",
+     "R-Co Valor C EUR"
+    ],
+    [
+     "ROY0.MU",
+     "MUN",
+     "R-CO VALOR"
+    ]
+   ],
+   "cours_http": 200,
+   "symbole": "0P00017T6E.F",
+   "cours": 3841.71,
+   "devise": "EUR",
+   "date": "2026-12-23",
+   "nom": "R-co Valor C EUR"
+  },
+  {
+   "groupe": "Fonds diversifiés",
+   "id": "FR0010434019",
+   "recherche": 200,
+   "trouves": []
+  },
+  {
+   "groupe": "Crypto",
+   "id": "BTC-EUR",
+   "cours_http": 200,
+   "symbole": "BTC-EUR",
+   "cours": 45114.18,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Bitcoin EUR"
+  },
+  {
+   "groupe": "Crypto",
+   "id": "ETH-EUR",
+   "cours_http": 200,
+   "symbole": "ETH-EUR",
+   "cours": 1441.3,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Ethereum EUR"
+  },
+  {
+   "groupe": "Crypto",
+   "id": "SOL-EUR",
+   "cours_http": 200,
+   "symbole": "SOL-EUR",
+   "cours": 55.5,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "Solana EUR"
+  },
+  {
+   "groupe": "Crypto",
+   "id": "XRP-EUR",
+   "cours_http": 200,
+   "symbole": "XRP-EUR",
+   "cours": 0.7011,
+   "devise": "EUR",
+   "date": "2026-12-29",
+   "nom": "XRP EUR"
+  },
+  {
+   "groupe": "Or et change",
+   "id": "GC=F",
+   "cours_http": 200,
+   "symbole": "GC=F",
+   "cours": 3563.2,
+   "devise": "USD",
+   "date": "2026-12-29",
+   "nom": "Gold Feb 27"
+  },
+  {
+   "groupe": "Or et change",
+   "id": "EURUSD=X",
+   "cours_http": 200,
+   "symbole": "EURUSD=X",
+   "cours": 1.0633,
+   "devise": "USD",
+   "date": "2026-12-29",
+   "nom": "EUR/USD"
+  },
+  {
+   "groupe": "Or et change",
+   "id": "SI=F",
+   "cours_http": 200,
+   "symbole": "SI=F",
+   "cours": 41.425,
+   "devise": "USD",
+   "date": "2026-12-29",
+   "nom": "Silver Mar 27"
+  }
+ ]
+}
