@@ -48,5 +48,32 @@
   "200": 3124
  },
  "refus": 0,
- "secondes": 78
+ "secondes": 78,
+ "complement": {
+  "FTSE_100_Index": 100,
+  "FTSE_250_Index": 250,
+  "Swiss_Market_Index": 20,
+  "SMI_MID": 26,
+  "Nasdaq-100": 0,
+  "List_of_S%26P_400_companies": 400,
+  "List_of_S%26P_600_companies": 603,
+  "S%26P/TSX_60": 59,
+  "ajoutes": 1507,
+  "refuses": [
+   "BT.L",
+   "DV",
+   "HLX",
+   "HZO",
+   "ITGR",
+   "CCL.TO",
+   "GIB.TO",
+   "RCI.TO",
+   "TECK.TO",
+   "IAM.CS",
+   "ATW.CS"
+  ],
+  "codes": {
+   "200": 84
+  }
+ }
 }

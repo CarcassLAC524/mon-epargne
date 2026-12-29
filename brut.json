@@ -83254,5 +83254,12061 @@
 "f": "Fluicell AB BTU",
 "c": "ESXXXX",
 "d": "SEK"
+},
+"BBY.L": {
+"i": "",
+"g": "act",
+"n": "Balfour Beatty",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ADM.L": {
+"i": "",
+"g": "act",
+"n": "Admiral Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BAB.L": {
+"i": "",
+"g": "act",
+"n": "Babcock International",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"III.L": {
+"i": "",
+"g": "act",
+"n": "3i",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"AAF.L": {
+"i": "",
+"g": "act",
+"n": "Airtel Africa",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"AAL.L": {
+"i": "",
+"g": "act",
+"n": "Anglo American plc",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ABF.L": {
+"i": "",
+"g": "act",
+"n": "Associated British Foods",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ABDN.L": {
+"i": "",
+"g": "act",
+"n": "Aberdeen Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ANTO.L": {
+"i": "",
+"g": "act",
+"n": "Antofagasta plc",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ALW.L": {
+"i": "",
+"g": "act",
+"n": "Alliance Witan",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"AV.L": {
+"i": "",
+"g": "act",
+"n": "Aviva",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BLND.L": {
+"i": "",
+"g": "act",
+"n": "British Land",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"AUTO.L": {
+"i": "",
+"g": "act",
+"n": "Autotrader Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BA.L": {
+"i": "",
+"g": "act",
+"n": "BAE Systems",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"AMC.L": {
+"i": "",
+"g": "act",
+"n": "Airtel Mobile Commerce",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BP.L": {
+"i": "",
+"g": "act",
+"n": "BP",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BARC.L": {
+"i": "",
+"g": "act",
+"n": "Barclays",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BTRW.L": {
+"i": "",
+"g": "act",
+"n": "Barratt Redrow",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BATS.L": {
+"i": "",
+"g": "act",
+"n": "British American Tobacco",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CNA.L": {
+"i": "",
+"g": "act",
+"n": "Centrica",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CCC.L": {
+"i": "",
+"g": "act",
+"n": "Computacenter",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BRBY.L": {
+"i": "",
+"g": "act",
+"n": "Burberry Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BNZL.L": {
+"i": "",
+"g": "act",
+"n": "Bunzl",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CPG.L": {
+"i": "",
+"g": "act",
+"n": "Compass Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CCEP.L": {
+"i": "",
+"g": "act",
+"n": "Coca-Cola Europacific Partners",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"EZJ.L": {
+"i": "",
+"g": "act",
+"n": "EasyJet",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"EDV.L": {
+"i": "",
+"g": "act",
+"n": "Endeavour Mining",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"FRES.L": {
+"i": "",
+"g": "act",
+"n": "Fresnillo plc",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CTEC.L": {
+"i": "",
+"g": "act",
+"n": "Convatec",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CRDA.L": {
+"i": "",
+"g": "act",
+"n": "Croda International",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"DGE.L": {
+"i": "",
+"g": "act",
+"n": "Diageo",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"GSK.L": {
+"i": "",
+"g": "act",
+"n": "GSK plc",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"DPLM.L": {
+"i": "",
+"g": "act",
+"n": "Diploma",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"DCC.L": {
+"i": "",
+"g": "act",
+"n": "DCC Energy",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"FCIT.L": {
+"i": "",
+"g": "act",
+"n": "F & C Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HLN.L": {
+"i": "",
+"g": "act",
+"n": "Haleon",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"GLEN.L": {
+"i": "",
+"g": "act",
+"n": "Glencore",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"GAW.L": {
+"i": "",
+"g": "act",
+"n": "Games Workshop",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"EXPN.L": {
+"i": "",
+"g": "act",
+"n": "Experian",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HWDN.L": {
+"i": "",
+"g": "act",
+"n": "Howdens Joinery",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HSBA.L": {
+"i": "",
+"g": "act",
+"n": "HSBC",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"IMB.L": {
+"i": "",
+"g": "act",
+"n": "Imperial Brands",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BGEO.L": {
+"i": "",
+"g": "act",
+"n": "Lion Finance Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HLMA.L": {
+"i": "",
+"g": "act",
+"n": "Halma plc",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ITRK.L": {
+"i": "",
+"g": "act",
+"n": "Intertek",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"IHG.L": {
+"i": "",
+"g": "act",
+"n": "IHG Hotels & Resorts",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ITH.L": {
+"i": "",
+"g": "act",
+"n": "Ithaca Energy",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ICG.L": {
+"i": "",
+"g": "act",
+"n": "ICG",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"LAND.L": {
+"i": "",
+"g": "act",
+"n": "Land Securities",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"IMI.L": {
+"i": "",
+"g": "act",
+"n": "IMI",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"INVP.L": {
+"i": "",
+"g": "act",
+"n": "Investec",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"KGF.L": {
+"i": "",
+"g": "act",
+"n": "Kingfisher plc",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"LGEN.L": {
+"i": "",
+"g": "act",
+"n": "Legal & General",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"LMP.L": {
+"i": "",
+"g": "act",
+"n": "LondonMetric Property",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"INF.L": {
+"i": "",
+"g": "act",
+"n": "Informa",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"JD.L": {
+"i": "",
+"g": "act",
+"n": "JD Sports",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"LLOY.L": {
+"i": "",
+"g": "act",
+"n": "Lloyds Banking Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HSX.L": {
+"i": "",
+"g": "act",
+"n": "Hiscox",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"LSEG.L": {
+"i": "",
+"g": "act",
+"n": "London Stock Exchange Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MRO.L": {
+"i": "",
+"g": "act",
+"n": "Melrose Industries",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PCT.L": {
+"i": "",
+"g": "act",
+"n": "Polar Capital Technology Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MNG.L": {
+"i": "",
+"g": "act",
+"n": "M&G",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"NXT.L": {
+"i": "",
+"g": "act",
+"n": "Next plc",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"RTO.L": {
+"i": "",
+"g": "act",
+"n": "Rentokil Initial",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"NWG.L": {
+"i": "",
+"g": "act",
+"n": "NatWest Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MKS.L": {
+"i": "",
+"g": "act",
+"n": "Marks & Spencer",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"NG.L": {
+"i": "",
+"g": "act",
+"n": "National Grid plc",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"RKT.L": {
+"i": "",
+"g": "act",
+"n": "Reckitt",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MTLN.L": {
+"i": "",
+"g": "act",
+"n": "Metlen Energy & Metals",
+"f": "",
+"c": "",
+"d": "EUR"
+},
+"PSH.L": {
+"i": "",
+"g": "act",
+"n": "Pershing Square Holdings",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SBRY.L": {
+"i": "",
+"g": "act",
+"n": "Sainsbury's",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SMIN.L": {
+"i": "",
+"g": "act",
+"n": "Smiths Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PSON.L": {
+"i": "",
+"g": "act",
+"n": "Pearson plc",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SGE.L": {
+"i": "",
+"g": "act",
+"n": "Sage Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PRU.L": {
+"i": "",
+"g": "act",
+"n": "Prudential plc",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"RIO.L": {
+"i": "",
+"g": "act",
+"n": "Rio Tinto",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SMT.L": {
+"i": "",
+"g": "act",
+"n": "Scottish Mortgage Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SVT.L": {
+"i": "",
+"g": "act",
+"n": "Severn Trent",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"RR.L": {
+"i": "",
+"g": "act",
+"n": "Rolls-Royce Holdings",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"STAN.L": {
+"i": "",
+"g": "act",
+"n": "Standard Chartered",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SPX.L": {
+"i": "",
+"g": "act",
+"n": "Spirax Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BBOX.L": {
+"i": "",
+"g": "act",
+"n": "Tritax Big Box REIT",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"WPP.L": {
+"i": "",
+"g": "act",
+"n": "WPP",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SN.L": {
+"i": "",
+"g": "act",
+"n": "Smith & Nephew",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SDLF.L": {
+"i": "",
+"g": "act",
+"n": "Standard Life",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"STJ.L": {
+"i": "",
+"g": "act",
+"n": "St. James's Place",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ASL.L": {
+"i": "",
+"g": "act",
+"n": "Aberforth Smaller Companies Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"UU.L": {
+"i": "",
+"g": "act",
+"n": "United Utilities",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"3IN.L": {
+"i": "",
+"g": "act",
+"n": "3i Infrastructure",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SSE.L": {
+"i": "",
+"g": "act",
+"n": "SSE plc",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"TSCO.L": {
+"i": "",
+"g": "act",
+"n": "Tesco",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"WEIR.L": {
+"i": "",
+"g": "act",
+"n": "Weir",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"AEP.L": {
+"i": "",
+"g": "act",
+"n": "AEP Plantations",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"VOD.L": {
+"i": "",
+"g": "act",
+"n": "Vodafone Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"WTB.L": {
+"i": "",
+"g": "act",
+"n": "Whitbread",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"FOUR.L": {
+"i": "",
+"g": "act",
+"n": "4imprint",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ATT.L": {
+"i": "",
+"g": "act",
+"n": "Allianz Technology Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ALFA.L": {
+"i": "",
+"g": "act",
+"n": "Alfa Financial Software",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"AAS.L": {
+"i": "",
+"g": "act",
+"n": "Aberdeen Asia Focus",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"AIE.L": {
+"i": "",
+"g": "act",
+"n": "Ashoka India Equity Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ATG.L": {
+"i": "",
+"g": "act",
+"n": "Auction Technology Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ASC.L": {
+"i": "",
+"g": "act",
+"n": "ASOS",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"AVON.L": {
+"i": "",
+"g": "act",
+"n": "Avon Technologies",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"AGT.L": {
+"i": "",
+"g": "act",
+"n": "AVI Global Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ASHM.L": {
+"i": "",
+"g": "act",
+"n": "Ashmore Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"USA.L": {
+"i": "",
+"g": "act",
+"n": "Baillie Gifford US Growth Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BKG.L": {
+"i": "",
+"g": "act",
+"n": "Berkeley Group Holdings",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ATYM.L": {
+"i": "",
+"g": "act",
+"n": "Atalaya Mining",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"AO.L": {
+"i": "",
+"g": "act",
+"n": "AO World",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"APN.L": {
+"i": "",
+"g": "act",
+"n": "Applied Nutrition",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BME.L": {
+"i": "",
+"g": "act",
+"n": "B&M",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BGFD.L": {
+"i": "",
+"g": "act",
+"n": "Baillie Gifford Japan Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"AJB.L": {
+"i": "",
+"g": "act",
+"n": "AJ Bell",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BAG.L": {
+"i": "",
+"g": "act",
+"n": "A.G. Barr",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BCG.L": {
+"i": "",
+"g": "act",
+"n": "Baltic Classifieds",
+"f": "",
+"c": "",
+"d": "EUR"
+},
+"AMRQ.L": {
+"i": "",
+"g": "act",
+"n": "Amaroq",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BHMG.L": {
+"i": "",
+"g": "act",
+"n": "BH Macro",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BWY.L": {
+"i": "",
+"g": "act",
+"n": "Bellway",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BNKR.L": {
+"i": "",
+"g": "act",
+"n": "Bankers Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CHG.L": {
+"i": "",
+"g": "act",
+"n": "Chemring Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BUT.L": {
+"i": "",
+"g": "act",
+"n": "Brunner Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CTY.L": {
+"i": "",
+"g": "act",
+"n": "City of London Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CKN.L": {
+"i": "",
+"g": "act",
+"n": "Clarkson",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BRSC.L": {
+"i": "",
+"g": "act",
+"n": "BlackRock Smaller Companies Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BYG.L": {
+"i": "",
+"g": "act",
+"n": "Big Yellow Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BPT.L": {
+"i": "",
+"g": "act",
+"n": "Bridgepoint Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CBG.L": {
+"i": "",
+"g": "act",
+"n": "Close Brothers Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CLDN.L": {
+"i": "",
+"g": "act",
+"n": "Caledonia Investments",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BRGE.L": {
+"i": "",
+"g": "act",
+"n": "BlackRock Greater Europe Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CGT.L": {
+"i": "",
+"g": "act",
+"n": "Capital Gearing Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BREE.L": {
+"i": "",
+"g": "act",
+"n": "Breedon Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BPCR.L": {
+"i": "",
+"g": "act",
+"n": "Biopharma Credit",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BOY.L": {
+"i": "",
+"g": "act",
+"n": "Bodycote",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BMY.L": {
+"i": "",
+"g": "act",
+"n": "Bloomsbury Publishing",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CSN.L": {
+"i": "",
+"g": "act",
+"n": "Chesnara",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BYIT.L": {
+"i": "",
+"g": "act",
+"n": "Bytes Technology Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BRWM.L": {
+"i": "",
+"g": "act",
+"n": "BlackRock World Mining Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CWR.L": {
+"i": "",
+"g": "act",
+"n": "Ceres Power",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CMCX.L": {
+"i": "",
+"g": "act",
+"n": "CMC Markets",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"DSCV.L": {
+"i": "",
+"g": "act",
+"n": "discoverIE",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CORD.L": {
+"i": "",
+"g": "act",
+"n": "Cordiant Digital Infrastructure",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CWK.L": {
+"i": "",
+"g": "act",
+"n": "Cranswick",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CVSG.L": {
+"i": "",
+"g": "act",
+"n": "CVS Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"DRX.L": {
+"i": "",
+"g": "act",
+"n": "Drax Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"COST.L": {
+"i": "",
+"g": "act",
+"n": "Costain Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"CURY.L": {
+"i": "",
+"g": "act",
+"n": "Currys",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"DOM.L": {
+"i": "",
+"g": "act",
+"n": "Domino's Pizza",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"DNLM.L": {
+"i": "",
+"g": "act",
+"n": "Dunelm Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"DOCS.L": {
+"i": "",
+"g": "act",
+"n": "Dr. Martens",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ENQ.L": {
+"i": "",
+"g": "act",
+"n": "EnQuest",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ESCT.L": {
+"i": "",
+"g": "act",
+"n": "European Smaller Companies Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"DLN.L": {
+"i": "",
+"g": "act",
+"n": "Derwent London",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ENOG.L": {
+"i": "",
+"g": "act",
+"n": "Energean",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ENT.L": {
+"i": "",
+"g": "act",
+"n": "Entain",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"EDIN.L": {
+"i": "",
+"g": "act",
+"n": "Edinburgh Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"EWG.L": {
+"i": "",
+"g": "act",
+"n": "Eurowag",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"COA.L": {
+"i": "",
+"g": "act",
+"n": "Coats Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ELM.L": {
+"i": "",
+"g": "act",
+"n": "Elementis",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"EWI.L": {
+"i": "",
+"g": "act",
+"n": "Edinburgh Worldwide Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"FEV.L": {
+"i": "",
+"g": "act",
+"n": "Fidelity European Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"FGEN.L": {
+"i": "",
+"g": "act",
+"n": "Foresight Environmental Infrastructure",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"FEML.L": {
+"i": "",
+"g": "act",
+"n": "Fidelity Emerging Markets",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"FSV.L": {
+"i": "",
+"g": "act",
+"n": "Fidelity Special Values",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"DATA.L": {
+"i": "",
+"g": "act",
+"n": "GlobalData",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"FGT.L": {
+"i": "",
+"g": "act",
+"n": "Finsbury Growth & Income Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"FRAS.L": {
+"i": "",
+"g": "act",
+"n": "Frasers Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"FGP.L": {
+"i": "",
+"g": "act",
+"n": "FirstGroup",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"GNS.L": {
+"i": "",
+"g": "act",
+"n": "Genus",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"FCH.L": {
+"i": "",
+"g": "act",
+"n": "Funding Circle",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"FCSS.L": {
+"i": "",
+"g": "act",
+"n": "Fidelity China Special Situations",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"GEN.L": {
+"i": "",
+"g": "act",
+"n": "Genuit Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"FSG.L": {
+"i": "",
+"g": "act",
+"n": "Foresight Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"GCP.L": {
+"i": "",
+"g": "act",
+"n": "GCP Infrastructure Investments",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"GAMA.L": {
+"i": "",
+"g": "act",
+"n": "Gamma Communications",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"GFRD.L": {
+"i": "",
+"g": "act",
+"n": "Galliford Try",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"GDWN.L": {
+"i": "",
+"g": "act",
+"n": "Goodwin",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"GSCT.L": {
+"i": "",
+"g": "act",
+"n": "Global Smaller Companies Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"GFTU.L": {
+"i": "",
+"g": "act",
+"n": "Grafton Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"GRI.L": {
+"i": "",
+"g": "act",
+"n": "Grainger",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HANA.L": {
+"i": "",
+"g": "act",
+"n": "Hansa Investment Company",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HBR.L": {
+"i": "",
+"g": "act",
+"n": "Harbour Energy",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"GPE.L": {
+"i": "",
+"g": "act",
+"n": "Great Portland Estates",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HSL.L": {
+"i": "",
+"g": "act",
+"n": "Henderson Smaller Companies Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"GRG.L": {
+"i": "",
+"g": "act",
+"n": "Greggs",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HICL.L": {
+"i": "",
+"g": "act",
+"n": "HICL Infrastructure Company",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HAS.L": {
+"i": "",
+"g": "act",
+"n": "Hays",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"GNC.L": {
+"i": "",
+"g": "act",
+"n": "Greencore",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HOC.L": {
+"i": "",
+"g": "act",
+"n": "Hochschild Mining",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"BOWL.L": {
+"i": "",
+"g": "act",
+"n": "Hollywood Bowl Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"UKW.L": {
+"i": "",
+"g": "act",
+"n": "Greencoat UK Wind",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HVPE.L": {
+"i": "",
+"g": "act",
+"n": "HarbourVest Global Private Equity",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HGT.L": {
+"i": "",
+"g": "act",
+"n": "Hg Capital Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HFD.L": {
+"i": "",
+"g": "act",
+"n": "Halfords",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HILS.L": {
+"i": "",
+"g": "act",
+"n": "Hill & Smith",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HFG.L": {
+"i": "",
+"g": "act",
+"n": "Hilton Food Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HFEL.L": {
+"i": "",
+"g": "act",
+"n": "Henderson Far East Income",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HTWS.L": {
+"i": "",
+"g": "act",
+"n": "Helios Towers",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HRI.L": {
+"i": "",
+"g": "act",
+"n": "Herald Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HIK.L": {
+"i": "",
+"g": "act",
+"n": "Hikma Pharmaceuticals",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"INCH.L": {
+"i": "",
+"g": "act",
+"n": "Inchcape",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"IGG.L": {
+"i": "",
+"g": "act",
+"n": "IG Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"JEMI.L": {
+"i": "",
+"g": "act",
+"n": "JPMorgan Emerging Markets Dividend Income",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"JAM.L": {
+"i": "",
+"g": "act",
+"n": "JPMorgan American Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"IWG.L": {
+"i": "",
+"g": "act",
+"n": "International Workplace Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"IGET.L": {
+"i": "",
+"g": "act",
+"n": "Invesco Global Equity Income Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"INPP.L": {
+"i": "",
+"g": "act",
+"n": "International Public Partnerships",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"HTG.L": {
+"i": "",
+"g": "act",
+"n": "Hunting",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"IHP.L": {
+"i": "",
+"g": "act",
+"n": "IntegraFin Holdings",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"IPO.L": {
+"i": "",
+"g": "act",
+"n": "IP Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"JCH.L": {
+"i": "",
+"g": "act",
+"n": "JPMorgan Claverhouse Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"JEDT.L": {
+"i": "",
+"g": "act",
+"n": "JPMorgan European Discovery",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"JEGI.L": {
+"i": "",
+"g": "act",
+"n": "JPMorgan European Growth & Income",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"JGGI.L": {
+"i": "",
+"g": "act",
+"n": "JPMorgan Global Growth & Income",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"JMAT.L": {
+"i": "",
+"g": "act",
+"n": "Johnson Matthey",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"JMGI.L": {
+"i": "",
+"g": "act",
+"n": "JPMorgan Emerging Markets Growth & Income",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ICGT.L": {
+"i": "",
+"g": "act",
+"n": "ICG Enterprise Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ITV.L": {
+"i": "",
+"g": "act",
+"n": "ITV",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"IAD.L": {
+"i": "",
+"g": "act",
+"n": "Invesco Asia Dragon Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"JSG.L": {
+"i": "",
+"g": "act",
+"n": "Johnson Service Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"KLR.L": {
+"i": "",
+"g": "act",
+"n": "Keller Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"JFJ.L": {
+"i": "",
+"g": "act",
+"n": "JPMorgan Japanese Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"GROW.L": {
+"i": "",
+"g": "act",
+"n": "Molten Ventures",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"LRE.L": {
+"i": "",
+"g": "act",
+"n": "Lancashire Holdings",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"KIE.L": {
+"i": "",
+"g": "act",
+"n": "Kier Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MTRO.L": {
+"i": "",
+"g": "act",
+"n": "Metro Bank",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MNKS.L": {
+"i": "",
+"g": "act",
+"n": "Monks Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"KNOS.L": {
+"i": "",
+"g": "act",
+"n": "Kainos",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"JUP.L": {
+"i": "",
+"g": "act",
+"n": "Jupiter Fund Management",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"EMG.L": {
+"i": "",
+"g": "act",
+"n": "Man Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MEGP.L": {
+"i": "",
+"g": "act",
+"n": "ME Group International",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"LWDB.L": {
+"i": "",
+"g": "act",
+"n": "Law Debenture",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MRC.L": {
+"i": "",
+"g": "act",
+"n": "Mercantile Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MAB.L": {
+"i": "",
+"g": "act",
+"n": "Mitchells & Butlers",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MNDI.L": {
+"i": "",
+"g": "act",
+"n": "Mondi",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MNO.L": {
+"i": "",
+"g": "act",
+"n": "Meridian Mining",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PAGE.L": {
+"i": "",
+"g": "act",
+"n": "Michael Page",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MONY.L": {
+"i": "",
+"g": "act",
+"n": "MONY Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MTO.L": {
+"i": "",
+"g": "act",
+"n": "Mitie",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MRCH.L": {
+"i": "",
+"g": "act",
+"n": "Merchants Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MUT.L": {
+"i": "",
+"g": "act",
+"n": "Murray Income Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"N91.L": {
+"i": "",
+"g": "act",
+"n": "Ninety One",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"NCC.L": {
+"i": "",
+"g": "act",
+"n": "NCC Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"OXIG.L": {
+"i": "",
+"g": "act",
+"n": "Oxford Instruments",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MGNS.L": {
+"i": "",
+"g": "act",
+"n": "Morgan Sindall Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ONT.L": {
+"i": "",
+"g": "act",
+"n": "Oxford Nanopore Technologies",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"NAS.L": {
+"i": "",
+"g": "act",
+"n": "North Atlantic Smaller Companies Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PHI.L": {
+"i": "",
+"g": "act",
+"n": "Pacific Horizon Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MOON.L": {
+"i": "",
+"g": "act",
+"n": "Moonpig",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PAF.L": {
+"i": "",
+"g": "act",
+"n": "Pan African Resources",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MYI.L": {
+"i": "",
+"g": "act",
+"n": "Murray International Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"OCDO.L": {
+"i": "",
+"g": "act",
+"n": "Ocado Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"NAIT.L": {
+"i": "",
+"g": "act",
+"n": "North American Income Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"OXB.L": {
+"i": "",
+"g": "act",
+"n": "Oxford Biomedica",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PINT.L": {
+"i": "",
+"g": "act",
+"n": "Pantheon Infrastructure",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"NBPE.L": {
+"i": "",
+"g": "act",
+"n": "Neuberger Private Equity Partners",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PIN.L": {
+"i": "",
+"g": "act",
+"n": "Pantheon International",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MGAM.L": {
+"i": "",
+"g": "act",
+"n": "Morgan Advanced Materials",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"OSB.L": {
+"i": "",
+"g": "act",
+"n": "OSB Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"OCI.L": {
+"i": "",
+"g": "act",
+"n": "Oakley Capital Investments",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PNN.L": {
+"i": "",
+"g": "act",
+"n": "Pennon Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PPET.L": {
+"i": "",
+"g": "act",
+"n": "Patria Private Equity Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PAG.L": {
+"i": "",
+"g": "act",
+"n": "Paragon Banking Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PHP.L": {
+"i": "",
+"g": "act",
+"n": "Primary Health Properties",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"RNK.L": {
+"i": "",
+"g": "act",
+"n": "Rank Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"RPI.L": {
+"i": "",
+"g": "act",
+"n": "Raspberry Pi Holdings",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"POLN.L": {
+"i": "",
+"g": "act",
+"n": "Pollen Street Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PFD.L": {
+"i": "",
+"g": "act",
+"n": "Premier Foods",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PLUS.L": {
+"i": "",
+"g": "act",
+"n": "Plus500",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"QQ.L": {
+"i": "",
+"g": "act",
+"n": "Qinetiq",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PSN.L": {
+"i": "",
+"g": "act",
+"n": "Persimmon",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"QLT.L": {
+"i": "",
+"g": "act",
+"n": "Quilter",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PPH.L": {
+"i": "",
+"g": "act",
+"n": "PPHE Hotel Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PTEC.L": {
+"i": "",
+"g": "act",
+"n": "Playtech",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PETS.L": {
+"i": "",
+"g": "act",
+"n": "Pets at Home",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"RSW.L": {
+"i": "",
+"g": "act",
+"n": "Renishaw",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"RAT.L": {
+"i": "",
+"g": "act",
+"n": "Rathbones",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PRN.L": {
+"i": "",
+"g": "act",
+"n": "Princes Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PCGH.L": {
+"i": "",
+"g": "act",
+"n": "Polar Capital Global Healthcare Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"PNL.L": {
+"i": "",
+"g": "act",
+"n": "Personal Assets Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"RMV.L": {
+"i": "",
+"g": "act",
+"n": "Rightmove",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SOI.L": {
+"i": "",
+"g": "act",
+"n": "Schroder Oriental Income Fund",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"RICA.L": {
+"i": "",
+"g": "act",
+"n": "Ruffer Investment Company",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SAFE.L": {
+"i": "",
+"g": "act",
+"n": "Safestore",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"RTW.L": {
+"i": "",
+"g": "act",
+"n": "RTW Biotech Opportunities",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SAGA.L": {
+"i": "",
+"g": "act",
+"n": "Saga",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SER.L": {
+"i": "",
+"g": "act",
+"n": "Serica Energy",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"RCP.L": {
+"i": "",
+"g": "act",
+"n": "RIT Capital Partners",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ROR.L": {
+"i": "",
+"g": "act",
+"n": "Rotork",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SSIT.L": {
+"i": "",
+"g": "act",
+"n": "Seraphim Space Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ROSE.L": {
+"i": "",
+"g": "act",
+"n": "Rosebank Industries",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"RS1.L": {
+"i": "",
+"g": "act",
+"n": "RS Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SHC.L": {
+"i": "",
+"g": "act",
+"n": "Shaftesbury Capital",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SAIN.L": {
+"i": "",
+"g": "act",
+"n": "Scottish American Investment Company",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SVS.L": {
+"i": "",
+"g": "act",
+"n": "Savills",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SDP.L": {
+"i": "",
+"g": "act",
+"n": "Schroder AsiaPacific Fund",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"MNTN.L": {
+"i": "",
+"g": "act",
+"n": "Schiehallion Fund",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SRP.L": {
+"i": "",
+"g": "act",
+"n": "Serco",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ATR.L": {
+"i": "",
+"g": "act",
+"n": "Schroder Asian Total Return Investment Company",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SEQI.L": {
+"i": "",
+"g": "act",
+"n": "Sequoia Economic Infrastructure Income Fund",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SRE.L": {
+"i": "",
+"g": "act",
+"n": "Sirius Real Estate",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SHAW.L": {
+"i": "",
+"g": "act",
+"n": "Shawbrook Bank",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SSPG.L": {
+"i": "",
+"g": "act",
+"n": "SSP Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SUPR.L": {
+"i": "",
+"g": "act",
+"n": "Supermarket Income REIT",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SYNC.L": {
+"i": "",
+"g": "act",
+"n": "Syncona",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"TW.L": {
+"i": "",
+"g": "act",
+"n": "Taylor Wimpey",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SCT.L": {
+"i": "",
+"g": "act",
+"n": "Softcat",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"TRIG.L": {
+"i": "",
+"g": "act",
+"n": "The Renewables Infrastructure Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"TBCG.L": {
+"i": "",
+"g": "act",
+"n": "TBC Bank",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"TEM.L": {
+"i": "",
+"g": "act",
+"n": "Templeton Emerging Markets Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"THRL.L": {
+"i": "",
+"g": "act",
+"n": "Target Healthcare REIT",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"THG.L": {
+"i": "",
+"g": "act",
+"n": "THG",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"TCAP.L": {
+"i": "",
+"g": "act",
+"n": "TP ICAP",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"TBTG.L": {
+"i": "",
+"g": "act",
+"n": "The Beauty Tech Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"TATE.L": {
+"i": "",
+"g": "act",
+"n": "Tate & Lyle",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"TMPL.L": {
+"i": "",
+"g": "act",
+"n": "Temple Bar Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"TEP.L": {
+"i": "",
+"g": "act",
+"n": "Telecom Plus",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"TPK.L": {
+"i": "",
+"g": "act",
+"n": "Travis Perkins",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"TRN.L": {
+"i": "",
+"g": "act",
+"n": "Trainline",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"TRY.L": {
+"i": "",
+"g": "act",
+"n": "TR Property Investment Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"TRST.L": {
+"i": "",
+"g": "act",
+"n": "Trustpilot",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"VSVS.L": {
+"i": "",
+"g": "act",
+"n": "Vesuvius",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"UTG.L": {
+"i": "",
+"g": "act",
+"n": "Unite Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"UEM.L": {
+"i": "",
+"g": "act",
+"n": "Utilico Emerging Markets",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SMWH.L": {
+"i": "",
+"g": "act",
+"n": "WHSmith",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"TFIF.L": {
+"i": "",
+"g": "act",
+"n": "Twentyfour Income Fund",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"WOSG.L": {
+"i": "",
+"g": "act",
+"n": "Watches of Switzerland",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"WIX.L": {
+"i": "",
+"g": "act",
+"n": "Wickes",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"YNGA.L": {
+"i": "",
+"g": "act",
+"n": "Young's",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"VLX.L": {
+"i": "",
+"g": "act",
+"n": "Volex",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"VCT.L": {
+"i": "",
+"g": "act",
+"n": "Victrex",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"FAN.L": {
+"i": "",
+"g": "act",
+"n": "Volution Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"JDW.L": {
+"i": "",
+"g": "act",
+"n": "Wetherspoons",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"VOF.L": {
+"i": "",
+"g": "act",
+"n": "VinaCapital Vietnam Opportunity Fund",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"XPP.L": {
+"i": "",
+"g": "act",
+"n": "XP Power",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"VEIL.L": {
+"i": "",
+"g": "act",
+"n": "Vietnam Enterprise Investments",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"WKP.L": {
+"i": "",
+"g": "act",
+"n": "Workspace Group",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"XPS.L": {
+"i": "",
+"g": "act",
+"n": "XPS Pensions",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"WIZZ.L": {
+"i": "",
+"g": "act",
+"n": "Wizz Air",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"WWH.L": {
+"i": "",
+"g": "act",
+"n": "Worldwide Healthcare Trust",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"ZURN.SW": {
+"i": "",
+"g": "act",
+"n": "Zurich Insurance Group AG",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"ZIG.L": {
+"i": "",
+"g": "act",
+"n": "Zigup",
+"f": "",
+"c": "",
+"d": "GBp"
+},
+"SDZ.SW": {
+"i": "",
+"g": "act",
+"n": "Sandoz",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"UBSG.SW": {
+"i": "",
+"g": "act",
+"n": "UBS Group AG",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"AMRZ.SW": {
+"i": "",
+"g": "act",
+"n": "Amrize AG",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"NESN.SW": {
+"i": "",
+"g": "act",
+"n": "Nestlé SA",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"NOVN.SW": {
+"i": "",
+"g": "act",
+"n": "Novartis International AG",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"ROP.SW": {
+"i": "",
+"g": "act",
+"n": "Roche Holding AG",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"CFR.SW": {
+"i": "",
+"g": "act",
+"n": "Compagnie Financière Richemont SA",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"GIVN.SW": {
+"i": "",
+"g": "act",
+"n": "Givaudan SA",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"SIKA.SW": {
+"i": "",
+"g": "act",
+"n": "Sika AG",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"ALC.SW": {
+"i": "",
+"g": "act",
+"n": "Alcon Inc",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"HOLN.SW": {
+"i": "",
+"g": "act",
+"n": "Holcim Limited",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"LOGN.SW": {
+"i": "",
+"g": "act",
+"n": "Logitech International SA",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"PGHN.SW": {
+"i": "",
+"g": "act",
+"n": "Partners Group Holding AG",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"GALD.SW": {
+"i": "",
+"g": "act",
+"n": "Galderma",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"LONN.SW": {
+"i": "",
+"g": "act",
+"n": "Lonza Group AG",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"SREN.SW": {
+"i": "",
+"g": "act",
+"n": "Swiss Reinsurance Company Ltd",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"SLHN.SW": {
+"i": "",
+"g": "act",
+"n": "Swiss Life Holding AG",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"GEBN.SW": {
+"i": "",
+"g": "act",
+"n": "Geberit AG",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"BEAN.SW": {
+"i": "",
+"g": "act",
+"n": "Belimo",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"ACLN.SW": {
+"i": "",
+"g": "act",
+"n": "Accelleron",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"EMSN.SW": {
+"i": "",
+"g": "act",
+"n": "Ems-Chemie",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"ADEN.SW": {
+"i": "",
+"g": "act",
+"n": "Adecco",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"SUNN.SW": {
+"i": "",
+"g": "act",
+"n": "Sunrise",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"AVOL.SW": {
+"i": "",
+"g": "act",
+"n": "Avolta",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"BARN.SW": {
+"i": "",
+"g": "act",
+"n": "Barry Callebaut",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"RO.SW": {
+"i": "",
+"g": "act",
+"n": "Roche (bearer share)",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"SQN.SW": {
+"i": "",
+"g": "act",
+"n": "Swissquote",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"CLN.SW": {
+"i": "",
+"g": "act",
+"n": "Clariant",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"GALE.SW": {
+"i": "",
+"g": "act",
+"n": "Galenica",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"GF.SW": {
+"i": "",
+"g": "act",
+"n": "Georg Fischer",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"STMN.SW": {
+"i": "",
+"g": "act",
+"n": "Straumann",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"SIGN.SW": {
+"i": "",
+"g": "act",
+"n": "SIG",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"FHZN.SW": {
+"i": "",
+"g": "act",
+"n": "Flughafen Zürich",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"PSPN.SW": {
+"i": "",
+"g": "act",
+"n": "PSP Swiss Property",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"BAER.SW": {
+"i": "",
+"g": "act",
+"n": "Julius Bär",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"HBAN.SW": {
+"i": "",
+"g": "act",
+"n": "Helvetia Bâloise",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"SOON.SW": {
+"i": "",
+"g": "act",
+"n": "Sonova",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"SGSN.SW": {
+"i": "",
+"g": "act",
+"n": "SGS",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"UHR.SW": {
+"i": "",
+"g": "act",
+"n": "Swatch",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"ALK": {
+"i": "",
+"g": "act",
+"n": "Alaska Air Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SPSN.SW": {
+"i": "",
+"g": "act",
+"n": "Swiss Prime Site",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"VACN.SW": {
+"i": "",
+"g": "act",
+"n": "VAT",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"ACM": {
+"i": "",
+"g": "act",
+"n": "AECOM",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AAON": {
+"i": "",
+"g": "act",
+"n": "AAON",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AAL": {
+"i": "",
+"g": "act",
+"n": "American Airlines Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AEIS": {
+"i": "",
+"g": "act",
+"n": "Advanced Energy",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AFG": {
+"i": "",
+"g": "act",
+"n": "American Financial Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AA": {
+"i": "",
+"g": "act",
+"n": "Alcoa",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AGCO": {
+"i": "",
+"g": "act",
+"n": "AGCO",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AGNC": {
+"i": "",
+"g": "act",
+"n": "AGNC Investment",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ADC": {
+"i": "",
+"g": "act",
+"n": "Agree Realty",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TEMN.SW": {
+"i": "",
+"g": "act",
+"n": "Temenos",
+"f": "",
+"c": "",
+"d": "CHF"
+},
+"AIT": {
+"i": "",
+"g": "act",
+"n": "Applied Industrial Technologies",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AHR": {
+"i": "",
+"g": "act",
+"n": "American Healthcare REIT",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ACI": {
+"i": "",
+"g": "act",
+"n": "Albertsons",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ALSN": {
+"i": "",
+"g": "act",
+"n": "Allison Transmission",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ALGM": {
+"i": "",
+"g": "act",
+"n": "Allegro MicroSystems",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ALLY": {
+"i": "",
+"g": "act",
+"n": "Ally Financial",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AN": {
+"i": "",
+"g": "act",
+"n": "AutoNation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ASB": {
+"i": "",
+"g": "act",
+"n": "Associated Bank",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ALV": {
+"i": "",
+"g": "act",
+"n": "Autoliv",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AMH": {
+"i": "",
+"g": "act",
+"n": "American Homes 4 Rent",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AR": {
+"i": "",
+"g": "act",
+"n": "Antero Resources",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ARMK": {
+"i": "",
+"g": "act",
+"n": "Aramark",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AVNT": {
+"i": "",
+"g": "act",
+"n": "Avient",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ASH": {
+"i": "",
+"g": "act",
+"n": "Ashland Inc.[2]",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AM": {
+"i": "",
+"g": "act",
+"n": "Antero Midstream",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AMG": {
+"i": "",
+"g": "act",
+"n": "Affiliated Managers Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"APPF": {
+"i": "",
+"g": "act",
+"n": "AppFolio",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ARW": {
+"i": "",
+"g": "act",
+"n": "Arrow Electronics",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ATI": {
+"i": "",
+"g": "act",
+"n": "ATI Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ANF": {
+"i": "",
+"g": "act",
+"n": "Abercrombie & Fitch",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ATR": {
+"i": "",
+"g": "act",
+"n": "AptarGroup",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ARWR": {
+"i": "",
+"g": "act",
+"n": "Arrowhead Pharmaceuticals",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AMKR": {
+"i": "",
+"g": "act",
+"n": "Amkor Technology",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AVAV": {
+"i": "",
+"g": "act",
+"n": "AeroVironment",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"APG": {
+"i": "",
+"g": "act",
+"n": "APi Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AVT": {
+"i": "",
+"g": "act",
+"n": "Avnet",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BC": {
+"i": "",
+"g": "act",
+"n": "Brunswick",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AYI": {
+"i": "",
+"g": "act",
+"n": "Acuity Inc.[3]",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BAH": {
+"i": "",
+"g": "act",
+"n": "Booz Allen Hamilton",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BBWI": {
+"i": "",
+"g": "act",
+"n": "Bath & Body Works, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BMRN": {
+"i": "",
+"g": "act",
+"n": "BioMarin Pharmaceutical",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AVTR": {
+"i": "",
+"g": "act",
+"n": "Avantor",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BILL": {
+"i": "",
+"g": "act",
+"n": "BILL Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AXTA": {
+"i": "",
+"g": "act",
+"n": "Axalta",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BRX": {
+"i": "",
+"g": "act",
+"n": "Brixmor Property Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BJ": {
+"i": "",
+"g": "act",
+"n": "BJ's Wholesale Club",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BHF": {
+"i": "",
+"g": "act",
+"n": "Brighthouse Financial",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BCO": {
+"i": "",
+"g": "act",
+"n": "Brink's",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BROS": {
+"i": "",
+"g": "act",
+"n": "Dutch Bros Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BSY": {
+"i": "",
+"g": "act",
+"n": "Bentley Systems",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BWA": {
+"i": "",
+"g": "act",
+"n": "BorgWarner",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BURL": {
+"i": "",
+"g": "act",
+"n": "Burlington Stores",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BTSG": {
+"i": "",
+"g": "act",
+"n": "BrightSpring Health Services",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BDC": {
+"i": "",
+"g": "act",
+"n": "Belden Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BRKR": {
+"i": "",
+"g": "act",
+"n": "Bruker",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BIO": {
+"i": "",
+"g": "act",
+"n": "Bio-Rad Laboratories",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CART": {
+"i": "",
+"g": "act",
+"n": "Maplebear Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BWXT": {
+"i": "",
+"g": "act",
+"n": "BWX Technologies",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CACI": {
+"i": "",
+"g": "act",
+"n": "CACI International",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CELH": {
+"i": "",
+"g": "act",
+"n": "Celsius Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CAVA": {
+"i": "",
+"g": "act",
+"n": "Cava Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CCK": {
+"i": "",
+"g": "act",
+"n": "Crown Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CG": {
+"i": "",
+"g": "act",
+"n": "Carlyle Group (The)",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CHRD": {
+"i": "",
+"g": "act",
+"n": "Chord Energy",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CFR": {
+"i": "",
+"g": "act",
+"n": "Frost Bank",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CAR": {
+"i": "",
+"g": "act",
+"n": "Avis Budget Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CHDN": {
+"i": "",
+"g": "act",
+"n": "Churchill Downs Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CGNX": {
+"i": "",
+"g": "act",
+"n": "Cognex",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CDP": {
+"i": "",
+"g": "act",
+"n": "COPT Defense Properties",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CBT": {
+"i": "",
+"g": "act",
+"n": "Cabot Corp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CBSH": {
+"i": "",
+"g": "act",
+"n": "Commerce Bancshares",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BYD": {
+"i": "",
+"g": "act",
+"n": "Boyd Gaming",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CHE": {
+"i": "",
+"g": "act",
+"n": "Chemed Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CDE": {
+"i": "",
+"g": "act",
+"n": "Coeur Mining",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CHWY": {
+"i": "",
+"g": "act",
+"n": "Chewy",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CHH": {
+"i": "",
+"g": "act",
+"n": "Choice Hotels",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CMC": {
+"i": "",
+"g": "act",
+"n": "Commercial Metals",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CNH": {
+"i": "",
+"g": "act",
+"n": "CNH Industrial",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CLF": {
+"i": "",
+"g": "act",
+"n": "Cleveland-Cliffs",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CTVA": {
+"i": "",
+"g": "act",
+"n": "Corteva",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CHYM": {
+"i": "",
+"g": "act",
+"n": "Chime Financial",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CLH": {
+"i": "",
+"g": "act",
+"n": "Clean Harbors",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CROX": {
+"i": "",
+"g": "act",
+"n": "Crocs",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CNO": {
+"i": "",
+"g": "act",
+"n": "CNO Financial Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CRS": {
+"i": "",
+"g": "act",
+"n": "Carpenter Technology",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CRBG": {
+"i": "",
+"g": "act",
+"n": "Corebridge Financial",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CNX": {
+"i": "",
+"g": "act",
+"n": "CNX Resources",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CSL": {
+"i": "",
+"g": "act",
+"n": "Carlisle Companies",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CNM": {
+"i": "",
+"g": "act",
+"n": "Core & Main",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CORT": {
+"i": "",
+"g": "act",
+"n": "Corcept Therapeutics",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CRUS": {
+"i": "",
+"g": "act",
+"n": "Cirrus Logic",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"COKE": {
+"i": "",
+"g": "act",
+"n": "Coca-Cola Consolidated",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"COLB": {
+"i": "",
+"g": "act",
+"n": "Columbia Banking System",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CTRE": {
+"i": "",
+"g": "act",
+"n": "CareTrust REIT",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CR": {
+"i": "",
+"g": "act",
+"n": "Crane",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"COLM": {
+"i": "",
+"g": "act",
+"n": "Columbia Sportswear",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DAR": {
+"i": "",
+"g": "act",
+"n": "Darling Ingredients",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CYTK": {
+"i": "",
+"g": "act",
+"n": "Cytokinetics",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DOCN": {
+"i": "",
+"g": "act",
+"n": "DigitalOcean",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CXT": {
+"i": "",
+"g": "act",
+"n": "Crane NXT",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CW": {
+"i": "",
+"g": "act",
+"n": "Curtiss-Wright",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CVLT": {
+"i": "",
+"g": "act",
+"n": "CommVault Systems",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DT": {
+"i": "",
+"g": "act",
+"n": "Dynatrace",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CUBE": {
+"i": "",
+"g": "act",
+"n": "CubeSmart",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DY": {
+"i": "",
+"g": "act",
+"n": "Dycom Industries",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DUOL": {
+"i": "",
+"g": "act",
+"n": "Duolingo",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CUZ": {
+"i": "",
+"g": "act",
+"n": "Cousins Properties",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DKS": {
+"i": "",
+"g": "act",
+"n": "Dick's Sporting Goods",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DTM": {
+"i": "",
+"g": "act",
+"n": "DT Midstream",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DOCS": {
+"i": "",
+"g": "act",
+"n": "Doximity",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DOCU": {
+"i": "",
+"g": "act",
+"n": "Docusign",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DLB": {
+"i": "",
+"g": "act",
+"n": "Dolby",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DINO": {
+"i": "",
+"g": "act",
+"n": "HF Sinclair",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DBX": {
+"i": "",
+"g": "act",
+"n": "Dropbox",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DCI": {
+"i": "",
+"g": "act",
+"n": "Donaldson Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EAT": {
+"i": "",
+"g": "act",
+"n": "Brinker International",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EGP": {
+"i": "",
+"g": "act",
+"n": "EastGroup Properties",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EXLS": {
+"i": "",
+"g": "act",
+"n": "EXL Service",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ELF": {
+"i": "",
+"g": "act",
+"n": "e.l.f. Beauty",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ENS": {
+"i": "",
+"g": "act",
+"n": "EnerSys",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EVR": {
+"i": "",
+"g": "act",
+"n": "Evercore",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EEFT": {
+"i": "",
+"g": "act",
+"n": "Euronet Worldwide",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ELS": {
+"i": "",
+"g": "act",
+"n": "Equity Lifestyle Properties",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ENSG": {
+"i": "",
+"g": "act",
+"n": "Ensign Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EXPO": {
+"i": "",
+"g": "act",
+"n": "Exponent, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ESNT": {
+"i": "",
+"g": "act",
+"n": "Essent Group Ltd.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EXP": {
+"i": "",
+"g": "act",
+"n": "Eagle Materials",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EXEL": {
+"i": "",
+"g": "act",
+"n": "Exelixis",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EHC": {
+"i": "",
+"g": "act",
+"n": "Encompass Health",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EQH": {
+"i": "",
+"g": "act",
+"n": "Equitable Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ENTG": {
+"i": "",
+"g": "act",
+"n": "Entegris",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EPR": {
+"i": "",
+"g": "act",
+"n": "EPR Properties",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ELAN": {
+"i": "",
+"g": "act",
+"n": "Elanco",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EWBC": {
+"i": "",
+"g": "act",
+"n": "East West Bancorp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ESAB": {
+"i": "",
+"g": "act",
+"n": "ESAB",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FAF": {
+"i": "",
+"g": "act",
+"n": "First American Financial Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FBIN": {
+"i": "",
+"g": "act",
+"n": "Fortune Brands Innovations",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FIVE": {
+"i": "",
+"g": "act",
+"n": "Five Below",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FCFS": {
+"i": "",
+"g": "act",
+"n": "FirstCash",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FCN": {
+"i": "",
+"g": "act",
+"n": "FTI Consulting",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FLR": {
+"i": "",
+"g": "act",
+"n": "Fluor",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FFIN": {
+"i": "",
+"g": "act",
+"n": "First Financial Bankshares",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FHI": {
+"i": "",
+"g": "act",
+"n": "Federated Hermes",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FNB": {
+"i": "",
+"g": "act",
+"n": "FNB Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FOUR": {
+"i": "",
+"g": "act",
+"n": "Shift4",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FORM": {
+"i": "",
+"g": "act",
+"n": "FormFactor",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FNF": {
+"i": "",
+"g": "act",
+"n": "Fidelity National Financial",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FLG": {
+"i": "",
+"g": "act",
+"n": "Flagstar Bank",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FHN": {
+"i": "",
+"g": "act",
+"n": "First Horizon",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FTI": {
+"i": "",
+"g": "act",
+"n": "TechnipFMC",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GAP": {
+"i": "",
+"g": "act",
+"n": "Gap Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FND": {
+"i": "",
+"g": "act",
+"n": "Floor & Decor",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FLS": {
+"i": "",
+"g": "act",
+"n": "Flowserve",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"G": {
+"i": "",
+"g": "act",
+"n": "Genpact",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FN": {
+"i": "",
+"g": "act",
+"n": "Fabrinet",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FR": {
+"i": "",
+"g": "act",
+"n": "First Industrial Realty Trust",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GNTX": {
+"i": "",
+"g": "act",
+"n": "Gentex",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GME": {
+"i": "",
+"g": "act",
+"n": "GameStop",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GKOS": {
+"i": "",
+"g": "act",
+"n": "Glaukos",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GEF": {
+"i": "",
+"g": "act",
+"n": "Greif, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GGG": {
+"i": "",
+"g": "act",
+"n": "Graco Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"H": {
+"i": "",
+"g": "act",
+"n": "Hyatt",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GHC": {
+"i": "",
+"g": "act",
+"n": "Graham Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GXO": {
+"i": "",
+"g": "act",
+"n": "GXO Logistics",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HGV": {
+"i": "",
+"g": "act",
+"n": "Hilton Grand Vacations",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GMED": {
+"i": "",
+"g": "act",
+"n": "Globus Medical",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GLPI": {
+"i": "",
+"g": "act",
+"n": "Gaming and Leisure Properties",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GBCI": {
+"i": "",
+"g": "act",
+"n": "Glacier Bancorp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GATX": {
+"i": "",
+"g": "act",
+"n": "GATX",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HALO": {
+"i": "",
+"g": "act",
+"n": "Halozyme",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GWRE": {
+"i": "",
+"g": "act",
+"n": "Guidewire Software",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HAE": {
+"i": "",
+"g": "act",
+"n": "Haemonetics",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HLI": {
+"i": "",
+"g": "act",
+"n": "Houlihan Lokey",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HIMS": {
+"i": "",
+"g": "act",
+"n": "Hims & Hers Health",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GPK": {
+"i": "",
+"g": "act",
+"n": "Graphic Packaging",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HL": {
+"i": "",
+"g": "act",
+"n": "Hecla Mining",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HOMB": {
+"i": "",
+"g": "act",
+"n": "Home BancShares",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HZN": {
+"i": "",
+"g": "act",
+"n": "Bright Horizon Energy Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HQY": {
+"i": "",
+"g": "act",
+"n": "HealthEquity",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HR": {
+"i": "",
+"g": "act",
+"n": "Healthcare Realty Trust",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"IDCC": {
+"i": "",
+"g": "act",
+"n": "InterDigital",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HWC": {
+"i": "",
+"g": "act",
+"n": "Hancock Whitney",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"INGR": {
+"i": "",
+"g": "act",
+"n": "Ingredion",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HRB": {
+"i": "",
+"g": "act",
+"n": "H&R Block",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"IRT": {
+"i": "",
+"g": "act",
+"n": "Independence Realty Trust",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"IPGP": {
+"i": "",
+"g": "act",
+"n": "IPG Photonics",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HLNE": {
+"i": "",
+"g": "act",
+"n": "Hamilton Lane",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"IBOC": {
+"i": "",
+"g": "act",
+"n": "Intl Bancshares Corp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HXL": {
+"i": "",
+"g": "act",
+"n": "Hexcel",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"IDA": {
+"i": "",
+"g": "act",
+"n": "Idacorp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"JEF": {
+"i": "",
+"g": "act",
+"n": "Jefferies",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HOG": {
+"i": "",
+"g": "act",
+"n": "Harley-Davidson",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HUBS": {
+"i": "",
+"g": "act",
+"n": "HubSpot",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ITT": {
+"i": "",
+"g": "act",
+"n": "ITT Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"JAZZ": {
+"i": "",
+"g": "act",
+"n": "Jazz Pharmaceuticals",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"IESC": {
+"i": "",
+"g": "act",
+"n": "IES Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"JHX": {
+"i": "",
+"g": "act",
+"n": "James Hardie Industries",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KD": {
+"i": "",
+"g": "act",
+"n": "Kyndryl",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KNF": {
+"i": "",
+"g": "act",
+"n": "Knife River Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KEX": {
+"i": "",
+"g": "act",
+"n": "Kirby Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KNSL": {
+"i": "",
+"g": "act",
+"n": "Kinsale Capital Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KNX": {
+"i": "",
+"g": "act",
+"n": "Knight-Swift",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"JLL": {
+"i": "",
+"g": "act",
+"n": "Jones Lang LaSalle",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LIVN": {
+"i": "",
+"g": "act",
+"n": "LivaNova",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LAMR": {
+"i": "",
+"g": "act",
+"n": "Lamar Advertising Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LOPE": {
+"i": "",
+"g": "act",
+"n": "Grand Canyon Education",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KBH": {
+"i": "",
+"g": "act",
+"n": "KB Home",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LEA": {
+"i": "",
+"g": "act",
+"n": "Lear",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KRG": {
+"i": "",
+"g": "act",
+"n": "Kite Realty Group Trust",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LAD": {
+"i": "",
+"g": "act",
+"n": "Lithia Motors",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KRC": {
+"i": "",
+"g": "act",
+"n": "Kilroy Realty Corp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LNTH": {
+"i": "",
+"g": "act",
+"n": "Lantheus Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LFUS": {
+"i": "",
+"g": "act",
+"n": "Littelfuse",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KTOS": {
+"i": "",
+"g": "act",
+"n": "Kratos Defense & Security Solutions",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KRYS": {
+"i": "",
+"g": "act",
+"n": "Krystal Biotech",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LECO": {
+"i": "",
+"g": "act",
+"n": "Lincoln Electric",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LPX": {
+"i": "",
+"g": "act",
+"n": "Louisiana-Pacific",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LSTR": {
+"i": "",
+"g": "act",
+"n": "Landstar System",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LTH": {
+"i": "",
+"g": "act",
+"n": "Life Time, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"M": {
+"i": "",
+"g": "act",
+"n": "Macy's",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MANH": {
+"i": "",
+"g": "act",
+"n": "Manhattan Associates",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MSM": {
+"i": "",
+"g": "act",
+"n": "MSC Industrial Direct",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LSCC": {
+"i": "",
+"g": "act",
+"n": "Lattice Semiconductor",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MORN": {
+"i": "",
+"g": "act",
+"n": "Morningstar, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MEDP": {
+"i": "",
+"g": "act",
+"n": "Medpace",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MOG-A": {
+"i": "",
+"g": "act",
+"n": "Moog Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MP": {
+"i": "",
+"g": "act",
+"n": "MP Materials",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MSA": {
+"i": "",
+"g": "act",
+"n": "MSA Safety",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MIDD": {
+"i": "",
+"g": "act",
+"n": "Middleby",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MKSI": {
+"i": "",
+"g": "act",
+"n": "MKS Inc.[18]",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MTG": {
+"i": "",
+"g": "act",
+"n": "MGIC Investment Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MLI": {
+"i": "",
+"g": "act",
+"n": "Mueller Industries",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MOH": {
+"i": "",
+"g": "act",
+"n": "Molina Healthcare",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MTDR": {
+"i": "",
+"g": "act",
+"n": "Matador Resources",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MMS": {
+"i": "",
+"g": "act",
+"n": "Maximus Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MAT": {
+"i": "",
+"g": "act",
+"n": "Mattel",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MTSI": {
+"i": "",
+"g": "act",
+"n": "MACOM Technology Solutions",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MTZ": {
+"i": "",
+"g": "act",
+"n": "MasTec",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MUR": {
+"i": "",
+"g": "act",
+"n": "Murphy Oil",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MTN": {
+"i": "",
+"g": "act",
+"n": "Vail Resorts",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MUSA": {
+"i": "",
+"g": "act",
+"n": "Murphy USA",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NBIX": {
+"i": "",
+"g": "act",
+"n": "Neurocrine Biosciences",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NFG": {
+"i": "",
+"g": "act",
+"n": "National Fuel Gas",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NVST": {
+"i": "",
+"g": "act",
+"n": "Envista Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NNN": {
+"i": "",
+"g": "act",
+"n": "NNN Reit",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MZTI": {
+"i": "",
+"g": "act",
+"n": "The Marzetti Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NLY": {
+"i": "",
+"g": "act",
+"n": "Annaly Capital Management",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NEU": {
+"i": "",
+"g": "act",
+"n": "NewMarket Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NOVT": {
+"i": "",
+"g": "act",
+"n": "Novanta",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NTNX": {
+"i": "",
+"g": "act",
+"n": "Nutanix",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NXT": {
+"i": "",
+"g": "act",
+"n": "Nextpower",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NOV": {
+"i": "",
+"g": "act",
+"n": "NOV Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NYT": {
+"i": "",
+"g": "act",
+"n": "New York Times Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NJR": {
+"i": "",
+"g": "act",
+"n": "New Jersey Resources",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NXST": {
+"i": "",
+"g": "act",
+"n": "Nexstar Media Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NVT": {
+"i": "",
+"g": "act",
+"n": "nVent Electric plc",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OGE": {
+"i": "",
+"g": "act",
+"n": "OGE Energy",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ONTO": {
+"i": "",
+"g": "act",
+"n": "Onto Innovation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OGS": {
+"i": "",
+"g": "act",
+"n": "One Gas",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OC": {
+"i": "",
+"g": "act",
+"n": "Owens Corning",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OVV": {
+"i": "",
+"g": "act",
+"n": "Ovintiv",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OHI": {
+"i": "",
+"g": "act",
+"n": "Omega Healthcare Investors",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OLED": {
+"i": "",
+"g": "act",
+"n": "Universal Display",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OZK": {
+"i": "",
+"g": "act",
+"n": "Bank OZK",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ORI": {
+"i": "",
+"g": "act",
+"n": "Old Republic International",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ONB": {
+"i": "",
+"g": "act",
+"n": "Old National Bank",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OSK": {
+"i": "",
+"g": "act",
+"n": "Oshkosh",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PAYC": {
+"i": "",
+"g": "act",
+"n": "Paycom",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PB": {
+"i": "",
+"g": "act",
+"n": "Prosperity Bancshares",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ORA": {
+"i": "",
+"g": "act",
+"n": "Ormat Technologies",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PAG": {
+"i": "",
+"g": "act",
+"n": "Penske Automotive Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OPCH": {
+"i": "",
+"g": "act",
+"n": "Option Care Health",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PBF": {
+"i": "",
+"g": "act",
+"n": "PBF Energy",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OLLI": {
+"i": "",
+"g": "act",
+"n": "Ollie's Bargain Outlet",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PATH": {
+"i": "",
+"g": "act",
+"n": "UiPath",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PCTY": {
+"i": "",
+"g": "act",
+"n": "Paylocity",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PEGA": {
+"i": "",
+"g": "act",
+"n": "Pegasystems",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PVH": {
+"i": "",
+"g": "act",
+"n": "PVH Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PINS": {
+"i": "",
+"g": "act",
+"n": "Pinterest",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PFGC": {
+"i": "",
+"g": "act",
+"n": "Performance Food Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PSN": {
+"i": "",
+"g": "act",
+"n": "Parsons Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PPC": {
+"i": "",
+"g": "act",
+"n": "Pilgrim's Pride",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"QLYS": {
+"i": "",
+"g": "act",
+"n": "Qualys",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PLNT": {
+"i": "",
+"g": "act",
+"n": "Planet Fitness",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"POR": {
+"i": "",
+"g": "act",
+"n": "Portland General Electric",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PEN": {
+"i": "",
+"g": "act",
+"n": "Penumbra, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RBA": {
+"i": "",
+"g": "act",
+"n": "RB Global",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"POST": {
+"i": "",
+"g": "act",
+"n": "Post Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PR": {
+"i": "",
+"g": "act",
+"n": "Permian Resources",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PK": {
+"i": "",
+"g": "act",
+"n": "Park Hotels & Resorts",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RBC": {
+"i": "",
+"g": "act",
+"n": "RBC Bearings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"REXR": {
+"i": "",
+"g": "act",
+"n": "Rexford Industrial Realty",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"R": {
+"i": "",
+"g": "act",
+"n": "Ryder",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PII": {
+"i": "",
+"g": "act",
+"n": "Polaris",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PRI": {
+"i": "",
+"g": "act",
+"n": "Primerica",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PNFP": {
+"i": "",
+"g": "act",
+"n": "Pinnacle Financial Partners",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RMBS": {
+"i": "",
+"g": "act",
+"n": "Rambus",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RH": {
+"i": "",
+"g": "act",
+"n": "RH",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RS": {
+"i": "",
+"g": "act",
+"n": "Reliance, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RYN": {
+"i": "",
+"g": "act",
+"n": "Rayonier",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RYAN": {
+"i": "",
+"g": "act",
+"n": "Ryan Specialty",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RNR": {
+"i": "",
+"g": "act",
+"n": "RenaissanceRe",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RGEN": {
+"i": "",
+"g": "act",
+"n": "Repligen",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RLI": {
+"i": "",
+"g": "act",
+"n": "RLI Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RIG": {
+"i": "",
+"g": "act",
+"n": "Transocean",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SAIA": {
+"i": "",
+"g": "act",
+"n": "Saia",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RGA": {
+"i": "",
+"g": "act",
+"n": "Reinsurance Group of America",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RPM": {
+"i": "",
+"g": "act",
+"n": "RPM International",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RRX": {
+"i": "",
+"g": "act",
+"n": "Regal Rexnord",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SANM": {
+"i": "",
+"g": "act",
+"n": "Sanmina Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RGLD": {
+"i": "",
+"g": "act",
+"n": "Royal Gold",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SCI": {
+"i": "",
+"g": "act",
+"n": "Service Corp Intl",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SARO": {
+"i": "",
+"g": "act",
+"n": "StandardAero",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SBRA": {
+"i": "",
+"g": "act",
+"n": "Sabra Health Care REIT",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SAIC": {
+"i": "",
+"g": "act",
+"n": "Science Applications Intl Corp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RRC": {
+"i": "",
+"g": "act",
+"n": "Range Resources",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SFM": {
+"i": "",
+"g": "act",
+"n": "Sprouts Farmers Market",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SF": {
+"i": "",
+"g": "act",
+"n": "Stifel",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SIRI": {
+"i": "",
+"g": "act",
+"n": "SiriusXM",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SR": {
+"i": "",
+"g": "act",
+"n": "Spire",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SGI": {
+"i": "",
+"g": "act",
+"n": "Somnigroup International",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SMTC": {
+"i": "",
+"g": "act",
+"n": "Semtech",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SHC": {
+"i": "",
+"g": "act",
+"n": "Sotera Health",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SLAB": {
+"i": "",
+"g": "act",
+"n": "Silicon Labs",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SLGN": {
+"i": "",
+"g": "act",
+"n": "Silgan Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SITM": {
+"i": "",
+"g": "act",
+"n": "SiTime",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SON": {
+"i": "",
+"g": "act",
+"n": "Sonoco",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SLM": {
+"i": "",
+"g": "act",
+"n": "SLM Corp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SEIC": {
+"i": "",
+"g": "act",
+"n": "SEI Investments Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SOLS": {
+"i": "",
+"g": "act",
+"n": "Solstice Advanced Materials",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SSD": {
+"i": "",
+"g": "act",
+"n": "Simpson Manufacturing",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SSB": {
+"i": "",
+"g": "act",
+"n": "South State Bank",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SIGI": {
+"i": "",
+"g": "act",
+"n": "Selective Insurance Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SPXC": {
+"i": "",
+"g": "act",
+"n": "SPX Technologies",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SNX": {
+"i": "",
+"g": "act",
+"n": "TD Synnex",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SMG": {
+"i": "",
+"g": "act",
+"n": "Scotts Miracle-Gro Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"STAG": {
+"i": "",
+"g": "act",
+"n": "STAG Industrial",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TKR": {
+"i": "",
+"g": "act",
+"n": "Timken",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SSNC": {
+"i": "",
+"g": "act",
+"n": "SS&C Technologies",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SUI": {
+"i": "",
+"g": "act",
+"n": "Sun Communities",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SYNA": {
+"i": "",
+"g": "act",
+"n": "Synaptics",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"STRL": {
+"i": "",
+"g": "act",
+"n": "Sterling Infrastructure",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TOL": {
+"i": "",
+"g": "act",
+"n": "Toll Brothers",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SWX": {
+"i": "",
+"g": "act",
+"n": "Southwest Gas Corp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"STWD": {
+"i": "",
+"g": "act",
+"n": "Starwood Property Trust",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ST": {
+"i": "",
+"g": "act",
+"n": "Sensata Technologies",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TEX": {
+"i": "",
+"g": "act",
+"n": "Terex",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TRU": {
+"i": "",
+"g": "act",
+"n": "TransUnion",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"THC": {
+"i": "",
+"g": "act",
+"n": "Tenet Health",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TGTX": {
+"i": "",
+"g": "act",
+"n": "TG Therapeutics",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TLN": {
+"i": "",
+"g": "act",
+"n": "Talen Energy",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"THG": {
+"i": "",
+"g": "act",
+"n": "Hanover Insurance",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TREX": {
+"i": "",
+"g": "act",
+"n": "Trex",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TOST": {
+"i": "",
+"g": "act",
+"n": "Toast",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"THO": {
+"i": "",
+"g": "act",
+"n": "Thor Industries",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TNL": {
+"i": "",
+"g": "act",
+"n": "Travel + Leisure Co.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TXCP": {
+"i": "",
+"g": "act",
+"n": "Texas Capital Bancshares[35]",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ULS": {
+"i": "",
+"g": "act",
+"n": "UL Solutions",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UFPI": {
+"i": "",
+"g": "act",
+"n": "UFP Industries",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TXNM": {
+"i": "",
+"g": "act",
+"n": "TXNM Energy",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TTC": {
+"i": "",
+"g": "act",
+"n": "Toro",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UGI": {
+"i": "",
+"g": "act",
+"n": "UGI Corp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UBSI": {
+"i": "",
+"g": "act",
+"n": "United Bankshares",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UTHR": {
+"i": "",
+"g": "act",
+"n": "United Therapeutics",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TTMI": {
+"i": "",
+"g": "act",
+"n": "TTM Technologies",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VFC": {
+"i": "",
+"g": "act",
+"n": "VF Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UNM": {
+"i": "",
+"g": "act",
+"n": "Unum",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VICR": {
+"i": "",
+"g": "act",
+"n": "Vicor Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VIAV": {
+"i": "",
+"g": "act",
+"n": "Viavi Solutions",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TTEK": {
+"i": "",
+"g": "act",
+"n": "Tetra Tech",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VMI": {
+"i": "",
+"g": "act",
+"n": "Valmont Industries",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VC": {
+"i": "",
+"g": "act",
+"n": "Visteon",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UMBF": {
+"i": "",
+"g": "act",
+"n": "UMB Financial Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VLY": {
+"i": "",
+"g": "act",
+"n": "Valley Bank",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"USFD": {
+"i": "",
+"g": "act",
+"n": "US Foods",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TXRH": {
+"i": "",
+"g": "act",
+"n": "Texas Roadhouse",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WFRD": {
+"i": "",
+"g": "act",
+"n": "Weatherford International",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WTFC": {
+"i": "",
+"g": "act",
+"n": "Wintrust Financial",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VVV": {
+"i": "",
+"g": "act",
+"n": "Valvoline",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WEX": {
+"i": "",
+"g": "act",
+"n": "WEX Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VNT": {
+"i": "",
+"g": "act",
+"n": "Vontier",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WLK": {
+"i": "",
+"g": "act",
+"n": "Westlake Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VOYA": {
+"i": "",
+"g": "act",
+"n": "Voya Financial",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WSO": {
+"i": "",
+"g": "act",
+"n": "Watsco",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WTRG": {
+"i": "",
+"g": "act",
+"n": "Essential Utilities",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WAL": {
+"i": "",
+"g": "act",
+"n": "Western Alliance Bancorporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WPC": {
+"i": "",
+"g": "act",
+"n": "W. P. Carey",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VNOM": {
+"i": "",
+"g": "act",
+"n": "Viper Energy",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WMS": {
+"i": "",
+"g": "act",
+"n": "Advanced Drainage Systems",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WCC": {
+"i": "",
+"g": "act",
+"n": "WESCO International",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WING": {
+"i": "",
+"g": "act",
+"n": "Wingstop",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VNO": {
+"i": "",
+"g": "act",
+"n": "Vornado Realty Trust",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WMG": {
+"i": "",
+"g": "act",
+"n": "Warner Music Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WTS": {
+"i": "",
+"g": "act",
+"n": "Watts Water Technologies",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WH": {
+"i": "",
+"g": "act",
+"n": "Wyndham Hotels & Resorts",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WWD": {
+"i": "",
+"g": "act",
+"n": "Woodward, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"XPO": {
+"i": "",
+"g": "act",
+"n": "XPO, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ZION": {
+"i": "",
+"g": "act",
+"n": "Zions Bancorporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"XRAY": {
+"i": "",
+"g": "act",
+"n": "Dentsply Sirona",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AAMI": {
+"i": "",
+"g": "act",
+"n": "Acadian Asset Management Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ACAD": {
+"i": "",
+"g": "act",
+"n": "Acadia Pharmaceuticals",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"YETI": {
+"i": "",
+"g": "act",
+"n": "Yeti Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ACIW": {
+"i": "",
+"g": "act",
+"n": "ACI Worldwide",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ADIG": {
+"i": "",
+"g": "act",
+"n": "ADI Global Distribution",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ACT": {
+"i": "",
+"g": "act",
+"n": "Enact Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AAT": {
+"i": "",
+"g": "act",
+"n": "American Assets Trust",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AAP": {
+"i": "",
+"g": "act",
+"n": "Advance Auto Parts, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ACMR": {
+"i": "",
+"g": "act",
+"n": "ACM Research, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ABG": {
+"i": "",
+"g": "act",
+"n": "Asbury Automotive Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ACLS": {
+"i": "",
+"g": "act",
+"n": "Axcelis Technologies, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ADAM": {
+"i": "",
+"g": "act",
+"n": "Adamas Trust, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ABM": {
+"i": "",
+"g": "act",
+"n": "ABM Industries, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ACHC": {
+"i": "",
+"g": "act",
+"n": "Acadia Healthcare",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ADMA": {
+"i": "",
+"g": "act",
+"n": "ADMA Biologics, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ABCB": {
+"i": "",
+"g": "act",
+"n": "Ameris Bancorp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ADEA": {
+"i": "",
+"g": "act",
+"n": "Adeia, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ADT": {
+"i": "",
+"g": "act",
+"n": "ADT Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AGX": {
+"i": "",
+"g": "act",
+"n": "Argan, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AEO": {
+"i": "",
+"g": "act",
+"n": "American Eagle Outfitters",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ALHC": {
+"i": "",
+"g": "act",
+"n": "Alignment Healthcare, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AGNT": {
+"i": "",
+"g": "act",
+"n": "eXp World Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AIN": {
+"i": "",
+"g": "act",
+"n": "Albany International Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ALGT": {
+"i": "",
+"g": "act",
+"n": "Allegiant Travel Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AGO": {
+"i": "",
+"g": "act",
+"n": "Assured Guaranty Ltd.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ALRM": {
+"i": "",
+"g": "act",
+"n": "Alarm.Com, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ALG": {
+"i": "",
+"g": "act",
+"n": "Alamo Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AKR": {
+"i": "",
+"g": "act",
+"n": "Acadia Realty Trust",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ADUS": {
+"i": "",
+"g": "act",
+"n": "Addus HomeCare Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ADNT": {
+"i": "",
+"g": "act",
+"n": "Adient",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ALKS": {
+"i": "",
+"g": "act",
+"n": "Alkermes plc",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AIR": {
+"i": "",
+"g": "act",
+"n": "AAR Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AHCO": {
+"i": "",
+"g": "act",
+"n": "AdaptHealth Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AGYS": {
+"i": "",
+"g": "act",
+"n": "Agilysys, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AESI": {
+"i": "",
+"g": "act",
+"n": "Atlas Energy Solutions, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AMPH": {
+"i": "",
+"g": "act",
+"n": "Amphstar Pharmaceuticals, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AMN": {
+"i": "",
+"g": "act",
+"n": "Amn Healthcare Services, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AMRX": {
+"i": "",
+"g": "act",
+"n": "Amneal Pharmaceuticals",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AMR": {
+"i": "",
+"g": "act",
+"n": "Alpha Metallurgical Resources, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AMSF": {
+"i": "",
+"g": "act",
+"n": "Amerisafe, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AOSL": {
+"i": "",
+"g": "act",
+"n": "Alpha and Omega Semiconductor, Ltd.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ATMU": {
+"i": "",
+"g": "act",
+"n": "Atmus Filtration Technologies Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AORT": {
+"i": "",
+"g": "act",
+"n": "Artivion",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ASTH": {
+"i": "",
+"g": "act",
+"n": "Astrana Health, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ANIP": {
+"i": "",
+"g": "act",
+"n": "ANI Pharmaceuticals, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"APLE": {
+"i": "",
+"g": "act",
+"n": "Apple Hospitality REIT, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AMTM": {
+"i": "",
+"g": "act",
+"n": "Amentum",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ARLO": {
+"i": "",
+"g": "act",
+"n": "Arlo Technologies",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AROC": {
+"i": "",
+"g": "act",
+"n": "Archrock, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ASTE": {
+"i": "",
+"g": "act",
+"n": "Astec Industries, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ANDE": {
+"i": "",
+"g": "act",
+"n": "The Andersons, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ASO": {
+"i": "",
+"g": "act",
+"n": "Academy Sports + Outdoors",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"APOG": {
+"i": "",
+"g": "act",
+"n": "Apogee Enterprises, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ARCB": {
+"i": "",
+"g": "act",
+"n": "ArcBest Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ARR": {
+"i": "",
+"g": "act",
+"n": "Armour Residential REIT",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ATEN": {
+"i": "",
+"g": "act",
+"n": "A10 Networks, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"APAM": {
+"i": "",
+"g": "act",
+"n": "Artisan Partners Asset Management, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AWI": {
+"i": "",
+"g": "act",
+"n": "Armstrong World Industries, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BANF": {
+"i": "",
+"g": "act",
+"n": "Bancfirst Corp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BCC": {
+"i": "",
+"g": "act",
+"n": "Boise Cascade",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AZTA": {
+"i": "",
+"g": "act",
+"n": "Azenta, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BFH": {
+"i": "",
+"g": "act",
+"n": "Bread Financial Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AX": {
+"i": "",
+"g": "act",
+"n": "Axos Financial, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BFAM": {
+"i": "",
+"g": "act",
+"n": "Bright Horizons Family Solutions Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BANR": {
+"i": "",
+"g": "act",
+"n": "Banner Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AUB": {
+"i": "",
+"g": "act",
+"n": "Atlantic Union Bankshares, Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AWR": {
+"i": "",
+"g": "act",
+"n": "American States Water Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BFS": {
+"i": "",
+"g": "act",
+"n": "Saul Centers, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BBT": {
+"i": "",
+"g": "act",
+"n": "Beacon Financial Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BGC": {
+"i": "",
+"g": "act",
+"n": "BGC Group, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AVA": {
+"i": "",
+"g": "act",
+"n": "Avista Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AVPT": {
+"i": "",
+"g": "act",
+"n": "AvePoint",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BHE": {
+"i": "",
+"g": "act",
+"n": "Benchmark Electronics, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AZZ": {
+"i": "",
+"g": "act",
+"n": "AZZ, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BANC": {
+"i": "",
+"g": "act",
+"n": "Banc Of California, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BJRI": {
+"i": "",
+"g": "act",
+"n": "BJ's Restaurants, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BCPC": {
+"i": "",
+"g": "act",
+"n": "Balchem Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BL": {
+"i": "",
+"g": "act",
+"n": "BlackLine Systems, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BOOT": {
+"i": "",
+"g": "act",
+"n": "Boot Barn Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BRC": {
+"i": "",
+"g": "act",
+"n": "Brady Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BNL": {
+"i": "",
+"g": "act",
+"n": "Broadstone Net Lease, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BLKB": {
+"i": "",
+"g": "act",
+"n": "Blackbaud",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BMI": {
+"i": "",
+"g": "act",
+"n": "Badger Meter, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BKE": {
+"i": "",
+"g": "act",
+"n": "The Buckle, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BXMT": {
+"i": "",
+"g": "act",
+"n": "Blackstone Mortgage Trust, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BTU": {
+"i": "",
+"g": "act",
+"n": "Peabody Energy, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CALM": {
+"i": "",
+"g": "act",
+"n": "Cal-Maine Foods, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BOX": {
+"i": "",
+"g": "act",
+"n": "Box, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CAKE": {
+"i": "",
+"g": "act",
+"n": "The Cheesecake Factory, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CARG": {
+"i": "",
+"g": "act",
+"n": "CarGurus",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CAG": {
+"i": "",
+"g": "act",
+"n": "Conagra Brands",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CACC": {
+"i": "",
+"g": "act",
+"n": "Credit Acceptance",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CALX": {
+"i": "",
+"g": "act",
+"n": "Calix",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CASH": {
+"i": "",
+"g": "act",
+"n": "Pathward Financial, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CALY": {
+"i": "",
+"g": "act",
+"n": "Callaway Golf Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BOH": {
+"i": "",
+"g": "act",
+"n": "Bank of Hawaii",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BKU": {
+"i": "",
+"g": "act",
+"n": "BankUnited, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CCOI": {
+"i": "",
+"g": "act",
+"n": "Cogent Communications Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CBRL": {
+"i": "",
+"g": "act",
+"n": "Cracker Barrel",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CERT": {
+"i": "",
+"g": "act",
+"n": "Certara, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CFFN": {
+"i": "",
+"g": "act",
+"n": "Capitol Federal Savings Bank",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CNR": {
+"i": "",
+"g": "act",
+"n": "Core Natural Resources, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CLSK": {
+"i": "",
+"g": "act",
+"n": "CleanSpark, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CATY": {
+"i": "",
+"g": "act",
+"n": "Cathay General Bancorp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CNK": {
+"i": "",
+"g": "act",
+"n": "Cinemark Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CNXC": {
+"i": "",
+"g": "act",
+"n": "Concentrix",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CC": {
+"i": "",
+"g": "act",
+"n": "Chemours",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CNS": {
+"i": "",
+"g": "act",
+"n": "Cohen & Steers, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CBU": {
+"i": "",
+"g": "act",
+"n": "Community Bank System, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CNMD": {
+"i": "",
+"g": "act",
+"n": "CONMED Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CENTA": {
+"i": "",
+"g": "act",
+"n": "Central Garden & Pet Company (Class A)",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CHCO": {
+"i": "",
+"g": "act",
+"n": "City Holding Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CENT": {
+"i": "",
+"g": "act",
+"n": "Central Garden & Pet Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CCS": {
+"i": "",
+"g": "act",
+"n": "Century Communities, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CHEF": {
+"i": "",
+"g": "act",
+"n": "Chefs' Warehouse, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CENX": {
+"i": "",
+"g": "act",
+"n": "Century Aluminum Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CE": {
+"i": "",
+"g": "act",
+"n": "Celanese",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"COLL": {
+"i": "",
+"g": "act",
+"n": "Collegium Pharmaceutical, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CNXN": {
+"i": "",
+"g": "act",
+"n": "PC Connection, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CRVL": {
+"i": "",
+"g": "act",
+"n": "CorVel Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CRI": {
+"i": "",
+"g": "act",
+"n": "Carter's, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"COCO": {
+"i": "",
+"g": "act",
+"n": "The Vita Coco Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CRC": {
+"i": "",
+"g": "act",
+"n": "California Resources Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CPK": {
+"i": "",
+"g": "act",
+"n": "Chesapeake Utilities Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CRSR": {
+"i": "",
+"g": "act",
+"n": "Corsair Gaming",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CON": {
+"i": "",
+"g": "act",
+"n": "Concentra Group Holdings Parent, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CTS": {
+"i": "",
+"g": "act",
+"n": "CTS Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CRK": {
+"i": "",
+"g": "act",
+"n": "Comstock Resources, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CPF": {
+"i": "",
+"g": "act",
+"n": "Central Pacific Financial Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CURB": {
+"i": "",
+"g": "act",
+"n": "Curbline Properties Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CSW": {
+"i": "",
+"g": "act",
+"n": "CSW Industrials, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CVBF": {
+"i": "",
+"g": "act",
+"n": "CVB Financial Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CSR": {
+"i": "",
+"g": "act",
+"n": "Centerspace Trust",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CRGY": {
+"i": "",
+"g": "act",
+"n": "Crescent Energy Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"COHU": {
+"i": "",
+"g": "act",
+"n": "Cohu, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CPB": {
+"i": "",
+"g": "act",
+"n": "The Campbell's Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CUBI": {
+"i": "",
+"g": "act",
+"n": "Customers Bancorp, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CWT": {
+"i": "",
+"g": "act",
+"n": "California Water Service Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CVI": {
+"i": "",
+"g": "act",
+"n": "CVR Energy, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CVCO": {
+"i": "",
+"g": "act",
+"n": "Cavco Industries, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CWK": {
+"i": "",
+"g": "act",
+"n": "Cushman & Wakefield plc",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CWEN": {
+"i": "",
+"g": "act",
+"n": "Clearway Energy, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DAN": {
+"i": "",
+"g": "act",
+"n": "Dana Incorporated",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CXM": {
+"i": "",
+"g": "act",
+"n": "Sprinklr, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DAVE": {
+"i": "",
+"g": "act",
+"n": "Dave, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CWST": {
+"i": "",
+"g": "act",
+"n": "Casella Waste Systems, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CZR": {
+"i": "",
+"g": "act",
+"n": "Caesars Entertainment",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DBD": {
+"i": "",
+"g": "act",
+"n": "Diebold Nixdorf",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CXW": {
+"i": "",
+"g": "act",
+"n": "CoreCivic",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DFH": {
+"i": "",
+"g": "act",
+"n": "Dream Finders Homes, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DCH": {
+"i": "",
+"g": "act",
+"n": "Dauch Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DFIN": {
+"i": "",
+"g": "act",
+"n": "Donnelley Financial Solutions, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CVSA": {
+"i": "",
+"g": "act",
+"n": "Covista Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DEI": {
+"i": "",
+"g": "act",
+"n": "Douglas Emmett",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DCOM": {
+"i": "",
+"g": "act",
+"n": "Dime Community Bancshares, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DEA": {
+"i": "",
+"g": "act",
+"n": "Easterly Government Properties, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DGII": {
+"i": "",
+"g": "act",
+"n": "Digi International Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DXC": {
+"i": "",
+"g": "act",
+"n": "DXC Technology",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DRH": {
+"i": "",
+"g": "act",
+"n": "DiamondRock Hospitality Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ECPG": {
+"i": "",
+"g": "act",
+"n": "Encore Capital Group, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DMC": {
+"i": "",
+"g": "act",
+"n": "Del Monte Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DORM": {
+"i": "",
+"g": "act",
+"n": "Dorman Products, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DLX": {
+"i": "",
+"g": "act",
+"n": "Deluxe Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EMN": {
+"i": "",
+"g": "act",
+"n": "Eastman Chemical Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DIOD": {
+"i": "",
+"g": "act",
+"n": "Diodes Incorporated",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ENPH": {
+"i": "",
+"g": "act",
+"n": "Enphase Energy",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EFC": {
+"i": "",
+"g": "act",
+"n": "Ellington Financial, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ENR": {
+"i": "",
+"g": "act",
+"n": "Energizer",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EIG": {
+"i": "",
+"g": "act",
+"n": "Employers Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ECG": {
+"i": "",
+"g": "act",
+"n": "Everus Construction Group, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DXPE": {
+"i": "",
+"g": "act",
+"n": "DXP Enterprises, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ENOV": {
+"i": "",
+"g": "act",
+"n": "Enovis",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EFOR": {
+"i": "",
+"g": "act",
+"n": "Everforth Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DNOW": {
+"i": "",
+"g": "act",
+"n": "NOW Inc",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EBC": {
+"i": "",
+"g": "act",
+"n": "Eastern Bankshares, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EGBN": {
+"i": "",
+"g": "act",
+"n": "Eagle Bancorp Inc",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FBNC": {
+"i": "",
+"g": "act",
+"n": "First Bancorp (Southern Pines NC)",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ESE": {
+"i": "",
+"g": "act",
+"n": "ESCO Technologies Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EPRT": {
+"i": "",
+"g": "act",
+"n": "Essential Properties Realty Trust, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EPAC": {
+"i": "",
+"g": "act",
+"n": "Enerpac Tool Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ESI": {
+"i": "",
+"g": "act",
+"n": "Element Solutions",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FCF": {
+"i": "",
+"g": "act",
+"n": "First Commonwealth Financial, Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ETSY": {
+"i": "",
+"g": "act",
+"n": "Etsy",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FBP": {
+"i": "",
+"g": "act",
+"n": "First BanCorp (Puerto Rico)",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EZPW": {
+"i": "",
+"g": "act",
+"n": "EZCORP, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FBK": {
+"i": "",
+"g": "act",
+"n": "FB Financial Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EPAM": {
+"i": "",
+"g": "act",
+"n": "EPAM Systems",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FELE": {
+"i": "",
+"g": "act",
+"n": "Franklin Electric",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EPC": {
+"i": "",
+"g": "act",
+"n": "Edgewell Personal Care",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EVTC": {
+"i": "",
+"g": "act",
+"n": "EVERTEC, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FCPT": {
+"i": "",
+"g": "act",
+"n": "Four Corners Property Trust, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EXTR": {
+"i": "",
+"g": "act",
+"n": "Extreme Networks, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FA": {
+"i": "",
+"g": "act",
+"n": "First Advantage Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ENVA": {
+"i": "",
+"g": "act",
+"n": "Enova International, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FBRT": {
+"i": "",
+"g": "act",
+"n": "Franklin BSP Realty Trust, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"EYE": {
+"i": "",
+"g": "act",
+"n": "National Vision Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FLO": {
+"i": "",
+"g": "act",
+"n": "Flowers Foods",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FTRE": {
+"i": "",
+"g": "act",
+"n": "Fortrea",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FSS": {
+"i": "",
+"g": "act",
+"n": "Federal Signal Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FIBK": {
+"i": "",
+"g": "act",
+"n": "First Interstate BancSystem, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FG": {
+"i": "",
+"g": "act",
+"n": "F&G Annuities & Life, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GFF": {
+"i": "",
+"g": "act",
+"n": "Griffon Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FHB": {
+"i": "",
+"g": "act",
+"n": "First Hawaiian, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FFBC": {
+"i": "",
+"g": "act",
+"n": "First Financial Bancorp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FIZZ": {
+"i": "",
+"g": "act",
+"n": "National Beverage Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FUL": {
+"i": "",
+"g": "act",
+"n": "H.B. Fuller Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GBX": {
+"i": "",
+"g": "act",
+"n": "The Greenbrier Companies, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FOXF": {
+"i": "",
+"g": "act",
+"n": "Fox Factory",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FMC": {
+"i": "",
+"g": "act",
+"n": "FMC Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GEO": {
+"i": "",
+"g": "act",
+"n": "GEO Group, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FRSH": {
+"i": "",
+"g": "act",
+"n": "Freshworks",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FULT": {
+"i": "",
+"g": "act",
+"n": "Fulton Financial Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FUN": {
+"i": "",
+"g": "act",
+"n": "Six Flags",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FRPT": {
+"i": "",
+"g": "act",
+"n": "Freshpet",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FIVN": {
+"i": "",
+"g": "act",
+"n": "Five9, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FTDR": {
+"i": "",
+"g": "act",
+"n": "Frontdoor, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GIII": {
+"i": "",
+"g": "act",
+"n": "G-III Apparel Group, Ltd.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GTES": {
+"i": "",
+"g": "act",
+"n": "Gates Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GRBK": {
+"i": "",
+"g": "act",
+"n": "Green Brick Partners, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GNW": {
+"i": "",
+"g": "act",
+"n": "Genworth Financial, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GO": {
+"i": "",
+"g": "act",
+"n": "Grocery Outlet",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GNL": {
+"i": "",
+"g": "act",
+"n": "Global Net Lease, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GPI": {
+"i": "",
+"g": "act",
+"n": "Group 1 Automotive, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GVA": {
+"i": "",
+"g": "act",
+"n": "Granite Construction, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GSHD": {
+"i": "",
+"g": "act",
+"n": "Goosehead Insurance, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GTM": {
+"i": "",
+"g": "act",
+"n": "ZoomInfo",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GTY": {
+"i": "",
+"g": "act",
+"n": "Getty Realty Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HASI": {
+"i": "",
+"g": "act",
+"n": "Hannon Armstrong Sustainable Infrastructure Capital, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GPOR": {
+"i": "",
+"g": "act",
+"n": "Gulfport Energy Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HAFC": {
+"i": "",
+"g": "act",
+"n": "Hanmi Financial Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HCC": {
+"i": "",
+"g": "act",
+"n": "Warrior Met Coal, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HCSG": {
+"i": "",
+"g": "act",
+"n": "Healthcare Services Group, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HCI": {
+"i": "",
+"g": "act",
+"n": "HCI Group, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GOLF": {
+"i": "",
+"g": "act",
+"n": "Acushnet Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HAYW": {
+"i": "",
+"g": "act",
+"n": "Hayward Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GT": {
+"i": "",
+"g": "act",
+"n": "Goodyear Tire and Rubber Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HLIT": {
+"i": "",
+"g": "act",
+"n": "Harmonic Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HIW": {
+"i": "",
+"g": "act",
+"n": "Highwoods Properties",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HNI": {
+"i": "",
+"g": "act",
+"n": "HNI Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HMN": {
+"i": "",
+"g": "act",
+"n": "Horace Mann Educators Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HFWA": {
+"i": "",
+"g": "act",
+"n": "Heritage Financial Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HTH": {
+"i": "",
+"g": "act",
+"n": "Hilltop Holdings Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HHH": {
+"i": "",
+"g": "act",
+"n": "Howard Hughes Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HE": {
+"i": "",
+"g": "act",
+"n": "Hawaiian Electric Industries, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HTO": {
+"i": "",
+"g": "act",
+"n": "H2O America",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HRMY": {
+"i": "",
+"g": "act",
+"n": "Harmony Biosciences Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HTLD": {
+"i": "",
+"g": "act",
+"n": "Heartland Express, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HUBG": {
+"i": "",
+"g": "act",
+"n": "Hub Group, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HP": {
+"i": "",
+"g": "act",
+"n": "Helmerich & Payne, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"IART": {
+"i": "",
+"g": "act",
+"n": "Integra Lifesciences Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HOPE": {
+"i": "",
+"g": "act",
+"n": "Hope Bancorp, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HURN": {
+"i": "",
+"g": "act",
+"n": "Huron Consulting Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HWKN": {
+"i": "",
+"g": "act",
+"n": "Hawkins, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HSTM": {
+"i": "",
+"g": "act",
+"n": "HealthStream, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"IIPR": {
+"i": "",
+"g": "act",
+"n": "Innovative Industrial Properties, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ITRI": {
+"i": "",
+"g": "act",
+"n": "Itron, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"IBP": {
+"i": "",
+"g": "act",
+"n": "Installed Building Products, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ICHR": {
+"i": "",
+"g": "act",
+"n": "Ichor Holdings, Ltd.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ICUI": {
+"i": "",
+"g": "act",
+"n": "ICU Medical",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"JBLU": {
+"i": "",
+"g": "act",
+"n": "JetBlue",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"IPAR": {
+"i": "",
+"g": "act",
+"n": "Inter Parfums, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"INSP": {
+"i": "",
+"g": "act",
+"n": "Inspire Medical Systems, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"INDB": {
+"i": "",
+"g": "act",
+"n": "Independent Bank Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"INVA": {
+"i": "",
+"g": "act",
+"n": "Innoviva, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"INSW": {
+"i": "",
+"g": "act",
+"n": "International Seaways, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"JBGS": {
+"i": "",
+"g": "act",
+"n": "JBG Smith",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"INGM": {
+"i": "",
+"g": "act",
+"n": "Ingram Micro Holding Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"IOSP": {
+"i": "",
+"g": "act",
+"n": "Innospec, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"JBSS": {
+"i": "",
+"g": "act",
+"n": "John B. Sanfilippo & Son, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"IVT": {
+"i": "",
+"g": "act",
+"n": "InvenTrust Properties",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"INVX": {
+"i": "",
+"g": "act",
+"n": "Innovex International, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"JJSF": {
+"i": "",
+"g": "act",
+"n": "J&J Snack Foods Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"IRDM": {
+"i": "",
+"g": "act",
+"n": "Iridium Communications",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KAI": {
+"i": "",
+"g": "act",
+"n": "Kadant Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"JOE": {
+"i": "",
+"g": "act",
+"n": "St. Joe Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KNTK": {
+"i": "",
+"g": "act",
+"n": "Kinetik Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KLIC": {
+"i": "",
+"g": "act",
+"n": "Kulicke and Soffa Industries, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KMT": {
+"i": "",
+"g": "act",
+"n": "Kennametal",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KMX": {
+"i": "",
+"g": "act",
+"n": "CarMax, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KALU": {
+"i": "",
+"g": "act",
+"n": "Kaiser Aluminum Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KMPR": {
+"i": "",
+"g": "act",
+"n": "Kemper Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KFY": {
+"i": "",
+"g": "act",
+"n": "Korn/Ferry International",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"JXN": {
+"i": "",
+"g": "act",
+"n": "Jackson Financial, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KGS": {
+"i": "",
+"g": "act",
+"n": "Kodiak Gas Services, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KN": {
+"i": "",
+"g": "act",
+"n": "Knowles Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KRMN": {
+"i": "",
+"g": "act",
+"n": "Karman Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KSS": {
+"i": "",
+"g": "act",
+"n": "Kohl's Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LBRT": {
+"i": "",
+"g": "act",
+"n": "Liberty Energy, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LAUR": {
+"i": "",
+"g": "act",
+"n": "Laureate Education, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KTB": {
+"i": "",
+"g": "act",
+"n": "Kontoor Brands",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KOP": {
+"i": "",
+"g": "act",
+"n": "Koppers Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KWR": {
+"i": "",
+"g": "act",
+"n": "Quaker Chemical Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LAZ": {
+"i": "",
+"g": "act",
+"n": "Lazard",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LKQ": {
+"i": "",
+"g": "act",
+"n": "LKQ Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LGND": {
+"i": "",
+"g": "act",
+"n": "Ligand Pharmaceuticals, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LCII": {
+"i": "",
+"g": "act",
+"n": "LCI Industries",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LEU": {
+"i": "",
+"g": "act",
+"n": "Centrus Energy Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LFST": {
+"i": "",
+"g": "act",
+"n": "Lifestance Health",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LNC": {
+"i": "",
+"g": "act",
+"n": "Lincoln Financial",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LTC": {
+"i": "",
+"g": "act",
+"n": "LTC Properties, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LGIH": {
+"i": "",
+"g": "act",
+"n": "LGI Homes",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LKFN": {
+"i": "",
+"g": "act",
+"n": "Lakeland Financial",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LQDT": {
+"i": "",
+"g": "act",
+"n": "Liquidity Services, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LMAT": {
+"i": "",
+"g": "act",
+"n": "LeMaitre Vascular",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LIF": {
+"i": "",
+"g": "act",
+"n": "Life360",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LOAR": {
+"i": "",
+"g": "act",
+"n": "Loar Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LNN": {
+"i": "",
+"g": "act",
+"n": "Lindsay Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LQDA": {
+"i": "",
+"g": "act",
+"n": "Liquidia Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LW": {
+"i": "",
+"g": "act",
+"n": "Lamb Weston",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LRN": {
+"i": "",
+"g": "act",
+"n": "Stride, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LPG": {
+"i": "",
+"g": "act",
+"n": "Dorian LPG Ltd.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LYFT": {
+"i": "",
+"g": "act",
+"n": "Lyft, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LUMN": {
+"i": "",
+"g": "act",
+"n": "Lumen Technologies",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MAC": {
+"i": "",
+"g": "act",
+"n": "Macerich",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MAN": {
+"i": "",
+"g": "act",
+"n": "ManpowerGroup",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LZ": {
+"i": "",
+"g": "act",
+"n": "LegalZoom.com, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MARA": {
+"i": "",
+"g": "act",
+"n": "MARA Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MBC": {
+"i": "",
+"g": "act",
+"n": "MasterBrand, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MC": {
+"i": "",
+"g": "act",
+"n": "Moelis & Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MGEE": {
+"i": "",
+"g": "act",
+"n": "MGE Energy, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MATX": {
+"i": "",
+"g": "act",
+"n": "Matson, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MFP": {
+"i": "",
+"g": "act",
+"n": "Midera Food Processing, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MCRI": {
+"i": "",
+"g": "act",
+"n": "Monarch Casino & Resort, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MBGL": {
+"i": "",
+"g": "act",
+"n": "Mobility Global, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MATW": {
+"i": "",
+"g": "act",
+"n": "Matthews International Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MBIN": {
+"i": "",
+"g": "act",
+"n": "Merchants Bancorp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MDU": {
+"i": "",
+"g": "act",
+"n": "MDU Resources Group, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MCY": {
+"i": "",
+"g": "act",
+"n": "Mercury General",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MGY": {
+"i": "",
+"g": "act",
+"n": "Magnolia Oil & Gas, Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LZB": {
+"i": "",
+"g": "act",
+"n": "La-Z-Boy, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MD": {
+"i": "",
+"g": "act",
+"n": "Pediatrix Medical Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MGRC": {
+"i": "",
+"g": "act",
+"n": "McGrath RentCorp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MHK": {
+"i": "",
+"g": "act",
+"n": "Mohawk Industries",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MPT": {
+"i": "",
+"g": "act",
+"n": "Medical Properties Trust",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MKTX": {
+"i": "",
+"g": "act",
+"n": "MarketAxess",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MIR": {
+"i": "",
+"g": "act",
+"n": "Mirion Technologies, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MRTN": {
+"i": "",
+"g": "act",
+"n": "Marten Transport, Ltd.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MMSI": {
+"i": "",
+"g": "act",
+"n": "Merit Medical Systems, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MMI": {
+"i": "",
+"g": "act",
+"n": "Marcus & Millichap, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MHO": {
+"i": "",
+"g": "act",
+"n": "M/I Homes, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MSEX": {
+"i": "",
+"g": "act",
+"n": "Middlesex Water Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MTH": {
+"i": "",
+"g": "act",
+"n": "Meritage Homes Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MLKN": {
+"i": "",
+"g": "act",
+"n": "MillerKnoll, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MTUS": {
+"i": "",
+"g": "act",
+"n": "Metallus Inc",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MXL": {
+"i": "",
+"g": "act",
+"n": "MaxLinear, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MTX": {
+"i": "",
+"g": "act",
+"n": "Minerals Technologies",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MWA": {
+"i": "",
+"g": "act",
+"n": "Mueller Water Products",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MSGK": {
+"i": "",
+"g": "act",
+"n": "MSG Knickerbockers Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MRP": {
+"i": "",
+"g": "act",
+"n": "Millrose Properties, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MTRN": {
+"i": "",
+"g": "act",
+"n": "Materion Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MTCH": {
+"i": "",
+"g": "act",
+"n": "Match Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MSGR": {
+"i": "",
+"g": "act",
+"n": "MSG Rangers Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MRCY": {
+"i": "",
+"g": "act",
+"n": "Mercury Systems",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NBTB": {
+"i": "",
+"g": "act",
+"n": "NBT Bancorp, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NAVI": {
+"i": "",
+"g": "act",
+"n": "Navient",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NMIH": {
+"i": "",
+"g": "act",
+"n": "NMI Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NEOG": {
+"i": "",
+"g": "act",
+"n": "Neogen",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NPK": {
+"i": "",
+"g": "act",
+"n": "National Presto Industries, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NGVT": {
+"i": "",
+"g": "act",
+"n": "Ingevity, Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NIC": {
+"i": "",
+"g": "act",
+"n": "Nicolet Bankshares",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NE": {
+"i": "",
+"g": "act",
+"n": "Noble Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NATL": {
+"i": "",
+"g": "act",
+"n": "NCR Atleos",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NBHC": {
+"i": "",
+"g": "act",
+"n": "National Bank Holdings Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NABL": {
+"i": "",
+"g": "act",
+"n": "N-able, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NHI": {
+"i": "",
+"g": "act",
+"n": "National Health Investors, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NOG": {
+"i": "",
+"g": "act",
+"n": "Northern Oil and Gas, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NHC": {
+"i": "",
+"g": "act",
+"n": "National Healthcare, Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NPO": {
+"i": "",
+"g": "act",
+"n": "EnPro Industries, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NSP": {
+"i": "",
+"g": "act",
+"n": "Insperity",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MYRG": {
+"i": "",
+"g": "act",
+"n": "MYR Group, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NSIT": {
+"i": "",
+"g": "act",
+"n": "Insight Enterprises, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NEO": {
+"i": "",
+"g": "act",
+"n": "NeoGenomics Laboratories, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NSSC": {
+"i": "",
+"g": "act",
+"n": "Napco Security Technologies",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OI": {
+"i": "",
+"g": "act",
+"n": "O-I Glass, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NWBI": {
+"i": "",
+"g": "act",
+"n": "Northwest Bancshares, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NXRT": {
+"i": "",
+"g": "act",
+"n": "NexPoint Residential Trust, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OSW": {
+"i": "",
+"g": "act",
+"n": "OneSpaWorld Holdings Limited",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NWL": {
+"i": "",
+"g": "act",
+"n": "Newell Brands",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NX": {
+"i": "",
+"g": "act",
+"n": "Quanex Building Products Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NTCT": {
+"i": "",
+"g": "act",
+"n": "NETSCOUT Systems, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NTST": {
+"i": "",
+"g": "act",
+"n": "NETSTREIT Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OII": {
+"i": "",
+"g": "act",
+"n": "Oceaneering International, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NWN": {
+"i": "",
+"g": "act",
+"n": "NW Natural",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OMCL": {
+"i": "",
+"g": "act",
+"n": "Omnicell",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OLN": {
+"i": "",
+"g": "act",
+"n": "Olin Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OFG": {
+"i": "",
+"g": "act",
+"n": "OFG Bancorp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OUT": {
+"i": "",
+"g": "act",
+"n": "Outfront Media",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PAHC": {
+"i": "",
+"g": "act",
+"n": "Phibro Animal Health",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OTTR": {
+"i": "",
+"g": "act",
+"n": "Otter Tail Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OPLN": {
+"i": "",
+"g": "act",
+"n": "OPENLANE, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OSIS": {
+"i": "",
+"g": "act",
+"n": "OSI Systems, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PARR": {
+"i": "",
+"g": "act",
+"n": "Par Pacific Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OGN": {
+"i": "",
+"g": "act",
+"n": "Organon & Co.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PBH": {
+"i": "",
+"g": "act",
+"n": "Prestige Consumer Healthcare",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PEB": {
+"i": "",
+"g": "act",
+"n": "Pebblebrook Hotel Trust",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PBI": {
+"i": "",
+"g": "act",
+"n": "Pitney Bowes, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PENN": {
+"i": "",
+"g": "act",
+"n": "Penn Entertainment",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PATK": {
+"i": "",
+"g": "act",
+"n": "Patrick Industries, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PLXS": {
+"i": "",
+"g": "act",
+"n": "Plexus Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PIPR": {
+"i": "",
+"g": "act",
+"n": "Piper Sandler Companies",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PAYO": {
+"i": "",
+"g": "act",
+"n": "Payoneer Global Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PECO": {
+"i": "",
+"g": "act",
+"n": "Phillips Edison & Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PDFS": {
+"i": "",
+"g": "act",
+"n": "PDF Solutions, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PLMR": {
+"i": "",
+"g": "act",
+"n": "Palomar Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PI": {
+"i": "",
+"g": "act",
+"n": "Impinj, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PENG": {
+"i": "",
+"g": "act",
+"n": "Penguin Solutions, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PFS": {
+"i": "",
+"g": "act",
+"n": "Provident Financial Services, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PFBC": {
+"i": "",
+"g": "act",
+"n": "Preferred Bank",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PHIN": {
+"i": "",
+"g": "act",
+"n": "PHINIA, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PLUS": {
+"i": "",
+"g": "act",
+"n": "ePlus, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PLAB": {
+"i": "",
+"g": "act",
+"n": "Photronics, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PGNY": {
+"i": "",
+"g": "act",
+"n": "Progyny, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PJT": {
+"i": "",
+"g": "act",
+"n": "PJT Partners, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PPLI": {
+"i": "",
+"g": "act",
+"n": "People Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"POWI": {
+"i": "",
+"g": "act",
+"n": "Power Integrations",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PRDO": {
+"i": "",
+"g": "act",
+"n": "Perdoceo Education Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PTON": {
+"i": "",
+"g": "act",
+"n": "Peloton Interactive, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PMT": {
+"i": "",
+"g": "act",
+"n": "PennyMac Mortgage Investment Trust",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PRSU": {
+"i": "",
+"g": "act",
+"n": "Pursuit Attractions & Hospitality, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PRGO": {
+"i": "",
+"g": "act",
+"n": "Perrigo",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PRLB": {
+"i": "",
+"g": "act",
+"n": "Protolabs",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PSMT": {
+"i": "",
+"g": "act",
+"n": "PriceSmart",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PRK": {
+"i": "",
+"g": "act",
+"n": "Park National Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"POWL": {
+"i": "",
+"g": "act",
+"n": "Powell Industries, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PRKS": {
+"i": "",
+"g": "act",
+"n": "United Parks & Resorts",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PTEN": {
+"i": "",
+"g": "act",
+"n": "Patterson-UTI Energy, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PTCT": {
+"i": "",
+"g": "act",
+"n": "PTC Therapeutics, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PRIM": {
+"i": "",
+"g": "act",
+"n": "Primoris Services Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"POOL": {
+"i": "",
+"g": "act",
+"n": "Pool Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PRVA": {
+"i": "",
+"g": "act",
+"n": "Privia Health Group, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PRG": {
+"i": "",
+"g": "act",
+"n": "PROG Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PRGS": {
+"i": "",
+"g": "act",
+"n": "Progress Software Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PTGX": {
+"i": "",
+"g": "act",
+"n": "Protagonist Therapeutics, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"QTWO": {
+"i": "",
+"g": "act",
+"n": "Q2 Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PZZA": {
+"i": "",
+"g": "act",
+"n": "Papa John's Pizza",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"QNST": {
+"i": "",
+"g": "act",
+"n": "QuinStreet, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RAL": {
+"i": "",
+"g": "act",
+"n": "Ralliant Corp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"REX": {
+"i": "",
+"g": "act",
+"n": "REX American Resources Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RDNT": {
+"i": "",
+"g": "act",
+"n": "RadNet, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RCUS": {
+"i": "",
+"g": "act",
+"n": "Arcus Biosciences, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RDN": {
+"i": "",
+"g": "act",
+"n": "Radian Group, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"REYN": {
+"i": "",
+"g": "act",
+"n": "Reynolds Consumer Products",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"QDEL": {
+"i": "",
+"g": "act",
+"n": "QuidelOrtho",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RNG": {
+"i": "",
+"g": "act",
+"n": "RingCentral, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RNST": {
+"i": "",
+"g": "act",
+"n": "Renasant Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RES": {
+"i": "",
+"g": "act",
+"n": "RPC, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ROAD": {
+"i": "",
+"g": "act",
+"n": "Construction Partners, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RELY": {
+"i": "",
+"g": "act",
+"n": "Remitly",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RITM": {
+"i": "",
+"g": "act",
+"n": "Rithm Capital",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RHP": {
+"i": "",
+"g": "act",
+"n": "Ryman Hospitality Properties",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ROCK": {
+"i": "",
+"g": "act",
+"n": "Gibraltar Industries, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"REZI": {
+"i": "",
+"g": "act",
+"n": "Resideo Technologies, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RHI": {
+"i": "",
+"g": "act",
+"n": "Robert Half",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RRR": {
+"i": "",
+"g": "act",
+"n": "Red Rock Resorts, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RUN": {
+"i": "",
+"g": "act",
+"n": "Sunrun",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RSI": {
+"i": "",
+"g": "act",
+"n": "Rush Street Interactive, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ROG": {
+"i": "",
+"g": "act",
+"n": "Rogers Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RUSHB": {
+"i": "",
+"g": "act",
+"n": "Rush Enterprises (Class B)",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SBSI": {
+"i": "",
+"g": "act",
+"n": "Southside Bancshares, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RXO": {
+"i": "",
+"g": "act",
+"n": "RXO, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SABR": {
+"i": "",
+"g": "act",
+"n": "Sabre",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SAFT": {
+"i": "",
+"g": "act",
+"n": "Safety Insurance Group, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SBH": {
+"i": "",
+"g": "act",
+"n": "Sally Beauty Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SAFE": {
+"i": "",
+"g": "act",
+"n": "Safehold, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SCSC": {
+"i": "",
+"g": "act",
+"n": "ScanSource, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SEDG": {
+"i": "",
+"g": "act",
+"n": "SolarEdge",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SEI": {
+"i": "",
+"g": "act",
+"n": "Solaris Energy Infrastructure, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SCHL": {
+"i": "",
+"g": "act",
+"n": "Scholastic Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SBCF": {
+"i": "",
+"g": "act",
+"n": "Seacoast Banking Corporation of Florida",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RUSHA": {
+"i": "",
+"g": "act",
+"n": "Rush Enterprises (Class A)",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SDGR": {
+"i": "",
+"g": "act",
+"n": "Schrödinger, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SAH": {
+"i": "",
+"g": "act",
+"n": "Sonic Automotive, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SCL": {
+"i": "",
+"g": "act",
+"n": "Stepan Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SHO": {
+"i": "",
+"g": "act",
+"n": "Sunstone Hotel Investors, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SHEN": {
+"i": "",
+"g": "act",
+"n": "Shenandoah Telecommunications Co",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SMP": {
+"i": "",
+"g": "act",
+"n": "Standard Motor Products, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SHAK": {
+"i": "",
+"g": "act",
+"n": "Shake Shack, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SNDR": {
+"i": "",
+"g": "act",
+"n": "Schneider National",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SKY": {
+"i": "",
+"g": "act",
+"n": "Champion Homes, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SIG": {
+"i": "",
+"g": "act",
+"n": "Signet Jewelers",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SKYW": {
+"i": "",
+"g": "act",
+"n": "SkyWest, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SMPL": {
+"i": "",
+"g": "act",
+"n": "Simply Good Foods Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SFNC": {
+"i": "",
+"g": "act",
+"n": "Simmons First National Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SHOO": {
+"i": "",
+"g": "act",
+"n": "Steven Madden, Ltd.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SLVM": {
+"i": "",
+"g": "act",
+"n": "Sylvamo Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SKT": {
+"i": "",
+"g": "act",
+"n": "Tanger Factory Outlet Centers, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SONO": {
+"i": "",
+"g": "act",
+"n": "Sonos, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SEZL": {
+"i": "",
+"g": "act",
+"n": "Sezzle",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SM": {
+"i": "",
+"g": "act",
+"n": "SM Energy Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SPHR": {
+"i": "",
+"g": "act",
+"n": "Sphere Entertainment",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SLG": {
+"i": "",
+"g": "act",
+"n": "SL Green Realty",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SFBS": {
+"i": "",
+"g": "act",
+"n": "ServisFirst Bancshares, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SNEX": {
+"i": "",
+"g": "act",
+"n": "StoneX Group Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SPNT": {
+"i": "",
+"g": "act",
+"n": "SiriusPoint Ltd.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SPSC": {
+"i": "",
+"g": "act",
+"n": "SPS Commerce, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"STC": {
+"i": "",
+"g": "act",
+"n": "Stewart Information Services Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"STBA": {
+"i": "",
+"g": "act",
+"n": "S&T Bancorp, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"STEP": {
+"i": "",
+"g": "act",
+"n": "StepStone Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TBBK": {
+"i": "",
+"g": "act",
+"n": "The Bancorp, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SRPT": {
+"i": "",
+"g": "act",
+"n": "Sarepta Therapeutics",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"STAA": {
+"i": "",
+"g": "act",
+"n": "STAAR Surgical Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SUPN": {
+"i": "",
+"g": "act",
+"n": "Supernus, Inc",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TALO": {
+"i": "",
+"g": "act",
+"n": "Talos Energy, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TENB": {
+"i": "",
+"g": "act",
+"n": "Tenable, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TDS": {
+"i": "",
+"g": "act",
+"n": "Telephone and Data Systems, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TFX": {
+"i": "",
+"g": "act",
+"n": "Teleflex",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"THRM": {
+"i": "",
+"g": "act",
+"n": "Gentherm Incorporated",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TDW": {
+"i": "",
+"g": "act",
+"n": "Tidewater, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TFIN": {
+"i": "",
+"g": "act",
+"n": "Triumph Bancorp, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SXI": {
+"i": "",
+"g": "act",
+"n": "Standex International Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"STRA": {
+"i": "",
+"g": "act",
+"n": "Strategic Education, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SXT": {
+"i": "",
+"g": "act",
+"n": "Sensient Technologies",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TDC": {
+"i": "",
+"g": "act",
+"n": "Teradata",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TNC": {
+"i": "",
+"g": "act",
+"n": "Tennant Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TRST": {
+"i": "",
+"g": "act",
+"n": "TrustCo Bank Corp NY",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TRNO": {
+"i": "",
+"g": "act",
+"n": "Terreno Realty Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TILE": {
+"i": "",
+"g": "act",
+"n": "Interface, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TPC": {
+"i": "",
+"g": "act",
+"n": "Tutor Perini Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TMDX": {
+"i": "",
+"g": "act",
+"n": "TransMedics Group, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UAA": {
+"i": "",
+"g": "act",
+"n": "Under Armour (Class A)",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TRMK": {
+"i": "",
+"g": "act",
+"n": "Trustmark Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TMP": {
+"i": "",
+"g": "act",
+"n": "Tompkins Financial Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TNDM": {
+"i": "",
+"g": "act",
+"n": "Tandem Diabetes Care",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UA": {
+"i": "",
+"g": "act",
+"n": "Under Armour (Class C)",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UFCS": {
+"i": "",
+"g": "act",
+"n": "United Fire Group, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TRIP": {
+"i": "",
+"g": "act",
+"n": "TripAdvisor",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UCB": {
+"i": "",
+"g": "act",
+"n": "United Community Banks, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UCTT": {
+"i": "",
+"g": "act",
+"n": "Ultra Clean Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TR": {
+"i": "",
+"g": "act",
+"n": "Tootsie Roll Industries, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UFPT": {
+"i": "",
+"g": "act",
+"n": "UFP Technologies, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UE": {
+"i": "",
+"g": "act",
+"n": "Urban Edge Properties",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TRN": {
+"i": "",
+"g": "act",
+"n": "Trinity Industries, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TRUP": {
+"i": "",
+"g": "act",
+"n": "Trupanion",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UNF": {
+"i": "",
+"g": "act",
+"n": "UniFirst Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VCYT": {
+"i": "",
+"g": "act",
+"n": "Veracyte, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"URBN": {
+"i": "",
+"g": "act",
+"n": "Urban Outfitters, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UTL": {
+"i": "",
+"g": "act",
+"n": "Unitil Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UNIT": {
+"i": "",
+"g": "act",
+"n": "Uniti Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UPWK": {
+"i": "",
+"g": "act",
+"n": "Upwork, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"USLM": {
+"i": "",
+"g": "act",
+"n": "United States Lime & Minerals, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UTI": {
+"i": "",
+"g": "act",
+"n": "Universal Technical Institute",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VCTR": {
+"i": "",
+"g": "act",
+"n": "Victory Capital Holdings, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VRRM": {
+"i": "",
+"g": "act",
+"n": "Verra Mobility Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VIR": {
+"i": "",
+"g": "act",
+"n": "Vir Biotechnology, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UVV": {
+"i": "",
+"g": "act",
+"n": "Universal Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VIRT": {
+"i": "",
+"g": "act",
+"n": "Virtu Financial, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VECO": {
+"i": "",
+"g": "act",
+"n": "Veeco Instruments Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VCEL": {
+"i": "",
+"g": "act",
+"n": "Vericel",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VGNT": {
+"i": "",
+"g": "act",
+"n": "Versigent PLC",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UPBD": {
+"i": "",
+"g": "act",
+"n": "Upbound Group, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"USPH": {
+"i": "",
+"g": "act",
+"n": "U.S. Physical Therapy, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"UNFI": {
+"i": "",
+"g": "act",
+"n": "United Natural Foods Inc",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VAC": {
+"i": "",
+"g": "act",
+"n": "Marriott Vacations Worldwide",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VSH": {
+"i": "",
+"g": "act",
+"n": "Vishay Intertechnology",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VRTS": {
+"i": "",
+"g": "act",
+"n": "Virtus Investment Partners, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VSEC": {
+"i": "",
+"g": "act",
+"n": "VSE Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VSXY": {
+"i": "",
+"g": "act",
+"n": "Victoria's Secret",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VSTS": {
+"i": "",
+"g": "act",
+"n": "Vestis",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WERN": {
+"i": "",
+"g": "act",
+"n": "Werner Enterprises",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WAY": {
+"i": "",
+"g": "act",
+"n": "Waystar Holding Corp",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WABC": {
+"i": "",
+"g": "act",
+"n": "Westamerica Bank",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VSNT": {
+"i": "",
+"g": "act",
+"n": "Versant Media Group, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WAFD": {
+"i": "",
+"g": "act",
+"n": "WaFd, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WDFC": {
+"i": "",
+"g": "act",
+"n": "WD-40 Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VVX": {
+"i": "",
+"g": "act",
+"n": "V2X, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WD": {
+"i": "",
+"g": "act",
+"n": "Walker & Dunlop, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VSAT": {
+"i": "",
+"g": "act",
+"n": "Viasat, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WINA": {
+"i": "",
+"g": "act",
+"n": "Winmark",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WGO": {
+"i": "",
+"g": "act",
+"n": "Winnebago Industries, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VYX": {
+"i": "",
+"g": "act",
+"n": "NCR Voyix",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WEN": {
+"i": "",
+"g": "act",
+"n": "The Wendy's Company",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VTOL": {
+"i": "",
+"g": "act",
+"n": "Bristow Group Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WHD": {
+"i": "",
+"g": "act",
+"n": "Cactus, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WRLD": {
+"i": "",
+"g": "act",
+"n": "World Acceptance Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WWW": {
+"i": "",
+"g": "act",
+"n": "Wolverine World Wide, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WRBY": {
+"i": "",
+"g": "act",
+"n": "Warby Parker",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WLY": {
+"i": "",
+"g": "act",
+"n": "John Wiley & Sons",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WK": {
+"i": "",
+"g": "act",
+"n": "Workiva",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WSC": {
+"i": "",
+"g": "act",
+"n": "WillScot Holdings Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WU": {
+"i": "",
+"g": "act",
+"n": "Western Union",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WKC": {
+"i": "",
+"g": "act",
+"n": "World Kinect Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WOR": {
+"i": "",
+"g": "act",
+"n": "Worthington Enterprises",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WS": {
+"i": "",
+"g": "act",
+"n": "Worthington Steel",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WSFS": {
+"i": "",
+"g": "act",
+"n": "WSFS Financial Corporation",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"XPEL": {
+"i": "",
+"g": "act",
+"n": "XPEL, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"XNCR": {
+"i": "",
+"g": "act",
+"n": "Xencor Inc",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WT": {
+"i": "",
+"g": "act",
+"n": "WisdomTree Investments, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ZWS": {
+"i": "",
+"g": "act",
+"n": "Zurn Elkay Water Solutions Corp.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"XHR": {
+"i": "",
+"g": "act",
+"n": "Xenia Hotels & Resorts, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ZD": {
+"i": "",
+"g": "act",
+"n": "Ziff Davis",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"YOU": {
+"i": "",
+"g": "act",
+"n": "Clear Secure, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"WSBC": {
+"i": "",
+"g": "act",
+"n": "WesBanco",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"YELP": {
+"i": "",
+"g": "act",
+"n": "Yelp, Inc.",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BAM.TO": {
+"i": "",
+"g": "act",
+"n": "Brookfield Asset Management Ltd.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"AEM.TO": {
+"i": "",
+"g": "act",
+"n": "Agnico Eagle Mines Limited",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"ABX.TO": {
+"i": "",
+"g": "act",
+"n": "Barrick Mining Corporation",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"BMO.TO": {
+"i": "",
+"g": "act",
+"n": "Bank of Montreal",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"CCO.TO": {
+"i": "",
+"g": "act",
+"n": "Cameco Corporation",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"CVE.TO": {
+"i": "",
+"g": "act",
+"n": "Cenovus Energy Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"CM.TO": {
+"i": "",
+"g": "act",
+"n": "Canadian Imperial Bank of Commerce",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"BCE.TO": {
+"i": "",
+"g": "act",
+"n": "BCE Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"BN.TO": {
+"i": "",
+"g": "act",
+"n": "Brookfield Corporation",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"CTC.TO": {
+"i": "",
+"g": "act",
+"n": "Canadian Tire Corporation Limited",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"BNS.TO": {
+"i": "",
+"g": "act",
+"n": "Bank of Nova Scotia",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"CNQ.TO": {
+"i": "",
+"g": "act",
+"n": "Canadian Natural Resources Limited",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"ATD.TO": {
+"i": "",
+"g": "act",
+"n": "Alimentation Couche-Tard Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"CAE.TO": {
+"i": "",
+"g": "act",
+"n": "CAE Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"BIP.TO": {
+"i": "",
+"g": "act",
+"n": "Brookfield Infrastructure Partners L.P.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"CP.TO": {
+"i": "",
+"g": "act",
+"n": "Canadian Pacific Kansas City Limited",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"CLS.TO": {
+"i": "",
+"g": "act",
+"n": "Celestica Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"CNR.TO": {
+"i": "",
+"g": "act",
+"n": "Canadian National Railway Company",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"ENB.TO": {
+"i": "",
+"g": "act",
+"n": "Enbridge Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"EMA.TO": {
+"i": "",
+"g": "act",
+"n": "Emera Incorporated",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"WN.TO": {
+"i": "",
+"g": "act",
+"n": "George Weston Limited",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"CSU.TO": {
+"i": "",
+"g": "act",
+"n": "Constellation Software Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"FM.TO": {
+"i": "",
+"g": "act",
+"n": "First Quantum Minerals Ltd.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"FFH.TO": {
+"i": "",
+"g": "act",
+"n": "Fairfax Financial Holdings Limited",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"K.TO": {
+"i": "",
+"g": "act",
+"n": "Kinross Gold Corporation",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"FTS.TO": {
+"i": "",
+"g": "act",
+"n": "Fortis Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"DOL.TO": {
+"i": "",
+"g": "act",
+"n": "Dollarama Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"IMO.TO": {
+"i": "",
+"g": "act",
+"n": "Imperial Oil Limited",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"FSV.TO": {
+"i": "",
+"g": "act",
+"n": "FirstService Corporation",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"GIL.TO": {
+"i": "",
+"g": "act",
+"n": "Gildan Activewear Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"FNV.TO": {
+"i": "",
+"g": "act",
+"n": "Franco-Nevada Corporation",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"H.TO": {
+"i": "",
+"g": "act",
+"n": "Hydro One Limited",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"L.TO": {
+"i": "",
+"g": "act",
+"n": "Loblaw Companies Limited",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"NTR.TO": {
+"i": "",
+"g": "act",
+"n": "Nutrien Ltd.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"IFC.TO": {
+"i": "",
+"g": "act",
+"n": "Intact Financial Corporation",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"MFC.TO": {
+"i": "",
+"g": "act",
+"n": "Manulife Financial Corporation",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"MRU.TO": {
+"i": "",
+"g": "act",
+"n": "Metro Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"MG.TO": {
+"i": "",
+"g": "act",
+"n": "Magna International Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"OTEX.TO": {
+"i": "",
+"g": "act",
+"n": "Open Text Corporation",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"SAP.TO": {
+"i": "",
+"g": "act",
+"n": "Saputo Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"PPL.TO": {
+"i": "",
+"g": "act",
+"n": "Pembina Pipeline Corporation",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"TRI.TO": {
+"i": "",
+"g": "act",
+"n": "Thomson Reuters Corporation",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"QSR.TO": {
+"i": "",
+"g": "act",
+"n": "Restaurant Brands International Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"SHOP.TO": {
+"i": "",
+"g": "act",
+"n": "Shopify Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"WSP.TO": {
+"i": "",
+"g": "act",
+"n": "WSP Global Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"RY.TO": {
+"i": "",
+"g": "act",
+"n": "Royal Bank of Canada",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"TD.TO": {
+"i": "",
+"g": "act",
+"n": "Toronto-Dominion Bank",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"POW.TO": {
+"i": "",
+"g": "act",
+"n": "Power Corporation of Canada",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"TRP.TO": {
+"i": "",
+"g": "act",
+"n": "TC Energy Corporation",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"T.TO": {
+"i": "",
+"g": "act",
+"n": "Telus Corporation",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"SLF.TO": {
+"i": "",
+"g": "act",
+"n": "Sun Life Financial Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"TOU.TO": {
+"i": "",
+"g": "act",
+"n": "Tourmaline Oil Corp.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"TSM": {
+"i": "",
+"g": "act",
+"n": "Taiwan Semiconductor",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SU.TO": {
+"i": "",
+"g": "act",
+"n": "Suncor Energy Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"WPM.TO": {
+"i": "",
+"g": "act",
+"n": "Wheaton Precious Metals Corp.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"WCN.TO": {
+"i": "",
+"g": "act",
+"n": "Waste Connections Inc.",
+"f": "",
+"c": "",
+"d": "CAD"
+},
+"BABA": {
+"i": "",
+"g": "act",
+"n": "Alibaba",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NU": {
+"i": "",
+"g": "act",
+"n": "Nu Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MSTR": {
+"i": "",
+"g": "act",
+"n": "Strategy",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TM": {
+"i": "",
+"g": "act",
+"n": "Toyota Motor",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SHOP": {
+"i": "",
+"g": "act",
+"n": "Shopify",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SONY": {
+"i": "",
+"g": "act",
+"n": "Sony",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HDB": {
+"i": "",
+"g": "act",
+"n": "HDFC Bank",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ARM": {
+"i": "",
+"g": "act",
+"n": "Arm Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SPOT": {
+"i": "",
+"g": "act",
+"n": "Spotify",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"VALE": {
+"i": "",
+"g": "act",
+"n": "Vale",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"IBN": {
+"i": "",
+"g": "act",
+"n": "ICICI Bank",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MELI": {
+"i": "",
+"g": "act",
+"n": "MercadoLibre",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LI": {
+"i": "",
+"g": "act",
+"n": "Li Auto",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PDD": {
+"i": "",
+"g": "act",
+"n": "PDD Holdings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"INFY": {
+"i": "",
+"g": "act",
+"n": "Infosys",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NIO": {
+"i": "",
+"g": "act",
+"n": "NIO",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SE": {
+"i": "",
+"g": "act",
+"n": "Sea",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"JD": {
+"i": "",
+"g": "act",
+"n": "JD.com",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"XPEV": {
+"i": "",
+"g": "act",
+"n": "XPeng",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BIDU": {
+"i": "",
+"g": "act",
+"n": "Baidu",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NET": {
+"i": "",
+"g": "act",
+"n": "Cloudflare",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CRWV": {
+"i": "",
+"g": "act",
+"n": "CoreWeave",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NTES": {
+"i": "",
+"g": "act",
+"n": "NetEase",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"GRAB": {
+"i": "",
+"g": "act",
+"n": "Grab",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"HMC": {
+"i": "",
+"g": "act",
+"n": "Honda",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CRCL": {
+"i": "",
+"g": "act",
+"n": "Circle",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RIVN": {
+"i": "",
+"g": "act",
+"n": "Rivian",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"CPNG": {
+"i": "",
+"g": "act",
+"n": "Coupang",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SNOW": {
+"i": "",
+"g": "act",
+"n": "Snowflake",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BHP": {
+"i": "",
+"g": "act",
+"n": "BHP Group",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"PBR": {
+"i": "",
+"g": "act",
+"n": "Petrobras",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SNAP": {
+"i": "",
+"g": "act",
+"n": "Snap",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RIO": {
+"i": "",
+"g": "act",
+"n": "Rio Tinto",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MUFG": {
+"i": "",
+"g": "act",
+"n": "Mitsubishi UFJ",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"LCID": {
+"i": "",
+"g": "act",
+"n": "Lucid",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"KLAR": {
+"i": "",
+"g": "act",
+"n": "Klarna",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SOFI": {
+"i": "",
+"g": "act",
+"n": "SoFi",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ITUB": {
+"i": "",
+"g": "act",
+"n": "Itaú Unibanco",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RBLX": {
+"i": "",
+"g": "act",
+"n": "Roblox",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FIG": {
+"i": "",
+"g": "act",
+"n": "Figma",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ASTS": {
+"i": "",
+"g": "act",
+"n": "AST SpaceMobile",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RIOT": {
+"i": "",
+"g": "act",
+"n": "Riot Platforms",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"TEAM": {
+"i": "",
+"g": "act",
+"n": "Atlassian",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RKLB": {
+"i": "",
+"g": "act",
+"n": "Rocket Lab",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"OKLO": {
+"i": "",
+"g": "act",
+"n": "Oklo",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ZM": {
+"i": "",
+"g": "act",
+"n": "Zoom",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"IONQ": {
+"i": "",
+"g": "act",
+"n": "IonQ",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"SMR": {
+"i": "",
+"g": "act",
+"n": "NuScale Power",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"U": {
+"i": "",
+"g": "act",
+"n": "Unity",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BIRK": {
+"i": "",
+"g": "act",
+"n": "Birkenstock",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AFRM": {
+"i": "",
+"g": "act",
+"n": "Affirm",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"AMC": {
+"i": "",
+"g": "act",
+"n": "AMC Entertainment",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"DKNG": {
+"i": "",
+"g": "act",
+"n": "DraftKings",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"MDB": {
+"i": "",
+"g": "act",
+"n": "MongoDB",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"BYND": {
+"i": "",
+"g": "act",
+"n": "Beyond Meat",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"NBIS": {
+"i": "",
+"g": "act",
+"n": "Nebius",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"FLUT": {
+"i": "",
+"g": "act",
+"n": "Flutter",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"QBTS": {
+"i": "",
+"g": "act",
+"n": "D-Wave Quantum",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"RGTI": {
+"i": "",
+"g": "act",
+"n": "Rigetti",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"ONON": {
+"i": "",
+"g": "act",
+"n": "On Holding",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"S": {
+"i": "",
+"g": "act",
+"n": "SentinelOne",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"JMIA": {
+"i": "",
+"g": "act",
+"n": "Jumia",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"9984.T": {
+"i": "",
+"g": "act",
+"n": "SoftBank Group",
+"f": "",
+"c": "",
+"d": "JPY"
+},
+"7203.T": {
+"i": "",
+"g": "act",
+"n": "Toyota (Tokyo)",
+"f": "",
+"c": "",
+"d": "JPY"
+},
+"UPST": {
+"i": "",
+"g": "act",
+"n": "Upstart",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"6758.T": {
+"i": "",
+"g": "act",
+"n": "Sony (Tokyo)",
+"f": "",
+"c": "",
+"d": "JPY"
+},
+"AI": {
+"i": "",
+"g": "act",
+"n": "C3.ai",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"7974.T": {
+"i": "",
+"g": "act",
+"n": "Nintendo",
+"f": "",
+"c": "",
+"d": "JPY"
+},
+"9988.HK": {
+"i": "",
+"g": "act",
+"n": "Alibaba (Hong Kong)",
+"f": "",
+"c": "",
+"d": "HKD"
+},
+"0700.HK": {
+"i": "",
+"g": "act",
+"n": "Tencent",
+"f": "",
+"c": "",
+"d": "HKD"
+},
+"SOUN": {
+"i": "",
+"g": "act",
+"n": "SoundHound AI",
+"f": "",
+"c": "",
+"d": "USD"
+},
+"1810.HK": {
+"i": "",
+"g": "act",
+"n": "Xiaomi",
+"f": "",
+"c": "",
+"d": "HKD"
+},
+"1211.HK": {
+"i": "",
+"g": "act",
+"n": "BYD",
+"f": "",
+"c": "",
+"d": "HKD"
+},
+"005930.KS": {
+"i": "",
+"g": "act",
+"n": "Samsung Electronics",
+"f": "",
+"c": "",
+"d": "KRW"
+},
+"000660.KS": {
+"i": "",
+"g": "act",
+"n": "SK Hynix",
+"f": "",
+"c": "",
+"d": "KRW"
+},
+"3690.HK": {
+"i": "",
+"g": "act",
+"n": "Meituan",
+"f": "",
+"c": "",
+"d": "HKD"
 }
 }
